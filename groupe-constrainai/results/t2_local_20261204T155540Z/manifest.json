@@ -1,0 +1,136 @@
+{
+  "started_utc": "2026-12-04T15:55:40.300899+00:00",
+  "kind": "real_local_T2_check",
+  "case_ids": [
+    "DSL-002",
+    "DSL-005",
+    "DSL-006",
+    "DSL-015",
+    "DSL-016",
+    "DSL-022"
+  ],
+  "planned_runs": 24,
+  "warmup_generations": 0,
+  "order": "case-major; method order rotated left by case_index modulo four",
+  "configuration": {
+    "model": "qwen2.5-1.5b-instruct",
+    "timeout": 120.0,
+    "max_tokens": 512,
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "server": {
+    "health": {
+      "status": "ok"
+    },
+    "models": [
+      {
+        "id": "qwen2.5-1.5b-instruct",
+        "aliases": [
+          "qwen2.5-1.5b-instruct"
+        ],
+        "tags": [],
+        "object": "model",
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "created": 1796399740,
+        "owned_by": "llamacpp",
+        "meta": {
+          "vocab_type": 2,
+          "n_vocab": 151936,
+          "n_ctx": 4096,
+          "n_ctx_train": 32768,
+          "n_embd": 1536,
+          "n_params": 1777088000,
+          "size": 1111370240,
+          "ftype": "Q4_K - Medium"
+        }
+      }
+    ],
+    "model_filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "model_alias": "qwen2.5-1.5b-instruct",
+    "build_info": "b12774-171527522",
+    "total_slots": 4,
+    "server_defaults": {
+      "params": {
+        "seed": 4294967295,
+        "temperature": 0.800000011920929,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 40,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "max_tokens": -1,
+        "n_predict": -1,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "n_probs": 0,
+        "min_keep": 0,
+        "chat_format": "Content-only",
+        "reasoning_format": "none",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "n_ctx": 4096
+    }
+  },
+  "python": "3.10.13",
+  "source_sha256": {
+    "src/contracts.py": "a6e7b48c814c6300f6ec50c820d635175fff6135456c06878e641f2455529274",
+    "src/llm.py": "826ebc0cc6ddf0e910d6fedd54d9f8a78e627dbf9948ecc69ae343e2ceb5c841",
+    "src/methods.py": "611621205c9fb8cd88f4e9edf2ddef77401bd3bc544f8a3cef931aa7664a2915",
+    "src/tasks/dsl_task.py": "e2697c21cfe55545be3b85301b42ff2e6e653c420aa300465a4b8ee84483ffb0",
+    "src/validators/dsl_validator.py": "da548a33c6233535b2fd2e469cfa822766331bd3a575dab38377c51841439988",
+    "src/grammars/products.lark": "fe7fa0999728f191a077285c81061d983c0cf7523c527667fcfd98837a913c88",
+    "src/grammars/products.gbnf": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+    "data/dsl_cases.json": "c658835108a0f9a5d6af2b8c7ac26d4e0a0c78bfe39897bc8b07bc8ccccaca3b",
+    "data/catalog.json": "678e1bc4459cf3708665926a05f0edac736c957d6b08b55ae28c9ebecad41bee",
+    "src/check_dsl_live.py": "900167bc6c615f55fcf502ba52d944a701260316a308b971b1444e3b689df1c7"
+  },
+  "latency": {
+    "engine_latency_ms": "M1-M3: client HTTP call; M4: generation loop including all validations",
+    "engine_wall_ms": "Uniform GenerationEngine.run wall time; includes operational validation and M2 unwrapping; excludes reference evaluation and file writes",
+    "client_latency_sum_ms": "Sum of per-attempt LLMClient.generate latency, including HTTP and response processing"
+  }
+}

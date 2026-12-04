@@ -1,0 +1,1769 @@
+{
+  "completed_utc": "2026-12-04T15:55:51.454715+00:00",
+  "planned_runs": 24,
+  "completed_runs": 24,
+  "total_client_calls": 27,
+  "summary": {
+    "baseline": {
+      "runs": 6,
+      "syntax_valid": 4,
+      "operational_valid": 4,
+      "semantic_valid": 1,
+      "exact_match": 2,
+      "mean_semantic_score": 0.2833333333333333,
+      "scored_runs": 6,
+      "mean_f1": 0.6,
+      "f1_available_runs": 4,
+      "mean_engine_latency_ms": 460.33824285647523,
+      "mean_wall_ms": 467.0080276749407,
+      "prompt_tokens": 1408,
+      "completion_tokens": 107,
+      "total_tokens": 1515,
+      "attempts": 6,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    },
+    "structured": {
+      "runs": 6,
+      "syntax_valid": 0,
+      "operational_valid": 0,
+      "semantic_valid": 0,
+      "exact_match": 0,
+      "mean_semantic_score": 0.0,
+      "scored_runs": 6,
+      "mean_f1": null,
+      "f1_available_runs": 0,
+      "mean_engine_latency_ms": 485.33424315974116,
+      "mean_wall_ms": 485.9408891449372,
+      "prompt_tokens": 1504,
+      "completion_tokens": 168,
+      "total_tokens": 1672,
+      "attempts": 6,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    },
+    "grammar": {
+      "runs": 6,
+      "syntax_valid": 6,
+      "operational_valid": 6,
+      "semantic_valid": 1,
+      "exact_match": 3,
+      "mean_semantic_score": 0.3666666666666667,
+      "scored_runs": 6,
+      "mean_f1": 0.5666666666666667,
+      "f1_available_runs": 6,
+      "mean_engine_latency_ms": 458.0061456654221,
+      "mean_wall_ms": 462.50816646109644,
+      "prompt_tokens": 1408,
+      "completion_tokens": 117,
+      "total_tokens": 1525,
+      "attempts": 6,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    },
+    "post_validation": {
+      "runs": 6,
+      "syntax_valid": 5,
+      "operational_valid": 5,
+      "semantic_valid": 1,
+      "exact_match": 2,
+      "mean_semantic_score": 0.2833333333333333,
+      "scored_runs": 6,
+      "mean_f1": 0.48,
+      "f1_available_runs": 5,
+      "mean_engine_latency_ms": 427.74377765211585,
+      "mean_wall_ms": 427.7935970070151,
+      "prompt_tokens": 2229,
+      "completion_tokens": 149,
+      "total_tokens": 2378,
+      "attempts": 9,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    }
+  },
+  "runs": [
+    {
+      "sequence": 1,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "baseline",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 19 AND screen_inches <= 23",
+        "latency_ms": 1340.3685000957921,
+        "prompt_tokens": 226,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 244,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1364.6385000320151,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nTous les moniteurs.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND monitor WHERE screen_inches >= 19 AND screen_inches <= 23",
+            "latency_ms": 1340.3685000957921,
+            "prompt_tokens": 226,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1340.3685000957921,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "M001"
+        ],
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.2
+    },
+    {
+      "sequence": 2,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "structured",
+      "generation": {
+        "output": "monitor WHERE screen_inches >= 20 AND screen_inches <= 30",
+        "latency_ms": 459.9549169652164,
+        "prompt_tokens": 242,
+        "completion_tokens": 28,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 270,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 460.8650839654729,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nTous les moniteurs.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"monitor WHERE screen_inches >= 20 AND screen_inches <= 30\"\n}",
+            "latency_ms": 459.9549169652164,
+            "prompt_tokens": 242,
+            "completion_tokens": 28,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 459.9549169652164,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 3,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 19 AND screen_inches <= 23",
+        "latency_ms": 860.0479159504175,
+        "prompt_tokens": 226,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 244,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 865.6128749717027,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nTous les moniteurs.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND monitor WHERE screen_inches >= 19 AND screen_inches <= 23",
+            "latency_ms": 860.0479159504175,
+            "prompt_tokens": 226,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 860.0479159504175,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "M001"
+        ],
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.2
+    },
+    {
+      "sequence": 4,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "post_validation",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 19 AND screen_inches <= 23",
+        "latency_ms": 314.98324999120086,
+        "prompt_tokens": 226,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 244,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 315.0750829372555,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nTous les moniteurs.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND monitor WHERE screen_inches >= 19 AND screen_inches <= 23",
+            "latency_ms": 311.53720896691084,
+            "prompt_tokens": 226,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 311.53720896691084,
+        "engine_minus_client_ms": 3.4460410242900252
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "M001"
+        ],
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.2
+    },
+    {
+      "sequence": 5,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "structured",
+      "generation": {
+        "output": "laptop price:800 AND stock:available",
+        "latency_ms": 408.60537497792393,
+        "prompt_tokens": 245,
+        "completion_tokens": 24,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 269,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 409.08654197119176,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à 800 euros maximum.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"laptop price:800 AND stock:available\"\n}",
+            "latency_ms": 408.60537497792393,
+            "prompt_tokens": 245,
+            "completion_tokens": 24,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 408.60537497792393,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 6,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE price = 800.0 AND stock > 0",
+        "latency_ms": 312.6258330885321,
+        "prompt_tokens": 229,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 247,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 316.25791697297245,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à 800 euros maximum.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE price = 800.0 AND stock > 0",
+            "latency_ms": 312.6258330885321,
+            "prompt_tokens": 229,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 312.6258330885321,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 7,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "post_validation",
+      "generation": {
+        "output": "FIND laptop WHERE price = 800€",
+        "latency_ms": 643.8930829754099,
+        "prompt_tokens": 761,
+        "completion_tokens": 36,
+        "attempts": 3,
+        "error": null
+      },
+      "total_tokens": 797,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 643.92545807641,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à 800 euros maximum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price = 800€",
+            "latency_ms": 180.78933306969702,
+            "prompt_tokens": 229,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à 800 euros maximum.\n\nYour previous output was invalid.\nPrevious output:\nFIND laptop WHERE price = 800€\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price >= 800€",
+            "latency_ms": 244.76204195525497,
+            "prompt_tokens": 266,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à 800 euros maximum.\n\nYour previous output was invalid.\nPrevious output:\nFIND laptop WHERE price >= 800€\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price = 800€",
+            "latency_ms": 212.90508296806365,
+            "prompt_tokens": 266,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 638.4564579930156,
+        "engine_minus_client_ms": 5.436624982394278
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 8,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "baseline",
+      "generation": {
+        "output": "FIND laptop WHERE price = 800€",
+        "latency_ms": 185.57437497656792,
+        "prompt_tokens": 229,
+        "completion_tokens": 12,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 241,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 187.48454097658396,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à 800 euros maximum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price = 800€",
+            "latency_ms": 185.57437497656792,
+            "prompt_tokens": 229,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 185.57437497656792,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 9,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE ram_gb >= 16 AND price <= 800",
+        "latency_ms": 515.8991670468822,
+        "prompt_tokens": 240,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 258,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 521.4400409022346,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE ram_gb >= 16 AND price <= 800",
+            "latency_ms": 515.8991670468822,
+            "prompt_tokens": 240,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 515.8991670468822,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "L002",
+          "L006"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.5
+    },
+    {
+      "sequence": 10,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "post_validation",
+      "generation": {
+        "output": "FIND laptop WHERE ram_gb >= 16 AND price <= 800",
+        "latency_ms": 288.1870409473777,
+        "prompt_tokens": 240,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 258,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 288.2393329637125,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE ram_gb >= 16 AND price <= 800",
+            "latency_ms": 283.7541669141501,
+            "prompt_tokens": 240,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 283.7541669141501,
+        "engine_minus_client_ms": 4.432874033227563
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "L002",
+          "L006"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.5
+    },
+    {
+      "sequence": 11,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "baseline",
+      "generation": {
+        "output": "FIND laptop WHERE ram_gb >= 16 AND price <= 800",
+        "latency_ms": 304.3550410075113,
+        "prompt_tokens": 240,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 258,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 307.3437500279397,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE ram_gb >= 16 AND price <= 800",
+            "latency_ms": 304.3550410075113,
+            "prompt_tokens": 240,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 304.3550410075113,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "L002",
+          "L006"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.5
+    },
+    {
+      "sequence": 12,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "structured",
+      "generation": {
+        "output": "laptop stock > 0 AND ram_gb >= 16 AND price <= 800",
+        "latency_ms": 560.8755829744041,
+        "prompt_tokens": 256,
+        "completion_tokens": 33,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 289,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 561.3064169883728,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"laptop stock > 0 AND ram_gb >= 16 AND price <= 800\"\n}",
+            "latency_ms": 560.8755829744041,
+            "prompt_tokens": 256,
+            "completion_tokens": 33,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 560.8755829744041,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 13,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "post_validation",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 500 AND ram_gb >= 32",
+        "latency_ms": 765.8759579062462,
+        "prompt_tokens": 529,
+        "completion_tokens": 43,
+        "attempts": 2,
+        "error": null
+      },
+      "total_tokens": 572,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 765.9074160037562,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price <= 500 AND (price != 0 OR ram_gb >= 32)",
+            "latency_ms": 403.5715829813853,
+            "prompt_tokens": 240,
+            "completion_tokens": 25,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.\n\nYour previous output was invalid.\nPrevious output:\nFIND laptop WHERE price <= 500 AND (price != 0 OR ram_gb >= 32)\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price <= 500 AND ram_gb >= 32",
+            "latency_ms": 356.80495807901025,
+            "prompt_tokens": 289,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 760.3765410603955,
+        "engine_minus_client_ms": 5.4994168458506465
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 14,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "baseline",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 500 AND (price != 0 OR ram_gb >= 32)",
+        "latency_ms": 410.0552910240367,
+        "prompt_tokens": 240,
+        "completion_tokens": 25,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 265,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 411.84475005138665,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price <= 500 AND (price != 0 OR ram_gb >= 32)",
+            "latency_ms": 410.0552910240367,
+            "prompt_tokens": 240,
+            "completion_tokens": 25,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 410.0552910240367,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 15,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "structured",
+      "generation": {
+        "output": "laptop price <= 500 OR ram_gb >= 32",
+        "latency_ms": 522.5465419935063,
+        "prompt_tokens": 256,
+        "completion_tokens": 28,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 284,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 523.0852499371395,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"laptop price <= 500 OR ram_gb >= 32\"\n}",
+            "latency_ms": 522.5465419935063,
+            "prompt_tokens": 256,
+            "completion_tokens": 28,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 522.5465419935063,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 16,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 500 AND price >= 32 OR price != 0 AND ram_gb >= 32",
+        "latency_ms": 513.5783329606056,
+        "prompt_tokens": 240,
+        "completion_tokens": 29,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 269,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 519.1680419957265,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE price <= 500 AND price >= 32 OR price != 0 AND ram_gb >= 32",
+            "latency_ms": 513.5783329606056,
+            "prompt_tokens": 240,
+            "completion_tokens": 29,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 513.5783329606056,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "L001",
+          "L003",
+          "L004",
+          "L005"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.5
+    },
+    {
+      "sequence": 17,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "baseline",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+        "latency_ms": 359.79108302854,
+        "prompt_tokens": 243,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 266,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 366.65279197040945,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 359.79108302854,
+            "prompt_tokens": 243,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 359.79108302854,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 18,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "structured",
+      "generation": {
+        "output": "laptop price <= 350 EUR AND ram_gb >= 32 GB AND stock > 0",
+        "latency_ms": 545.8671669475734,
+        "prompt_tokens": 259,
+        "completion_tokens": 35,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 294,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 546.2419169489294,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"laptop price <= 350 EUR AND ram_gb >= 32 GB AND stock > 0\"\n}",
+            "latency_ms": 545.8671669475734,
+            "prompt_tokens": 259,
+            "completion_tokens": 35,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 545.8671669475734,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 19,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+        "latency_ms": 374.5526249986142,
+        "prompt_tokens": 243,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 266,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 378.73095797840506,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 374.5526249986142,
+            "prompt_tokens": 243,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 374.5526249986142,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 20,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "post_validation",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+        "latency_ms": 386.50750007946044,
+        "prompt_tokens": 243,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 266,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 386.56354206614196,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 379.229792044498,
+            "prompt_tokens": 243,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 379.229792044498,
+        "engine_minus_client_ms": 7.277708034962416
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 21,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "structured",
+      "generation": {
+        "output": "monitor screen_inches >= 40",
+        "latency_ms": 414.1558750998229,
+        "prompt_tokens": 246,
+        "completion_tokens": 20,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 266,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 415.06012505851686,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nMoniteurs de 40 pouces minimum.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"monitor screen_inches >= 40\"\n}",
+            "latency_ms": 414.1558750998229,
+            "prompt_tokens": 246,
+            "completion_tokens": 20,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 414.1558750998229,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 22,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 40",
+        "latency_ms": 171.33299994748086,
+        "prompt_tokens": 230,
+        "completion_tokens": 11,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 241,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 173.8391659455374,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nMoniteurs de 40 pouces minimum.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 171.33299994748086,
+            "prompt_tokens": 230,
+            "completion_tokens": 11,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 171.33299994748086,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 23,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "post_validation",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 40",
+        "latency_ms": 167.01583401300013,
+        "prompt_tokens": 230,
+        "completion_tokens": 11,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 241,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 167.0507499948144,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nMoniteurs de 40 pouces minimum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 160.09570902679116,
+            "prompt_tokens": 230,
+            "completion_tokens": 11,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 160.09570902679116,
+        "engine_minus_client_ms": 6.920124986208975
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 24,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "baseline",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 40",
+        "latency_ms": 161.8851670064032,
+        "prompt_tokens": 230,
+        "completion_tokens": 11,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 241,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 164.08383299130946,
+      "attempts": [
+        {
+          "prompt": "Translate the request into exactly one product search query.\nSyntax: FIND category [WHERE condition [AND condition | OR condition] ...]\nCategories: laptop, monitor, keyboard, mouse (lowercase).\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Prices are euros, memory/storage GB,\nscreen size inches, stock a count. Available means stock > 0.\nA condition is: field operator nonnegative_number.\nOperators: = != > >= < <=. Numbers use a decimal point, no sign or exponent.\nKeywords FIND WHERE AND OR are uppercase. AND binds more tightly than OR.\nNo parentheses, sorting, limits, text/connection filters or other syntax.\nPreserve every stated requirement; do not invent filters.\nReturn only the query, without Markdown or explanation.\nRequests outside this language require clarification and cannot be faithfully\ntranslated; never silently drop an unsupported requirement.\nRequest:\nMoniteurs de 40 pouces minimum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 161.8851670064032,
+            "prompt_tokens": 230,
+            "completion_tokens": 11,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 161.8851670064032,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    }
+  ]
+}

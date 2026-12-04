@@ -1,0 +1,382 @@
+[
+  {
+    "case_id": "DSL-001",
+    "task": "dsl",
+    "prompt": "Tous les ordinateurs portables.",
+    "expected": {
+      "query": "FIND laptop",
+      "product_ids": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-002",
+    "task": "dsl",
+    "prompt": "Tous les moniteurs.",
+    "expected": {
+      "query": "FIND monitor",
+      "product_ids": [
+        "M001",
+        "M002",
+        "M003",
+        "M004"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-003",
+    "task": "dsl",
+    "prompt": "Tous les claviers.",
+    "expected": {
+      "query": "FIND keyboard",
+      "product_ids": [
+        "K001",
+        "K002",
+        "K003"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-004",
+    "task": "dsl",
+    "prompt": "Toutes les souris.",
+    "expected": {
+      "query": "FIND mouse",
+      "product_ids": [
+        "S001",
+        "S002",
+        "S003"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-005",
+    "task": "dsl",
+    "prompt": "Portables à 800 euros maximum.",
+    "expected": {
+      "query": "FIND laptop WHERE price <= 800",
+      "product_ids": [
+        "L001",
+        "L002",
+        "L005",
+        "L006"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-006",
+    "task": "dsl",
+    "prompt": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+    "expected": {
+      "query": "FIND laptop WHERE ram_gb >= 16 AND price <= 800 AND stock > 0",
+      "product_ids": [
+        "L002",
+        "L006"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-007",
+    "task": "dsl",
+    "prompt": "Portables avec au moins 32 Go de RAM.",
+    "expected": {
+      "query": "FIND laptop WHERE ram_gb >= 32",
+      "product_ids": [
+        "L003",
+        "L004"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-008",
+    "task": "dsl",
+    "prompt": "Portables avec exactement 512 Go de stockage.",
+    "expected": {
+      "query": "FIND laptop WHERE storage_gb = 512",
+      "product_ids": [
+        "L002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-009",
+    "task": "dsl",
+    "prompt": "Portables avec au moins 1024 Go de stockage et à moins de 1000 euros.",
+    "expected": {
+      "query": "FIND laptop WHERE storage_gb >= 1024 AND price < 1000",
+      "product_ids": [
+        "L003",
+        "L006"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-010",
+    "task": "dsl",
+    "prompt": "Portables en rupture de stock.",
+    "expected": {
+      "query": "FIND laptop WHERE stock = 0",
+      "product_ids": [
+        "L005"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-011",
+    "task": "dsl",
+    "prompt": "Portables à moins de 350 euros.",
+    "expected": {
+      "query": "FIND laptop WHERE price < 350",
+      "product_ids": []
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-012",
+    "task": "dsl",
+    "prompt": "Portables à 350 euros maximum.",
+    "expected": {
+      "query": "FIND laptop WHERE price <= 350",
+      "product_ids": [
+        "L005"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-013",
+    "task": "dsl",
+    "prompt": "Portables à exactement 650 euros.",
+    "expected": {
+      "query": "FIND laptop WHERE price = 650",
+      "product_ids": [
+        "L002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-014",
+    "task": "dsl",
+    "prompt": "Portables dont la RAM est différente de 8 Go.",
+    "expected": {
+      "query": "FIND laptop WHERE ram_gb != 8",
+      "product_ids": [
+        "L002",
+        "L003",
+        "L004",
+        "L006"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-015",
+    "task": "dsl",
+    "prompt": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+    "expected": {
+      "query": "FIND laptop WHERE price <= 500 OR ram_gb >= 32",
+      "product_ids": [
+        "L001",
+        "L003",
+        "L004",
+        "L005"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-016",
+    "task": "dsl",
+    "prompt": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+    "expected": {
+      "query": "FIND laptop WHERE price <= 350 OR ram_gb >= 32 AND stock > 0",
+      "product_ids": [
+        "L003",
+        "L004",
+        "L005"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-017",
+    "task": "dsl",
+    "prompt": "Moniteurs de 24 pouces minimum à 200 euros maximum.",
+    "expected": {
+      "query": "FIND monitor WHERE screen_inches >= 24 AND price <= 200",
+      "product_ids": [
+        "M002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-018",
+    "task": "dsl",
+    "prompt": "Moniteurs de plus de 24 pouces disponibles.",
+    "expected": {
+      "query": "FIND monitor WHERE screen_inches > 24 AND stock > 0",
+      "product_ids": [
+        "M003"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-019",
+    "task": "dsl",
+    "prompt": "Moniteurs de moins de 24 pouces.",
+    "expected": {
+      "query": "FIND monitor WHERE screen_inches < 24",
+      "product_ids": [
+        "M001"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-020",
+    "task": "dsl",
+    "prompt": "Moniteurs de 24 pouces exactement.",
+    "expected": {
+      "query": "FIND monitor WHERE screen_inches = 24",
+      "product_ids": [
+        "M002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-021",
+    "task": "dsl",
+    "prompt": "Moniteurs à 149.99 euros maximum.",
+    "expected": {
+      "query": "FIND monitor WHERE price <= 149.99",
+      "product_ids": [
+        "M001"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-022",
+    "task": "dsl",
+    "prompt": "Moniteurs de 40 pouces minimum.",
+    "expected": {
+      "query": "FIND monitor WHERE screen_inches >= 40",
+      "product_ids": []
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-023",
+    "task": "dsl",
+    "prompt": "Claviers à 50 euros maximum.",
+    "expected": {
+      "query": "FIND keyboard WHERE price <= 50",
+      "product_ids": [
+        "K001",
+        "K002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-024",
+    "task": "dsl",
+    "prompt": "Claviers à plus de 20 euros et moins de 90 euros.",
+    "expected": {
+      "query": "FIND keyboard WHERE price > 20 AND price < 90",
+      "product_ids": [
+        "K002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-025",
+    "task": "dsl",
+    "prompt": "Claviers avec un stock supérieur ou égal à 10.",
+    "expected": {
+      "query": "FIND keyboard WHERE stock >= 10",
+      "product_ids": [
+        "K001",
+        "K002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-026",
+    "task": "dsl",
+    "prompt": "Souris disponibles à 30 euros maximum.",
+    "expected": {
+      "query": "FIND mouse WHERE stock > 0 AND price <= 30",
+      "product_ids": [
+        "S001",
+        "S002"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-027",
+    "task": "dsl",
+    "prompt": "Souris à un prix différent de 25 euros.",
+    "expected": {
+      "query": "FIND mouse WHERE price != 25",
+      "product_ids": [
+        "S001",
+        "S003"
+      ]
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-028",
+    "task": "dsl",
+    "prompt": "Souris à moins de 10 euros ou à plus de 50 euros.",
+    "expected": {
+      "query": "FIND mouse WHERE price < 10 OR price > 50",
+      "product_ids": []
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-029",
+    "task": "dsl",
+    "prompt": "Moniteurs avec connexion USB-C.",
+    "expected": {
+      "unsupported": true,
+      "reason": "Le DSL ne filtre pas les connexions."
+    },
+    "context": {}
+  },
+  {
+    "case_id": "DSL-030",
+    "task": "dsl",
+    "prompt": "Je veux un ordinateur pas cher.",
+    "expected": {
+      "unsupported": true,
+      "reason": "La limite de prix doit être précisée."
+    },
+    "context": {}
+  }
+]
