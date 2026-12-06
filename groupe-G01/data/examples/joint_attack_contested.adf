@@ -1,0 +1,5 @@
+s(a). s(b). s(c). s(d).
+ac(a,c(v)).
+ac(b,neg(d)).
+ac(c,neg(and(a,b))).
+ac(d,neg(b)).
