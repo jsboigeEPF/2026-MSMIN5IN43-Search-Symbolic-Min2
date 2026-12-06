@@ -41,6 +41,7 @@ groupe-G01/
 │   └── __main__.py      ligne de commande
 ├── tests/               pytest : 546 tests
 ├── notebooks/F1_ADF_analyse.ipynb   théorie, exemples, ADF vs AF, vérification, mesures
+├── app/streamlit_app.py             interface web interactive (Streamlit)
 ├── scripts/download_tweety.py       récupère les JAR Tweety (Maven Central) dans libs/
 ├── data/                exemples .adf + provenance (data/README.md)
 ├── results/             CSV des mesures (régénérés par le notebook)
@@ -91,6 +92,14 @@ adf = parse_adf("s(a). s(b). s(c). ac(a,c(v)). ac(b,a). ac(c,neg(b)).")
 
 Notebook : `jupyter notebook notebooks/F1_ADF_analyse.ipynb`, puis « Run All » (environ 1 min 30).
 
+**Interface web (Streamlit)** : `streamlit run app/streamlit_app.py`, qui s'ouvre sur http://localhost:8501. Elle comporte cinq onglets :
+
+- **L'ADF** : on choisit un exemple, on colle un texte, on charge un fichier `.adf` ou on génère un ADF aléatoire. L'onglet affiche les conditions d'acceptation, la nature de chaque lien (support, attaque, dépendant) et le graphe.
+- **Sémantiques** : on choisit la sémantique et la méthode. On voit les interprétations, le temps de calcul, le nombre de nœuds explorés et d'appels SAT, ainsi que les arguments acceptés de façon crédule ou sceptique. On peut lancer le vérificateur indépendant et la comparaison avec Tweety.
+- **Γ pas à pas** : les itérations de Γ jusqu'à la sémantique fondée.
+- **ADF vs Dung** : la meilleure approximation de l'ADF par un AF (on garde les attaques, on oublie les supports) et la comparaison des conclusions.
+- **Performance** : une mesure rapide qui compare les méthodes naïve et backtracking, et Tweety en option.
+
 ## Tests
 
 ```bash
@@ -140,7 +149,7 @@ Le protocole complet est dans le notebook (section 7). Les instances sont des AD
 - Le vérificateur est limité à 16 arguments indécis, et le mode exhaustif à 10 arguments.
 - Les instances sont uniquement aléatoires : nous n'avons pas utilisé de benchmark ICCMA pour les ADF.
 - Le pont Tweety est testé sous Linux. Sous Windows, il utilise `minisat.dll`, livré dans le JAR. Sous macOS, Tweety ne fournit pas de bibliothèque native.
-- **Plan B de démonstration** : si Java ou Maven Central sont indisponibles, tout fonctionne sans Tweety. La ligne de commande sans `--tweety`, le notebook et les tests tournent, et les tests Tweety sont sautés. Les sorties du notebook sont déjà enregistrées.
+- **Plan B de démonstration** : si Java ou Maven Central sont indisponibles, tout fonctionne sans Tweety. La ligne de commande sans `--tweety`, le notebook, l'interface Streamlit et les tests tournent, et les tests Tweety sont sautés. Dans l'interface, la case Tweety affiche un avertissement au lieu de planter. Les sorties du notebook sont déjà enregistrées.
 
 ## Licence et références
 
