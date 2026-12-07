@@ -6,36 +6,53 @@ Projet B1 du cours MSMIN5IN43, réalisé en solo par @yougi97. L’attribution o
 
 Chaque émetteur est un sommet, chaque interférence potentielle est une arête et chaque fréquence est une couleur. Deux sommets adjacents doivent recevoir des couleurs différentes. Le but est de minimiser le nombre de fréquences utilisées sous ces hypothèses.
 
-Le démonstrateur doit construire le graphe à partir d’un modèle de propagation simplifié, comparer DSATUR à une résolution exacte par CP-SAT et justifier l’optimalité par une coloration valide à `k` couleurs et une conclusion d’infaisabilité à `k − 1`. Une étude mesurera l’effet des coupes de symétrie.
+Le démonstrateur construit le graphe à partir d’un modèle de propagation simplifié et compare une coloration gloutonne, DSATUR et une résolution exacte par CP-SAT. Les coupes de symétrie sont activables pour la future étude comparative.
 
-## Architecture prévue
+## Architecture
 
 | Composant | Rôle |
 |---|---|
 | `src/instances.py` | Construire les graphes d’interférence avec NetworkX à partir de positions synthétiques et d’un seuil documenté |
-| `src/dsatur.py` | Produire la coloration de référence et une borne supérieure |
+| `src/heuristiques.py` | Comparer le glouton à DSATUR, qui fournit la borne supérieure |
 | `src/solveur.py` | Modéliser la décision à palette fixée, chercher par dichotomie et conserver les statuts du solveur |
 | `src/verification.py` | Contrôler les affectations et recompter les conflits sans dépendre de CP-SAT |
-| `src/experiences.py` | Exécuter le protocole et exporter les mesures |
+| `src/__main__.py` | Lancer un exemple synthétique et produire une image facultative avec Matplotlib |
 | `tests/` | Exécuter les tests avec pytest |
-| `notebooks/` | Présenter les graphes, les mesures et leurs limites avec Matplotlib |
-| `slides/` | Rassembler le support de soutenance |
 
 ## Installation, exécution et tests
 
-Les commandes seront documentées après l’implémentation et vérifiées depuis un environnement propre. Les dépendances et leurs versions seront consignées à cette étape. Le notebook servira de démonstration reproductible.
+Depuis la racine du dépôt, sous PowerShell avec Python 3.12 sur le PATH.
+
+```powershell
+cd groupe-g09
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m src --nombre 3 --graine 9 --cote 10 --seuil 15 --secondes 5 --image outputs/triangle.png
+```
+
+Le projet a été vérifié avec Python 3.12.4. Si `python` désigne une autre version, utiliser le chemin complet de l’exécutable Python 3.12 pour créer l’environnement. Sous Linux ou macOS, les commandes suivantes utilisent `./.venv/bin/python`. L’exemple précédent produit un triangle car la diagonale du carré est inférieure à 15. Utiliser `--sans-symetrie` pour désactiver les coupes, ou `--secondes 0` pour observer le résultat sans recherche CP-SAT.
+
+## Méthodes
+
+- **Instances.** Les positions sont uniformes dans un carré de côté paramétrable, en unités de distance arbitraires. Une arête existe exactement lorsque la distance euclidienne entre deux émetteurs distincts est inférieure ou égale au seuil. Le modèle suppose une interférence binaire, symétrique et identique dans toutes les directions. Il ignore relief, puissance, obstacles et émissions réelles. La construction examine toutes les paires et coûte un temps quadratique.
+- **Glouton et DSATUR.** Le glouton suit l’ordre d’insertion. DSATUR choisit le sommet non coloré qui voit le plus de couleurs distinctes chez ses voisins déjà colorés. À égalité, il choisit le plus grand degré total, puis le premier sommet dans l’ordre d’insertion. Les deux méthodes attribuent le plus petit entier non interdit et mesurent leur temps écoulé.
+- **Décision CP-SAT.** Pour une palette de taille `k`, chaque sommet reçoit une variable entière `c(v) ∈ {0, …, k − 1}`. Pour chaque arête `{u,v}`, le modèle impose `c(u) ≠ c(v)`. La palette interne peut être bornée par le nombre de sommets. Les coupes imposent `c(v₀) = 0` et `c(vᵢ) ≤ 1 + max(c(v₀), …, c(vᵢ₋₁))`. Toute coloration peut être renommée dans l’ordre de première apparition, ce qui conserve les inégalités des arêtes.
+- **Dichotomie et preuve.** La borne supérieure provient de la coloration DSATUR contrôlée. La borne inférieure vaut 0 pour le graphe vide, 1 pour un graphe non vide sans arêtes et 2 dès qu’une arête existe. Une solution permet d’abaisser la borne supérieure au nombre de couleurs effectivement utilisées. Une infaisabilité à `k` élève la borne inférieure à `k + 1`. Le résultat est déclaré optimal seulement si une coloration vérifiée à `k` s’accompagne d’une conclusion explicite d’infaisabilité à `k − 1`. Pour le graphe vide, la palette négative est impossible par définition. Pour un graphe non vide, la palette vide est impossible en présence d’un sommet.
+- **Budget et statuts.** Le budget est partagé entre les tentatives et son décompte démarre avant DSATUR. L’initialisation et la vérification s’exécutent jusqu’à leur terme pour conserver une coloration contrôlée. Une décision indéterminée interrompt la dichotomie et le résultat conserve la meilleure coloration et ses bornes. Le statut CP-SAT `OPTIMAL` sur un modèle de décision indique qu’une palette fixée est faisable. Le statut `MODEL_INVALID` signale une erreur.
+- **Vérification.** Le contrôle indépendant inspecte la couverture des sommets, les entiers de couleur non négatifs et chaque arête. La limite facultative porte sur le nombre de couleurs distinctes. La trace d’infaisabilité repose sur CP-SAT pour les cas non triviaux.
 
 ## Résultats et limites
 
-Phase d’initialisation. Aucune expérience ni exécution de tests applicatifs à ce stade. Le seuil de distance représente un modèle simplifié. Sa sensibilité sera discutée lors de l’analyse. Une petite instance synthétique reproductible servira de démonstration de secours.
+Les 43 tests exécutés sous Windows avec Python 3.12.4 ont réussi. Ils couvrent les graphes d’optimum connu, les colorations erronées, les entrées invalides, la génération reproductible et les statuts du solveur. Les mesures comparatives complètes, le notebook final et les slides sont prévus après cette phase. Le triangle de la commande ci-dessus sert de démonstration de secours.
 
 ## Contributions
 
-@yougi97 est l’unique membre du groupe. Codex a contribué à la lecture des consignes et à la rédaction des documents d’initialisation.
+@yougi97 est l’unique membre du groupe et a validé l’initialisation. Codex a contribué à l’analyse des consignes, au développement du générateur, des colorations, du vérificateur, du solveur, de la démonstration et des tests. La relecture du code, la reproduction locale, l’interprétation des mesures à venir et la préparation de la soutenance restent à valider par l’étudiant.
 
 ## Données, licences et références
 
-Voir le [plan des données](data/README.md) et la [licence du dépôt](../LICENSE). Les versions et licences des dépendances seront consignées avec leur ajout.
+Voir le [plan des données](data/README.md) et la [licence du dépôt](../LICENSE). Dépendances directes et licences déclarées par leurs projets respectifs : NetworkX (BSD-3-Clause), OR-Tools (Apache-2.0), pytest (MIT) et Matplotlib (licence Matplotlib fondée sur celle de la PSF).
 
 - [Fiche B1 du catalogue](../docs/CATALOGUE.md#b1--allocation-de-fréquences-radio--coloration-avec-preuve-doptimalité)
 - W. K. Hale, *Frequency assignment: theory and applications*, 1980.
