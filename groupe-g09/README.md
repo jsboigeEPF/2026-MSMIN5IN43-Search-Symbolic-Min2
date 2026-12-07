@@ -6,7 +6,7 @@ Projet B1 du cours MSMIN5IN43, réalisé en solo par @yougi97. L’attribution o
 
 Chaque émetteur est un sommet, chaque interférence potentielle est une arête et chaque fréquence est une couleur. Deux sommets adjacents doivent recevoir des couleurs différentes. Le but est de minimiser le nombre de fréquences utilisées sous ces hypothèses.
 
-Le démonstrateur construit le graphe à partir d’un modèle de propagation simplifié et compare une coloration gloutonne, DSATUR et une résolution exacte par CP-SAT. Les coupes de symétrie sont activables pour la future étude comparative.
+Le démonstrateur construit le graphe à partir d’un modèle de propagation simplifié et compare une coloration gloutonne, DSATUR et une résolution exacte par CP-SAT. Le benchmark compare CP-SAT avec et sans coupes de symétrie.
 
 ## Architecture
 
@@ -43,6 +43,12 @@ Depuis `groupe-g09/`, installer les outils Jupyter et ouvrir le notebook.
 ```
 
 Le notebook utilise par défaut le profil rapide. Il génère ses données et ses figures localement, sans API. Le [guide de démonstration](DEMONSTRATION.md) décrit le parcours de soutenance et la génération d’une copie HTML de secours.
+
+## Soutenance et remise
+
+- [Diapositives PowerPoint](slides/soutenance_g09.pptx) et [version PDF](slides/soutenance_g09.pdf)
+- [Discours, démonstration et questions possibles](SOUTENANCE.md)
+- [Matrice de conformité du projet](AUDIT-FINAL.md)
 
 ## Méthodes
 
