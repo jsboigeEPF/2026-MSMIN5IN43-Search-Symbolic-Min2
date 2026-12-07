@@ -17,6 +17,7 @@ Le démonstrateur construit le graphe à partir d’un modèle de propagation si
 | `src/solveur.py` | Modéliser la décision à palette fixée, chercher par dichotomie et conserver les statuts du solveur |
 | `src/verification.py` | Contrôler les affectations et recompter les conflits sans dépendre de CP-SAT |
 | `src/__main__.py` | Lancer un exemple synthétique et produire une image facultative avec Matplotlib |
+| `src/benchmark.py`, `src/graphiques.py` | Comparer les quatre configurations, exporter les mesures et tracer les graphiques |
 | `tests/` | Exécuter les tests avec pytest |
 
 ## Installation, exécution et tests
@@ -44,11 +45,13 @@ Le projet a été vérifié avec Python 3.12.4. Si `python` désigne une autre v
 
 ## Résultats et limites
 
-Les 43 tests exécutés sous Windows avec Python 3.12.4 ont réussi. Ils couvrent les graphes d’optimum connu, les colorations erronées, les entrées invalides, la génération reproductible et les statuts du solveur. Les mesures comparatives complètes, le notebook final et les slides sont prévus après cette phase. Le triangle de la commande ci-dessus sert de démonstration de secours.
+Les 53 tests exécutés sous Windows avec Python 3.12.4 ont réussi. Ils couvrent le moteur, la reproductibilité du protocole, le traitement des preuves manquantes et l’export des résultats. Le triangle de la commande ci-dessus sert de démonstration de secours.
+
+Depuis `groupe-g09/`, lancer `.\.venv\Scripts\python.exe -m src.benchmark --mode rapide` pour 8 graphes ou remplacer `rapide` par `complet` pour 36 graphes. Les résultats, le protocole et les commandes détaillées sont présentés dans [l’analyse expérimentale](ANALYSE.md). Sur le profil complet, au moins une configuration a prouvé l’optimum sur 31 graphes. DSATUR dépasse l’optimum d’une couleur sur deux de ces graphes. Les 144 colorations ont été vérifiées sans conflit.
 
 ## Contributions
 
-@yougi97 est l’unique membre du groupe et a validé l’initialisation. Codex a contribué à l’analyse des consignes, au développement du générateur, des colorations, du vérificateur, du solveur, de la démonstration et des tests. La relecture du code, la reproduction locale, l’interprétation des mesures à venir et la préparation de la soutenance restent à valider par l’étudiant.
+@yougi97 est l’unique membre du groupe. Codex a contribué à l’analyse des consignes, au moteur, au vérificateur, à la démonstration, au benchmark, aux figures et aux tests. Les mesures ont été produites en exécutant le protocole. La relecture du code, la reproduction locale, la validation de l’analyse et la préparation de la soutenance restent à valider par l’étudiant.
 
 ## Données, licences et références
 
