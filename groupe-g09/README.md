@@ -18,6 +18,7 @@ Le démonstrateur construit le graphe à partir d’un modèle de propagation si
 | `src/verification.py` | Contrôler les affectations et recompter les conflits sans dépendre de CP-SAT |
 | `src/__main__.py` | Lancer un exemple synthétique et produire une image facultative avec Matplotlib |
 | `src/benchmark.py`, `src/graphiques.py` | Comparer les quatre configurations, exporter les mesures et tracer les graphiques |
+| `notebooks/01_demonstration_b1.ipynb` | Présenter le modèle, les preuves sur deux petits graphes et le benchmark |
 | `tests/` | Exécuter les tests avec pytest |
 
 ## Installation, exécution et tests
@@ -33,6 +34,15 @@ python -m venv .venv
 ```
 
 Le projet a été vérifié avec Python 3.12.4. Si `python` désigne une autre version, utiliser le chemin complet de l’exécutable Python 3.12 pour créer l’environnement. Sous Linux ou macOS, les commandes suivantes utilisent `./.venv/bin/python`. L’exemple précédent produit un triangle car la diagonale du carré est inférieure à 15. Utiliser `--sans-symetrie` pour désactiver les coupes, ou `--secondes 0` pour observer le résultat sans recherche CP-SAT.
+
+Depuis `groupe-g09/`, installer les outils Jupyter et ouvrir le notebook.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-notebook.txt
+.\.venv\Scripts\python.exe -m notebook notebooks/01_demonstration_b1.ipynb
+```
+
+Le notebook utilise par défaut le profil rapide. Il génère ses données et ses figures localement, sans API. Le [guide de démonstration](DEMONSTRATION.md) décrit le parcours de soutenance et la génération d’une copie HTML de secours.
 
 ## Méthodes
 
@@ -51,7 +61,7 @@ Depuis `groupe-g09/`, lancer `.\.venv\Scripts\python.exe -m src.benchmark --mode
 
 ## Contributions
 
-@yougi97 est l’unique membre du groupe. Codex a contribué à l’analyse des consignes, au moteur, au vérificateur, à la démonstration, au benchmark, aux figures et aux tests. Les mesures ont été produites en exécutant le protocole. La relecture du code, la reproduction locale, la validation de l’analyse et la préparation de la soutenance restent à valider par l’étudiant.
+@yougi97 est l’unique membre du groupe et a validé le rapport de phase 4. Codex a contribué à l’analyse des consignes, au moteur, au vérificateur, au benchmark, aux figures, aux tests, au notebook et au guide de démonstration. Les mesures proviennent des exécutions du protocole. La relecture du code, la prise en main du notebook et la préparation de la soutenance restent à valider par l’étudiant.
 
 ## Données, licences et références
 

@@ -1,0 +1,7 @@
+# Python 3.12. Outils de démonstration et d'exécution de bout en bout.
+-r requirements.txt
+ipykernel==6.30.1
+ipython==9.19.1
+nbconvert==7.16.6
+nbformat==5.10.4
+notebook==7.4.7
