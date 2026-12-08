@@ -66,7 +66,7 @@ def show_grid(x, reveal, key):
 st.set_page_config(page_title='SudokuGen | G05', layout='wide')
 st.title('SudokuGen - G05 / B3')
 st.caption('Search & Symbolic · Génération sous contraintes, unicité et calibration')
-generation, results, proof = st.tabs(['Générateur'])
+generation, = st.tabs(['Générateur'])
 
 with generation:
     with st.form('generation'):
