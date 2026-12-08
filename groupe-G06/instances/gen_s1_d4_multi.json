@@ -1,0 +1,325 @@
+{
+  "name": "gen-s1-d4-b3",
+  "mode": "min_machines",
+  "targets": {
+    "item-1": 0.16,
+    "item-2": 0.16
+  },
+  "machine_limit_total": null,
+  "max_per_group": 500,
+  "supply": {
+    "minerai-0": null,
+    "minerai-1": null,
+    "minerai-2": null
+  },
+  "machines": {
+    "asm-lent": {
+      "name": "asm-lent",
+      "category": "crafting",
+      "speed": 0.5,
+      "cost": 2,
+      "limit": null
+    },
+    "asm-moyen": {
+      "name": "asm-moyen",
+      "category": "crafting",
+      "speed": 0.75,
+      "cost": 4,
+      "limit": null
+    },
+    "asm-rapide": {
+      "name": "asm-rapide",
+      "category": "crafting",
+      "speed": 1.25,
+      "cost": 10,
+      "limit": null
+    },
+    "four-pierre": {
+      "name": "four-pierre",
+      "category": "smelting",
+      "speed": 1.0,
+      "cost": 1,
+      "limit": null
+    },
+    "four-acier": {
+      "name": "four-acier",
+      "category": "smelting",
+      "speed": 2.0,
+      "cost": 3,
+      "limit": null
+    }
+  },
+  "items": {
+    "minerai-0": {
+      "name": "minerai-0",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "minerai-1": {
+      "name": "minerai-1",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "minerai-2": {
+      "name": "minerai-2",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-1": {
+      "name": "item-1",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-2": {
+      "name": "item-2",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-3": {
+      "name": "item-3",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-4": {
+      "name": "item-4",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-5": {
+      "name": "item-5",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-6": {
+      "name": "item-6",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-7": {
+      "name": "item-7",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-8": {
+      "name": "item-8",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-9": {
+      "name": "item-9",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-10": {
+      "name": "item-10",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-11": {
+      "name": "item-11",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-12": {
+      "name": "item-12",
+      "fluid": false,
+      "loss": 0.0
+    }
+  },
+  "recipes": [
+    {
+      "name": "r-item-1",
+      "inputs": {
+        "item-3": 2.0
+      },
+      "outputs": {
+        "item-1": 1.0
+      },
+      "time": 3.2,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-2",
+      "inputs": {
+        "item-4": 5.0
+      },
+      "outputs": {
+        "item-2": 2.0
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-3",
+      "inputs": {
+        "item-5": 1.0,
+        "minerai-1": 1.0
+      },
+      "outputs": {
+        "item-3": 1.0
+      },
+      "time": 3.2,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-4",
+      "inputs": {
+        "item-6": 4.0,
+        "item-7": 1.0
+      },
+      "outputs": {
+        "item-4": 1.0
+      },
+      "time": 1.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-5",
+      "inputs": {
+        "item-8": 2.0,
+        "item-9": 3.0
+      },
+      "outputs": {
+        "item-5": 1.0
+      },
+      "time": 10.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-6",
+      "inputs": {
+        "item-10": 3.0
+      },
+      "outputs": {
+        "item-6": 2.0
+      },
+      "time": 10.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-7",
+      "inputs": {
+        "item-11": 4.0,
+        "item-12": 4.0
+      },
+      "outputs": {
+        "item-7": 1.0
+      },
+      "time": 10.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-8",
+      "inputs": {
+        "minerai-2": 1.0,
+        "minerai-1": 2.0
+      },
+      "outputs": {
+        "item-8": 1.0
+      },
+      "time": 5.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-8-alt",
+      "inputs": {
+        "minerai-2": 4.0
+      },
+      "outputs": {
+        "item-8": 2.0
+      },
+      "time": 10.0,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-9",
+      "inputs": {
+        "minerai-1": 1.0
+      },
+      "outputs": {
+        "item-9": 1.0
+      },
+      "time": 5.0,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-10",
+      "inputs": {
+        "minerai-2": 1.0,
+        "minerai-0": 2.0
+      },
+      "outputs": {
+        "item-10": 1.0
+      },
+      "time": 1.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-11",
+      "inputs": {
+        "minerai-0": 2.0,
+        "minerai-2": 2.0
+      },
+      "outputs": {
+        "item-11": 2.0
+      },
+      "time": 10.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-12",
+      "inputs": {
+        "minerai-0": 4.0,
+        "minerai-2": 2.0
+      },
+      "outputs": {
+        "item-12": 1.0
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    }
+  ],
+  "belts": [
+    {
+      "name": "lent",
+      "capacity": 15,
+      "cost": 1
+    },
+    {
+      "name": "rapide",
+      "capacity": 30,
+      "cost": 2.5
+    },
+    {
+      "name": "express",
+      "capacity": 45,
+      "cost": 4.5
+    }
+  ]
+}

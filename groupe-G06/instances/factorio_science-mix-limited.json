@@ -1,0 +1,255 @@
+{
+  "name": "science-mix-limited",
+  "mode": "max_output",
+  "targets": {
+    "automation-science-pack": 1.0,
+    "logistic-science-pack": 1.0
+  },
+  "machine_limit_total": 60,
+  "max_per_group": 500,
+  "supply": {
+    "iron-ore": null,
+    "copper-ore": null
+  },
+  "machines": {
+    "assembling-machine-1": {
+      "name": "assembling-machine-1",
+      "category": "crafting",
+      "speed": 0.5,
+      "cost": 2,
+      "limit": null
+    },
+    "assembling-machine-2": {
+      "name": "assembling-machine-2",
+      "category": "crafting",
+      "speed": 0.75,
+      "cost": 4,
+      "limit": null
+    },
+    "assembling-machine-3": {
+      "name": "assembling-machine-3",
+      "category": "crafting",
+      "speed": 1.25,
+      "cost": 10,
+      "limit": null
+    },
+    "stone-furnace": {
+      "name": "stone-furnace",
+      "category": "smelting",
+      "speed": 1.0,
+      "cost": 1,
+      "limit": null
+    },
+    "steel-furnace": {
+      "name": "steel-furnace",
+      "category": "smelting",
+      "speed": 2.0,
+      "cost": 3,
+      "limit": null
+    },
+    "electric-furnace": {
+      "name": "electric-furnace",
+      "category": "smelting",
+      "speed": 2.0,
+      "cost": 5,
+      "limit": null
+    },
+    "chemical-plant": {
+      "name": "chemical-plant",
+      "category": "chemistry",
+      "speed": 1.0,
+      "cost": 5,
+      "limit": null
+    },
+    "oil-refinery": {
+      "name": "oil-refinery",
+      "category": "oil-processing",
+      "speed": 1.0,
+      "cost": 10,
+      "limit": null
+    }
+  },
+  "items": {
+    "automation-science-pack": {
+      "name": "automation-science-pack",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "copper-cable": {
+      "name": "copper-cable",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "copper-ore": {
+      "name": "copper-ore",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "copper-plate": {
+      "name": "copper-plate",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "electronic-circuit": {
+      "name": "electronic-circuit",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "inserter": {
+      "name": "inserter",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "iron-gear-wheel": {
+      "name": "iron-gear-wheel",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "iron-ore": {
+      "name": "iron-ore",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "iron-plate": {
+      "name": "iron-plate",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "logistic-science-pack": {
+      "name": "logistic-science-pack",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "transport-belt": {
+      "name": "transport-belt",
+      "fluid": false,
+      "loss": 0.0
+    }
+  },
+  "recipes": [
+    {
+      "name": "logistic-science-pack",
+      "inputs": {
+        "inserter": 1,
+        "transport-belt": 1
+      },
+      "outputs": {
+        "logistic-science-pack": 1
+      },
+      "time": 6,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "transport-belt",
+      "inputs": {
+        "iron-plate": 1,
+        "iron-gear-wheel": 1
+      },
+      "outputs": {
+        "transport-belt": 2
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "iron-gear-wheel",
+      "inputs": {
+        "iron-plate": 2
+      },
+      "outputs": {
+        "iron-gear-wheel": 1
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "iron-plate",
+      "inputs": {
+        "iron-ore": 1
+      },
+      "outputs": {
+        "iron-plate": 1
+      },
+      "time": 3.2,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "inserter",
+      "inputs": {
+        "electronic-circuit": 1,
+        "iron-gear-wheel": 1,
+        "iron-plate": 1
+      },
+      "outputs": {
+        "inserter": 1
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "electronic-circuit",
+      "inputs": {
+        "iron-plate": 1,
+        "copper-cable": 3
+      },
+      "outputs": {
+        "electronic-circuit": 1
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "copper-cable",
+      "inputs": {
+        "copper-plate": 1
+      },
+      "outputs": {
+        "copper-cable": 2
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "copper-plate",
+      "inputs": {
+        "copper-ore": 1
+      },
+      "outputs": {
+        "copper-plate": 1
+      },
+      "time": 3.2,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "automation-science-pack",
+      "inputs": {
+        "copper-plate": 1,
+        "iron-gear-wheel": 1
+      },
+      "outputs": {
+        "automation-science-pack": 1
+      },
+      "time": 5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    }
+  ],
+  "belts": null
+}

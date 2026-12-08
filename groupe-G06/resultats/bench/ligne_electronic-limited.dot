@@ -1,0 +1,19 @@
+digraph ligne {
+  rankdir=LR; splines=true; nodesep=0.35; ranksep=0.9;
+  labelloc="t"; label="electronic-limited — cpsat"; fontname="Helvetica"; fontsize=18;
+  node [fontname="Helvetica", fontsize=10, style="filled,rounded", shape=box];
+  edge [fontname="Helvetica", fontsize=9, color="#555555"];
+  n0 [label="iron-ore\n6.67/s", fillcolor="#d4ac6e", shape=invhouse];
+  n1 [label="copper-ore\n10/s", fillcolor="#d4ac6e", shape=invhouse];
+  n2 [label="electronic-circuit\n7×asm1\n6.67 crafts/s · util 95%\nmarge +5%", fillcolor="#f39c12", shape=box];
+  n3 [label="GOULOT\ncopper-plate\n8×stone-four + 12×steel-four\n10 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n4 [label="GOULOT\ncopper-cable\n10×asm1\n10 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n5 [label="iron-plate\n22×stone-four\n6.67 crafts/s · util 97%\nmarge +3%", fillcolor="#f39c12", shape=box];
+  n6 [label="SORTIE electronic-circuit\n6.67/s", fillcolor="#3498db", shape=house, fontcolor="white"];
+  n0 -> n5 [label="iron-ore 6.67/s", penwidth=2.58];
+  n1 -> n3 [label="copper-ore 10/s", penwidth=3.16];
+  n2 -> n6 [label="electronic-circuit 6.67/s", penwidth=2.58];
+  n3 -> n4 [label="copper-plate 10/s", penwidth=3.16];
+  n4 -> n2 [label="copper-cable 20/s", penwidth=4.47];
+  n5 -> n2 [label="iron-plate 6.67/s", penwidth=2.58];
+}

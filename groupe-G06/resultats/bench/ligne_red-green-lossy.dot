@@ -1,0 +1,36 @@
+digraph ligne {
+  rankdir=LR; splines=true; nodesep=0.35; ranksep=0.9;
+  labelloc="t"; label="red-green-lossy — cpsat"; fontname="Helvetica"; fontsize=18;
+  node [fontname="Helvetica", fontsize=10, style="filled,rounded", shape=box];
+  edge [fontname="Helvetica", fontsize=9, color="#555555"];
+  n0 [label="iron-ore\n8.06/s", fillcolor="#d4ac6e", shape=invhouse];
+  n1 [label="copper-ore\n2.7/s", fillcolor="#d4ac6e", shape=invhouse];
+  n2 [label="iron-gear-wheel\n3×asm1\n2.64 crafts/s · util 89%\nmarge +14%", fillcolor="#27ae60", shape=box];
+  n3 [label="iron-plate\n26×stone-four\n8.06 crafts/s · util 100%\nmarge +1%", fillcolor="#f39c12", shape=box];
+  n4 [label="transport-belt\n1×asm1\n0.521 crafts/s · util 52%\nmarge +92%", fillcolor="#27ae60", shape=box];
+  n5 [label="automation-science-pack\n9×asm1 + 1×asm2\n1.02 crafts/s · util 100%\nmarge +3%", fillcolor="#f39c12", shape=box];
+  n6 [label="logistic-science-pack\n11×asm1 + 1×asm2\n1.02 crafts/s · util 100%\nmarge +2%", fillcolor="#f39c12", shape=box];
+  n7 [label="copper-cable\n2×asm1\n1.63 crafts/s · util 81%\nmarge +23%", fillcolor="#27ae60", shape=box];
+  n8 [label="electronic-circuit\n1×asm2\n1.06 crafts/s · util 71%\nmarge +41%", fillcolor="#27ae60", shape=box];
+  n9 [label="copper-plate\n9×stone-four\n2.7 crafts/s · util 96%\nmarge +4%", fillcolor="#f39c12", shape=box];
+  n10 [label="inserter\n1×asm2\n1.04 crafts/s · util 70%\nmarge +44%", fillcolor="#27ae60", shape=box];
+  n11 [label="SORTIE automation-science-pack\n1/s", fillcolor="#3498db", shape=house, fontcolor="white"];
+  n12 [label="SORTIE logistic-science-pack\n1/s", fillcolor="#3498db", shape=house, fontcolor="white"];
+  n0 -> n3 [label="iron-ore 8.06/s", penwidth=2.84];
+  n1 -> n9 [label="copper-ore 2.7/s", penwidth=1.64];
+  n2 -> n4 [label="iron-gear-wheel 0.521/s", penwidth=1.00];
+  n2 -> n10 [label="iron-gear-wheel 1.04/s", penwidth=1.02];
+  n2 -> n5 [label="iron-gear-wheel 1.02/s", penwidth=1.01];
+  n3 -> n4 [label="iron-plate 0.521/s", penwidth=1.00];
+  n3 -> n2 [label="iron-plate 5.27/s", penwidth=2.30];
+  n3 -> n10 [label="iron-plate 1.04/s", penwidth=1.02];
+  n3 -> n8 [label="iron-plate 1.06/s", penwidth=1.03];
+  n4 -> n6 [label="transport-belt 1.02/s", penwidth=1.01];
+  n5 -> n11 [label="automation-science-pack 1/s", penwidth=1.00];
+  n6 -> n12 [label="logistic-science-pack 1/s", penwidth=1.00];
+  n7 -> n8 [label="copper-cable 3.19/s", penwidth=1.79];
+  n8 -> n10 [label="electronic-circuit 1.04/s", penwidth=1.02];
+  n9 -> n7 [label="copper-plate 1.63/s", penwidth=1.28];
+  n9 -> n5 [label="copper-plate 1.02/s", penwidth=1.01];
+  n10 -> n6 [label="inserter 1.02/s", penwidth=1.01];
+}

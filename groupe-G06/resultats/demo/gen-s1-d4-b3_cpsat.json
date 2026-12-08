@@ -1,0 +1,121 @@
+{
+  "method": "cpsat",
+  "status": "OPTIMAL",
+  "rates": {
+    "r-item-1": 0.16,
+    "r-item-2": 0.08,
+    "r-item-3": 0.32,
+    "r-item-4": 0.4,
+    "r-item-5": 0.32,
+    "r-item-6": 0.8,
+    "r-item-7": 0.4,
+    "r-item-8": 0.0,
+    "r-item-8-alt": 0.32,
+    "r-item-9": 0.96,
+    "r-item-10": 2.4,
+    "r-item-11": 0.8,
+    "r-item-12": 1.6
+  },
+  "machines": {
+    "r-item-1": {
+      "asm-moyen": 1
+    },
+    "r-item-2": {
+      "asm-lent": 1
+    },
+    "r-item-3": {
+      "asm-lent": 1,
+      "asm-moyen": 1
+    },
+    "r-item-4": {
+      "asm-lent": 1
+    },
+    "r-item-5": {
+      "asm-lent": 5,
+      "asm-moyen": 1
+    },
+    "r-item-6": {
+      "asm-lent": 16
+    },
+    "r-item-7": {
+      "asm-lent": 8
+    },
+    "r-item-8-alt": {
+      "four-pierre": 4
+    },
+    "r-item-9": {
+      "four-pierre": 5
+    },
+    "r-item-10": {
+      "asm-lent": 5
+    },
+    "r-item-11": {
+      "asm-lent": 16
+    },
+    "r-item-12": {
+      "asm-lent": 2
+    }
+  },
+  "supply": {
+    "minerai-0": 12.8,
+    "minerai-1": 1.28,
+    "minerai-2": 8.48
+  },
+  "outputs": {
+    "item-1": 0.16,
+    "item-2": 0.16
+  },
+  "belts": {
+    "minerai-0": {
+      "lent": 1
+    },
+    "minerai-1": {
+      "lent": 1
+    },
+    "minerai-2": {
+      "lent": 1
+    },
+    "item-1": {
+      "lent": 1
+    },
+    "item-2": {
+      "lent": 1
+    },
+    "item-3": {
+      "lent": 1
+    },
+    "item-4": {
+      "lent": 1
+    },
+    "item-5": {
+      "lent": 1
+    },
+    "item-6": {
+      "lent": 1
+    },
+    "item-7": {
+      "lent": 1
+    },
+    "item-8": {
+      "lent": 1
+    },
+    "item-9": {
+      "lent": 1
+    },
+    "item-10": {
+      "lent": 1
+    },
+    "item-11": {
+      "lent": 1
+    },
+    "item-12": {
+      "lent": 1
+    }
+  },
+  "objectives": {
+    "cout": 146,
+    "machines": 67
+  },
+  "solve_time": 0.0874431550000736,
+  "integral": true
+}

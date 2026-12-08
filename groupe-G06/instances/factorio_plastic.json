@@ -1,0 +1,183 @@
+{
+  "name": "plastic",
+  "mode": "min_machines",
+  "targets": {
+    "plastic-bar": 10.0
+  },
+  "machine_limit_total": null,
+  "max_per_group": 500,
+  "supply": {
+    "coal": null,
+    "crude-oil": null,
+    "water": null
+  },
+  "machines": {
+    "assembling-machine-1": {
+      "name": "assembling-machine-1",
+      "category": "crafting",
+      "speed": 0.5,
+      "cost": 2,
+      "limit": null
+    },
+    "assembling-machine-2": {
+      "name": "assembling-machine-2",
+      "category": "crafting",
+      "speed": 0.75,
+      "cost": 4,
+      "limit": null
+    },
+    "assembling-machine-3": {
+      "name": "assembling-machine-3",
+      "category": "crafting",
+      "speed": 1.25,
+      "cost": 10,
+      "limit": null
+    },
+    "stone-furnace": {
+      "name": "stone-furnace",
+      "category": "smelting",
+      "speed": 1.0,
+      "cost": 1,
+      "limit": null
+    },
+    "steel-furnace": {
+      "name": "steel-furnace",
+      "category": "smelting",
+      "speed": 2.0,
+      "cost": 3,
+      "limit": null
+    },
+    "electric-furnace": {
+      "name": "electric-furnace",
+      "category": "smelting",
+      "speed": 2.0,
+      "cost": 5,
+      "limit": null
+    },
+    "chemical-plant": {
+      "name": "chemical-plant",
+      "category": "chemistry",
+      "speed": 1.0,
+      "cost": 5,
+      "limit": null
+    },
+    "oil-refinery": {
+      "name": "oil-refinery",
+      "category": "oil-processing",
+      "speed": 1.0,
+      "cost": 10,
+      "limit": null
+    }
+  },
+  "items": {
+    "coal": {
+      "name": "coal",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "crude-oil": {
+      "name": "crude-oil",
+      "fluid": true,
+      "loss": 0.0
+    },
+    "heavy-oil": {
+      "name": "heavy-oil",
+      "fluid": true,
+      "loss": 0.0
+    },
+    "light-oil": {
+      "name": "light-oil",
+      "fluid": true,
+      "loss": 0.0
+    },
+    "petroleum-gas": {
+      "name": "petroleum-gas",
+      "fluid": true,
+      "loss": 0.0
+    },
+    "plastic-bar": {
+      "name": "plastic-bar",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "water": {
+      "name": "water",
+      "fluid": true,
+      "loss": 0.0
+    }
+  },
+  "recipes": [
+    {
+      "name": "plastic-bar",
+      "inputs": {
+        "petroleum-gas": 20,
+        "coal": 1
+      },
+      "outputs": {
+        "plastic-bar": 2
+      },
+      "time": 1,
+      "category": "chemistry",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "basic-oil-processing",
+      "inputs": {
+        "crude-oil": 100
+      },
+      "outputs": {
+        "petroleum-gas": 45
+      },
+      "time": 5,
+      "category": "oil-processing",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "advanced-oil-processing",
+      "inputs": {
+        "crude-oil": 100,
+        "water": 50
+      },
+      "outputs": {
+        "heavy-oil": 25,
+        "light-oil": 45,
+        "petroleum-gas": 55
+      },
+      "time": 5,
+      "category": "oil-processing",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "light-oil-cracking",
+      "inputs": {
+        "water": 30,
+        "light-oil": 30
+      },
+      "outputs": {
+        "petroleum-gas": 20
+      },
+      "time": 2,
+      "category": "chemistry",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "heavy-oil-cracking",
+      "inputs": {
+        "water": 30,
+        "heavy-oil": 40
+      },
+      "outputs": {
+        "light-oil": 30
+      },
+      "time": 2,
+      "category": "chemistry",
+      "productivity": 0.0,
+      "machines": null
+    }
+  ],
+  "belts": null
+}

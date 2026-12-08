@@ -1,0 +1,19 @@
+digraph ligne {
+  rankdir=LR; splines=true; nodesep=0.35; ranksep=0.9;
+  labelloc="t"; label="red-science — cpsat"; fontname="Helvetica"; fontsize=18;
+  node [fontname="Helvetica", fontsize=10, style="filled,rounded", shape=box];
+  edge [fontname="Helvetica", fontsize=9, color="#555555"];
+  n0 [label="iron-ore\n2/s", fillcolor="#d4ac6e", shape=invhouse];
+  n1 [label="copper-ore\n1/s", fillcolor="#d4ac6e", shape=invhouse];
+  n2 [label="GOULOT\niron-gear-wheel\n1×asm1\n1 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n3 [label="GOULOT\nautomation-science-pack\n10×asm1\n1 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n4 [label="iron-plate\n7×stone-four\n2 crafts/s · util 91%\nmarge +9%", fillcolor="#f39c12", shape=box];
+  n5 [label="copper-plate\n4×stone-four\n1 crafts/s · util 80%\nmarge +25%", fillcolor="#27ae60", shape=box];
+  n6 [label="SORTIE automation-science-pack\n1/s", fillcolor="#3498db", shape=house, fontcolor="white"];
+  n0 -> n4 [label="iron-ore 2/s", penwidth=1.41];
+  n1 -> n5 [label="copper-ore 1/s", penwidth=1.00];
+  n2 -> n3 [label="iron-gear-wheel 1/s", penwidth=1.00];
+  n3 -> n6 [label="automation-science-pack 1/s", penwidth=1.00];
+  n4 -> n2 [label="iron-plate 2/s", penwidth=1.41];
+  n5 -> n3 [label="copper-plate 1/s", penwidth=1.00];
+}

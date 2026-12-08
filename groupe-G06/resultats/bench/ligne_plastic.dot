@@ -1,0 +1,27 @@
+digraph ligne {
+  rankdir=LR; splines=true; nodesep=0.35; ranksep=0.9;
+  labelloc="t"; label="plastic — cpsat"; fontname="Helvetica"; fontsize=18;
+  node [fontname="Helvetica", fontsize=10, style="filled,rounded", shape=box];
+  edge [fontname="Helvetica", fontsize=9, color="#555555"];
+  n0 [label="coal\n5/s", fillcolor="#d4ac6e", shape=invhouse];
+  n1 [label="crude-oil\n118/s", fillcolor="#d4ac6e", shape=invhouse];
+  n2 [label="water\n112/s", fillcolor="#d4ac6e", shape=invhouse];
+  n3 [label="light-oil-cracking\n4×chimie\n1.76 crafts/s · util 88%\nmarge +54940%", fillcolor="#27ae60", shape=box];
+  n4 [label="GOULOT\nplastic-bar\n5×chimie\n5 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n5 [label="advanced-oil-processing\n6×raffinerie\n1.18 crafts/s · util 100%\nmarge +44963%", fillcolor="#f39c12", shape=box];
+  n6 [label="SORTIE plastic-bar\n10/s", fillcolor="#3498db", shape=house, fontcolor="white"];
+  n7 [label="surplus heavy-oil\n29.4/s", fillcolor="#bdc3c7", shape=note];
+  n8 [label="surplus light-oil\n0.045/s", fillcolor="#bdc3c7", shape=note];
+  n9 [label="surplus petroleum-gas\n0.015/s", fillcolor="#bdc3c7", shape=note];
+  n0 -> n4 [label="coal 5/s", penwidth=2.24];
+  n1 -> n5 [label="crude-oil 118/s", penwidth=5.00];
+  n2 -> n5 [label="water 58.8/s", penwidth=5.00];
+  n2 -> n3 [label="water 52.9/s", penwidth=5.00];
+  n3 -> n4 [label="petroleum-gas 35.3/s", penwidth=5.00];
+  n4 -> n6 [label="plastic-bar 10/s", penwidth=3.16];
+  n5 -> n3 [label="light-oil 52.9/s", penwidth=5.00];
+  n5 -> n4 [label="petroleum-gas 64.7/s", penwidth=5.00];
+  n5 -> n7 [label="heavy-oil 29.4/s", penwidth=5.00, style=dashed, color="#999999"];
+  n5 -> n8 [label="light-oil 0.045/s", penwidth=1.00, style=dashed, color="#999999"];
+  n5 -> n9 [label="petroleum-gas 0.015/s", penwidth=1.00, style=dashed, color="#999999"];
+}
