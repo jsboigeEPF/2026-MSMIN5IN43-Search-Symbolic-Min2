@@ -1,0 +1,128 @@
+"""Task 3 - Computer equipment configuration generation.
+
+This module only prepares the inputs of the shared generation engine
+(prompt, JSON Schema for M2, GBNF grammar for M3). It contains no LLM
+engine and never reads ``case.expected``.
+"""
+
+import json
+from pathlib import Path
+
+from src.contracts import TestCase
+
+
+ROOT = Path(__file__).resolve().parents[2]
+CATALOG_PATH = ROOT / "data" / "catalog.json"
+GRAMMAR_PATH = ROOT / "src" / "grammars" / "config.gbnf"
+
+# Mandatory equipment (constraint C9), in the order used by the grammar.
+CATEGORIES = ("laptop", "monitor", "keyboard", "mouse")
+
+
+def load_catalog() -> list[dict]:
+    """Load the shared synthetic catalog."""
+    return json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+
+
+def build_schema(catalog: list[dict]) -> dict:
+    """Build the M2 JSON Schema: a configuration OR an explicit refusal.
+
+    The schema restricts identifiers to those of the right category
+    (structure). It deliberately says nothing about budget, stock,
+    hardware requirements or connection compatibility.
+    """
+    properties = {
+        category: {
+            "type": "string",
+            "enum": [p["id"] for p in catalog if p["category"] == category],
+        }
+        for category in CATEGORIES
+    }
+    return {
+        "anyOf": [
+            {
+                "type": "object",
+                "properties": properties,
+                "required": list(CATEGORIES),
+                "additionalProperties": False,
+            },
+            {
+                "type": "object",
+                "properties": {"no_solution": {"type": "boolean", "enum": [True]}},
+                "required": ["no_solution"],
+                "additionalProperties": False,
+            },
+        ]
+    }
+
+
+CONFIG_SCHEMA = build_schema(load_catalog())
+
+
+def load_grammar() -> str:
+    """Return the explicit GBNF grammar used by M3."""
+    return GRAMMAR_PATH.read_text(encoding="utf-8")
+
+
+def _describe(product: dict) -> str:
+    """Readable catalog row; retain every public attribute except the name."""
+    fields = [
+        f"{key}={json.dumps(value)}"
+        for key, value in product.items()
+        if key not in ("id", "name", "category")
+    ]
+    return product["id"] + " | " + " | ".join(fields)
+
+
+def build_prompt(case: TestCase) -> str:
+    """V2 prompt shared by all methods; use public inputs only.
+
+    Designed after examining V1: this is a development comparison,
+    not an independent evaluation. No feasibility oracle is used here.
+    """
+    requirements = case.context.get("requirements", {})
+    products = load_catalog()
+    catalog = "\n\n".join(
+        category.upper() + "\n" + "\n".join(
+            _describe(product) for product in products
+            if product["category"] == category
+        )
+        for category in CATEGORIES
+    )
+
+    return f"""Select a complete computer workstation from the catalog below.
+Choose exactly one laptop, one monitor, one keyboard and one mouse.
+Any combination satisfying ALL rules is acceptable; no optimization is required.
+Prices are in euros. Each selected product represents one unit.
+
+Mandatory checks before answering (perform these checks silently):
+1. Read the public requirements. Use only catalog IDs in their own categories.
+2. Check stock for EACH of the four products: stock must be >= 1.
+   A cheap or powerful product with stock=0 cannot be selected.
+3. Check laptop ram_gb >= min_ram_gb and storage_gb >= min_storage_gb,
+   whenever those minima are given. Check monitor screen_inches >=
+   min_screen_inches whenever given. These are inclusive minimum values.
+4. Check EACH peripheral: the monitor connection, keyboard connection and
+   mouse connection must each appear in the selected laptop's ports list.
+   No adapter or unlisted port is allowed. Only connection types are checked,
+   not the number of physical ports.
+5. Add ALL FOUR prices: laptop + monitor + keyboard + mouse.
+   That total must be <= max_budget. Equality is allowed.
+6. If a candidate fails ANY check, try other catalog combinations.
+   Rejecting one candidate does not prove that the request is impossible.
+   Return no_solution only if NO combination satisfies ALL checks together.
+   If any valid combination exists, return a configuration, never a refusal.
+
+Catalog by category (all products, including unavailable products):
+{catalog}
+
+Public requirements: {json.dumps(requirements, sort_keys=True)}
+User request: {case.prompt}
+
+Final response contract:
+Return exactly ONE raw JSON object. Start with {{ and end with }}.
+No Markdown fences, no backticks, no explanation, no heading, no extra fields.
+For a valid configuration use exactly the keys laptop, monitor, keyboard, mouse;
+each value must be one actual catalog ID, not a price or a product description.
+Only when no valid combination exists, return exactly {{"no_solution": true}}.
+Do not print your checks or calculations. Return the raw JSON object now."""

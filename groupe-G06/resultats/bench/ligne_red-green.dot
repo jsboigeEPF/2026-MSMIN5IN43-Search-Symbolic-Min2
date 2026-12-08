@@ -1,0 +1,36 @@
+digraph ligne {
+  rankdir=LR; splines=true; nodesep=0.35; ranksep=0.9;
+  labelloc="t"; label="red-green — cpsat"; fontname="Helvetica"; fontsize=18;
+  node [fontname="Helvetica", fontsize=10, style="filled,rounded", shape=box];
+  edge [fontname="Helvetica", fontsize=9, color="#555555"];
+  n0 [label="iron-ore\n7.5/s", fillcolor="#d4ac6e", shape=invhouse];
+  n1 [label="copper-ore\n2.5/s", fillcolor="#d4ac6e", shape=invhouse];
+  n2 [label="GOULOT\niron-gear-wheel\n1×asm1 + 1×asm2\n2.5 crafts/s · util 100%\nmarge -0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n3 [label="GOULOT\niron-plate\n24×stone-four\n7.5 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n4 [label="transport-belt\n1×asm1\n0.5 crafts/s · util 50%\nmarge +100%", fillcolor="#27ae60", shape=box];
+  n5 [label="GOULOT\nautomation-science-pack\n10×asm1\n1 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n6 [label="GOULOT\nlogistic-science-pack\n12×asm1\n1 crafts/s · util 100%\nmarge -0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n7 [label="GOULOT\ncopper-cable\n1×asm2\n1.5 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n8 [label="GOULOT\nelectronic-circuit\n1×asm1\n1 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n9 [label="GOULOT\ncopper-plate\n8×stone-four\n2.5 crafts/s · util 100%\nmarge +0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n10 [label="GOULOT\ninserter\n1×asm1\n1 crafts/s · util 100%\nmarge -0%", fillcolor="#e74c3c", shape=box, penwidth=3, color="#922b21", fontcolor="white"];
+  n11 [label="SORTIE automation-science-pack\n1/s", fillcolor="#3498db", shape=house, fontcolor="white"];
+  n12 [label="SORTIE logistic-science-pack\n1/s", fillcolor="#3498db", shape=house, fontcolor="white"];
+  n0 -> n3 [label="iron-ore 7.5/s", penwidth=2.74];
+  n1 -> n9 [label="copper-ore 2.5/s", penwidth=1.58];
+  n2 -> n4 [label="iron-gear-wheel 0.5/s", penwidth=1.00];
+  n2 -> n10 [label="iron-gear-wheel 1/s", penwidth=1.00];
+  n2 -> n5 [label="iron-gear-wheel 1/s", penwidth=1.00];
+  n3 -> n4 [label="iron-plate 0.5/s", penwidth=1.00];
+  n3 -> n2 [label="iron-plate 5/s", penwidth=2.24];
+  n3 -> n10 [label="iron-plate 1/s", penwidth=1.00];
+  n3 -> n8 [label="iron-plate 1/s", penwidth=1.00];
+  n4 -> n6 [label="transport-belt 1/s", penwidth=1.00];
+  n5 -> n11 [label="automation-science-pack 1/s", penwidth=1.00];
+  n6 -> n12 [label="logistic-science-pack 1/s", penwidth=1.00];
+  n7 -> n8 [label="copper-cable 3/s", penwidth=1.73];
+  n8 -> n10 [label="electronic-circuit 1/s", penwidth=1.00];
+  n9 -> n7 [label="copper-plate 1.5/s", penwidth=1.22];
+  n9 -> n5 [label="copper-plate 1/s", penwidth=1.00];
+  n10 -> n6 [label="inserter 1/s", penwidth=1.00];
+}

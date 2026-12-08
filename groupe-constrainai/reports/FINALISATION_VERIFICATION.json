@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-07",
+  "scope": "groupe-constrainai",
+  "integrity": {
+    "protected_count": 213,
+    "protected_unchanged": 212,
+    "authorized_exception": [
+      "src/llm.py"
+    ],
+    "experimental_archive_files_unchanged": 173,
+    "llm_outside_from_env_AST_identical": true,
+    "branch": "groupe-constrainai",
+    "head": "edc9ca5014122420b587be5058ec645f8269c916",
+    "origin_ref": "edc9ca5014122420b587be5058ec645f8269c916",
+    "only_group_changed": true,
+    "index_empty": true
+  },
+  "documentation": {
+    "markdown_files": 50,
+    "links_checked": 208,
+    "broken_links": [],
+    "publication_list_count": 111,
+    "actual_changes_count": 111,
+    "missing": [],
+    "extra": [],
+    "publication_lists_equal": true,
+    "large": [],
+    "secret_patterns": [],
+    "personalpaths": [],
+    "email_pattern_files": [],
+    "forbidden_files": [],
+    "notebook_technical_headers": []
+  },
+  "tests": {
+    "passed": 519,
+    "warnings": 14,
+    "seconds": 50.24,
+    "separate_environment_passed": 519,
+    "separate_environment_seconds": 49.23,
+    "direct_dependencies_pinned": true,
+    "pip_check": "No broken requirements found",
+    "real_llm_generation": false
+  },
+  "notebook": {
+    "code_cells": 9,
+    "errors": [],
+    "elapsed_seconds": 16.0,
+    "analysis_equal": true,
+    "numeric_sha256": "b2335358e906741af60d36e7bdb82f33671a7599d0cbf212527ba89e7f1fc8de",
+    "png": 15,
+    "svg": 15
+  },
+  "figures_verified": [
+    "cost_latency_mean",
+    "cost_latency_median",
+    "cost_tokens",
+    "prompt_evolution_full",
+    "prompt_evolution_smoke",
+    "retries_config",
+    "retries_dsl",
+    "retries_json",
+    "t1_hallucinations",
+    "t1_semantics",
+    "t1_validity",
+    "t2_semantics",
+    "t2_validity",
+    "t3_feasibility",
+    "t3_validity"
+  ],
+  "analysis_bundle_identical": true,
+  "scientific_rechecks": {
+    "references": 90,
+    "outputs_without_error": 933,
+    "historical_generation_errors_preserved": 3,
+    "final_prompts": 360,
+    "markdown_numeric_checks": 744,
+    "discrepancies": 0
+  },
+  "browser": {
+    "pages": [
+      "Vue d’ensemble",
+      "Démonstration interactive",
+      "Expérimentations",
+      "Analyse comparative",
+      "Méthodologie"
+    ],
+    "desktop": "1440x1000",
+    "mobile_additional": "Méthodologie 390x844",
+    "llm_buttons_used": false,
+    "nan_special_config_chart_checked_after_fix": true
+  },
+  "git_diff_check": true,
+  "new_file_whitespace_check": true,
+  "remaining": [
+    "Slides finales non créées à la demande du groupe",
+    "Modalités et horaires administratifs à confirmer",
+    "Validation humaine avant publication",
+    "Empreinte historique des poids et commande serveur exacte indisponibles"
+  ],
+  "external_sources": {
+    "checked": 33,
+    "failures": [],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2307.09702",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2411.15100",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://docs.jupyter.org/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://docs.streamlit.io/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/Z3Prover/z3",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/Z3Prover/z3/blob/z3-4.13.3/LICENSE.txt",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/blob/171527522610996f5f0acf12334e185156ca8f44/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/blob/171527522610996f5f0acf12334e185156ca8f44/docs/build.md",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/blob/171527522610996f5f0acf12334e185156ca8f44/grammars/README.md",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/blob/171527522610996f5f0acf12334e185156ca8f44/tools/server/README.md",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/ipython/ipython/blob/8.39.0/COPYING.rst",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03c_Constrained_Decoding_Python.ipynb",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/json-schema-org/json-schema-spec/blob/main/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/jupyter/jupyter/blob/master/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/jupyter/nbclient/blob/main/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/jupyter/nbformat/blob/main/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/lark-parser/lark/blob/1.2.2/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/matplotlib/matplotlib/blob/v3.10.0/LICENSE/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/numpy/numpy/blob/v2.2.6/LICENSE.txt",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/pandas-dev/pandas/blob/v2.2.3/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/psf/requests/blob/v2.32.3/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/pytest-dev/pytest/blob/8.3.4/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/python-jsonschema/jsonschema/blob/v4.23.0/COPYING",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/streamlit/streamlit/blob/1.41.1/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/theskumar/python-dotenv/blob/v1.0.1/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://github.com/vega/altair/blob/v5.5.0/LICENSE",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://json-schema.org/draft/2020-12",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://lark-parser.readthedocs.io/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://matplotlib.org/stable/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://pandas.pydata.org/docs/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://python-jsonschema.readthedocs.io/",
+        "status": 200,
+        "ok": true
+      }
+    ]
+  },
+  "publication": {
+    "files": 111,
+    "modified": 56,
+    "new": 55,
+    "maximum_file_bytes": 914650,
+    "maximum_file": "notebooks/benchmark_analysis.ipynb",
+    "total_bytes": 4055640
+  }
+}

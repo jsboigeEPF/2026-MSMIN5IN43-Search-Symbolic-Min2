@@ -1,0 +1,17 @@
+root ::= "{" ws "\"id\"" ws ":" ws nullable-string "," ws "\"name\"" ws ":" ws nullable-string "," ws "\"category\"" ws ":" ws category "," ws "\"price\"" ws ":" ws nullable-number "," ws "\"ram_gb\"" ws ":" ws nullable-integer "," ws "\"storage_gb\"" ws ":" ws nullable-integer "," ws "\"ports\"" ws ":" ws ports "," ws "\"screen_inches\"" ws ":" ws nullable-number "," ws "\"connection\"" ws ":" ws connection "," ws "\"stock\"" ws ":" ws nullable-integer ws "}"
+nullable-string ::= "null" | string
+category ::= "null" | "\"laptop\"" | "\"monitor\"" | "\"keyboard\"" | "\"mouse\""
+nullable-number ::= "null" | number
+nullable-integer ::= "null" | integer
+connection ::= "null" | "\"USB-A\"" | "\"USB-C\"" | "\"HDMI\""
+
+# Enumerating canonical subsets enforces unique ports and keeps M3 aligned with
+# the JSON Schema items enum. The evaluator treats port order as insignificant.
+ports ::= "null" | "[]" | "[\"USB-A\"]" | "[\"USB-C\"]" | "[\"HDMI\"]" | "[\"USB-A\",\"USB-C\"]" | "[\"USB-A\",\"HDMI\"]" | "[\"USB-C\",\"HDMI\"]" | "[\"USB-A\",\"USB-C\",\"HDMI\"]"
+
+string ::= "\"" string-char+ "\""
+string-char ::= [^"\\\x00-\x1F] | "\\" (["\\/bfnrt] | "u" hex hex hex hex)
+hex ::= [0-9a-fA-F]
+number ::= integer ("." [0-9]+)?
+integer ::= "0" | [1-9] [0-9]*
+ws ::= [ \t\r\n]*

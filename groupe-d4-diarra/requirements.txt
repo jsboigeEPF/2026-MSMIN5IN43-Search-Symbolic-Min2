@@ -1,0 +1,7 @@
+clingo
+ortools
+pandas
+matplotlib
+pytest
+nbconvert
+ipykernel

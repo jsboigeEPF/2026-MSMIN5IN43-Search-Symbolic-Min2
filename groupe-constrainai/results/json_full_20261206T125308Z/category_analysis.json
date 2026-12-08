@@ -1,0 +1,213 @@
+{
+  "kind": "post_run_analysis_no_generation",
+  "methods": {
+    "baseline": {
+      "laptop": {
+        "runs": 14,
+        "syntax_valid": 14,
+        "schema_valid": 14,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.40714285714285714,
+        "mean_wall_ms": 1479.664967285706,
+        "total_tokens": 11305,
+        "llm_calls": 14
+      },
+      "monitor": {
+        "runs": 7,
+        "syntax_valid": 7,
+        "schema_valid": 7,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.44285714285714284,
+        "mean_wall_ms": 1496.3308392871113,
+        "total_tokens": 5546,
+        "llm_calls": 7
+      },
+      "keyboard": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.65,
+        "mean_wall_ms": 1211.0597812506967,
+        "total_tokens": 3109,
+        "llm_calls": 4
+      },
+      "mouse": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.575,
+        "mean_wall_ms": 1182.99555224894,
+        "total_tokens": 3116,
+        "llm_calls": 4
+      },
+      "unknown": {
+        "runs": 1,
+        "syntax_valid": 0,
+        "schema_valid": 0,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.0,
+        "mean_wall_ms": 1287.9831250029383,
+        "total_tokens": 799,
+        "llm_calls": 1
+      }
+    },
+    "structured": {
+      "laptop": {
+        "runs": 14,
+        "syntax_valid": 14,
+        "schema_valid": 14,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.40714285714285714,
+        "mean_wall_ms": 1518.7030774290438,
+        "total_tokens": 11305,
+        "llm_calls": 14
+      },
+      "monitor": {
+        "runs": 7,
+        "syntax_valid": 7,
+        "schema_valid": 7,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.44285714285714284,
+        "mean_wall_ms": 1454.9237678573784,
+        "total_tokens": 5546,
+        "llm_calls": 7
+      },
+      "keyboard": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.65,
+        "mean_wall_ms": 1166.1787917510082,
+        "total_tokens": 3109,
+        "llm_calls": 4
+      },
+      "mouse": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.575,
+        "mean_wall_ms": 1244.692447999114,
+        "total_tokens": 3116,
+        "llm_calls": 4
+      },
+      "unknown": {
+        "runs": 1,
+        "syntax_valid": 1,
+        "schema_valid": 1,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.4,
+        "mean_wall_ms": 1419.8158330000297,
+        "total_tokens": 799,
+        "llm_calls": 1
+      }
+    },
+    "grammar": {
+      "laptop": {
+        "runs": 14,
+        "syntax_valid": 14,
+        "schema_valid": 14,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.40714285714285714,
+        "mean_wall_ms": 1515.5485893574223,
+        "total_tokens": 11276,
+        "llm_calls": 14
+      },
+      "monitor": {
+        "runs": 7,
+        "syntax_valid": 7,
+        "schema_valid": 7,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.44285714285714284,
+        "mean_wall_ms": 1473.5995535717977,
+        "total_tokens": 5541,
+        "llm_calls": 7
+      },
+      "keyboard": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.65,
+        "mean_wall_ms": 1147.5940934997197,
+        "total_tokens": 3109,
+        "llm_calls": 4
+      },
+      "mouse": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.575,
+        "mean_wall_ms": 1274.9567809987639,
+        "total_tokens": 3116,
+        "llm_calls": 4
+      },
+      "unknown": {
+        "runs": 1,
+        "syntax_valid": 1,
+        "schema_valid": 1,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.3,
+        "mean_wall_ms": 1329.0482080010406,
+        "total_tokens": 797,
+        "llm_calls": 1
+      }
+    },
+    "post_validation": {
+      "laptop": {
+        "runs": 14,
+        "syntax_valid": 14,
+        "schema_valid": 14,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.40714285714285714,
+        "mean_wall_ms": 1452.230922428628,
+        "total_tokens": 11305,
+        "llm_calls": 14
+      },
+      "monitor": {
+        "runs": 7,
+        "syntax_valid": 7,
+        "schema_valid": 7,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.44285714285714284,
+        "mean_wall_ms": 1426.2458214288927,
+        "total_tokens": 5546,
+        "llm_calls": 7
+      },
+      "keyboard": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.65,
+        "mean_wall_ms": 1154.6787602501354,
+        "total_tokens": 3109,
+        "llm_calls": 4
+      },
+      "mouse": {
+        "runs": 4,
+        "syntax_valid": 4,
+        "schema_valid": 4,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.575,
+        "mean_wall_ms": 1191.7353852504675,
+        "total_tokens": 3116,
+        "llm_calls": 4
+      },
+      "unknown": {
+        "runs": 1,
+        "syntax_valid": 1,
+        "schema_valid": 1,
+        "fully_correct": 0,
+        "mean_semantic_score": 0.4,
+        "mean_wall_ms": 3041.861624999001,
+        "total_tokens": 1711,
+        "llm_calls": 2
+      }
+    }
+  }
+}

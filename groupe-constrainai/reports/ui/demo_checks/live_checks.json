@@ -1,0 +1,1004 @@
+{
+  "purpose": "UI demonstration checks only; NOT experimental benchmark results",
+  "earlier_check": {
+    "task": "json",
+    "case_id": "json-19",
+    "method": "structured",
+    "calls": 1,
+    "syntax_valid": true,
+    "operational_valid": true,
+    "strict_success": true,
+    "note": "Initial successful live UI call before navigation regression was fixed; raw response not persisted. Rechecked below."
+  },
+  "batches": [
+    {
+      "origin": "Live Demo — not an experimental result",
+      "created_utc": "2026-12-06T14:54:49.222235+00:00",
+      "configuration": {
+        "base_url": "http://127.0.0.1:8080/v1",
+        "model": "qwen2.5-1.5b-instruct",
+        "temperature": 0.0,
+        "seed": 42,
+        "max_tokens": 512,
+        "timeout": 120.0
+      },
+      "max_attempts": 3,
+      "server": {
+        "health": {
+          "status": "ok"
+        },
+        "models": [
+          {
+            "id": "qwen2.5-1.5b-instruct",
+            "aliases": [
+              "qwen2.5-1.5b-instruct"
+            ],
+            "tags": [],
+            "object": "model",
+            "architecture": {
+              "input_modalities": [
+                "text"
+              ],
+              "output_modalities": [
+                "text"
+              ]
+            },
+            "created": 1796568887,
+            "owned_by": "llamacpp",
+            "meta": {
+              "vocab_type": 2,
+              "n_vocab": 151936,
+              "n_ctx": 4096,
+              "n_ctx_train": 32768,
+              "n_embd": 1536,
+              "n_params": 1777088000,
+              "size": 1111370240,
+              "ftype": "Q4_K - Medium"
+            }
+          }
+        ],
+        "model_filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "model_alias": "qwen2.5-1.5b-instruct",
+        "build_info": "b12774-171527522",
+        "total_slots": 4,
+        "server_defaults": {
+          "params": {
+            "seed": 4294967295,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 4096
+        }
+      },
+      "results": [
+        {
+          "explicit_field_score": 1.0,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "conditions_equivalent": null,
+          "exact_match": true,
+          "null_total": 7,
+          "provided_total": 3,
+          "null_analyzed": 7,
+          "provided_analyzed": 3,
+          "hallucinations": 0,
+          "provided_correct": 3,
+          "provided_erased": 0,
+          "first_strict_success": null,
+          "primary": true,
+          "group": "standard",
+          "status": "evaluated",
+          "semantic_score": 1.0,
+          "strict_success": true,
+          "structure_valid": true,
+          "field_errors": [],
+          "hallucinated_fields": [],
+          "lost_fields": [],
+          "all_null_output": false,
+          "request": "Describe a laptop with exactly 1 GB of RAM and exactly 1 GB of storage.",
+          "public_requirements": null,
+          "run_id": "live-demo",
+          "task": "json",
+          "version": "active",
+          "suite": "demo",
+          "case_id": "json-19",
+          "method": "structured",
+          "syntax_valid": true,
+          "operational_valid": true,
+          "prompt_tokens": 524,
+          "completion_tokens": 74,
+          "total_tokens": 598,
+          "wall_ms": 1246.0092500004976,
+          "engine_ms": 1235.0392500011367,
+          "llm_calls": 1,
+          "retried": false,
+          "operational_recovery": false,
+          "semantic_recovery": false,
+          "retry_failed": false,
+          "generation_error": null,
+          "evaluation_error": false,
+          "archive_record": {
+            "sequence": 1,
+            "case_id": "json-19",
+            "request": "Describe a laptop with exactly 1 GB of RAM and exactly 1 GB of storage.",
+            "method": "structured",
+            "generation": {
+              "output": "{\n  \"id\": null,\n  \"name\": null,\n  \"category\": \"laptop\",\n  \"price\": null,\n  \"ram_gb\": 1,\n  \"storage_gb\": 1,\n  \"ports\": null,\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+              "latency_ms": 1235.0392500011367,
+              "prompt_tokens": 524,
+              "completion_tokens": 74,
+              "attempts": 1,
+              "error": null
+            },
+            "total_tokens": 598,
+            "operational_valid": true,
+            "engine_wall_ms": 1246.0092500004976,
+            "attempt_count": 1,
+            "attempts": [
+              {
+                "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a laptop with exactly 1 GB of RAM and exactly 1 GB of storage.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+                "json_schema": {
+                  "$schema": "https://json-schema.org/draft/2020-12/schema",
+                  "$id": "https://constrainai.example/schemas/product.schema.json",
+                  "title": "ConstrainAI product description",
+                  "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "minLength": 1
+                    },
+                    "name": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "minLength": 1
+                    },
+                    "category": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "enum": [
+                        "laptop",
+                        "monitor",
+                        "keyboard",
+                        "mouse",
+                        null
+                      ]
+                    },
+                    "price": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "minimum": 0,
+                      "maximum": 100000
+                    },
+                    "ram_gb": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 1,
+                      "maximum": 1024
+                    },
+                    "storage_gb": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 1,
+                      "maximum": 100000
+                    },
+                    "ports": {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "USB-A",
+                          "USB-C",
+                          "HDMI"
+                        ]
+                      },
+                      "uniqueItems": true
+                    },
+                    "screen_inches": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "minimum": 1,
+                      "maximum": 100
+                    },
+                    "connection": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "enum": [
+                        "USB-A",
+                        "USB-C",
+                        "HDMI",
+                        null
+                      ]
+                    },
+                    "stock": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "name",
+                    "category",
+                    "price",
+                    "ram_gb",
+                    "storage_gb",
+                    "ports",
+                    "screen_inches",
+                    "connection",
+                    "stock"
+                  ]
+                },
+                "grammar_sha256": null,
+                "generation": {
+                  "output": "{\n  \"id\": null,\n  \"name\": null,\n  \"category\": \"laptop\",\n  \"price\": null,\n  \"ram_gb\": 1,\n  \"storage_gb\": 1,\n  \"ports\": null,\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+                  "latency_ms": 1235.0392500011367,
+                  "prompt_tokens": 524,
+                  "completion_tokens": 74,
+                  "attempts": 1,
+                  "error": null
+                }
+              }
+            ],
+            "measurement_audit": {
+              "checks": {
+                "attempts_match": true,
+                "prompt_tokens_match": true,
+                "completion_tokens_match": true,
+                "total_tokens_match": true,
+                "latency_scope_consistent": true,
+                "wall_encloses_engine_latency": true
+              },
+              "all_passed": true,
+              "client_latency_sum_ms": 1235.0392500011367,
+              "engine_minus_client_ms": 0.0
+            },
+            "operational": {
+              "syntax_valid": true,
+              "constraints_valid": true,
+              "semantic_score": null,
+              "errors": []
+            },
+            "evaluation": {
+              "status": "evaluated",
+              "semantic_score": 1.0,
+              "exact_match": true,
+              "matched_fields": 10,
+              "field_count": 10,
+              "mismatched_fields": [],
+              "explicit_field_score": 1.0,
+              "explicit_field_count": 3,
+              "explicit_matched_fields": 3,
+              "evaluation_errors": []
+            },
+            "semantic_score": 1.0,
+            "exact_match": true
+          },
+          "reference_available": true,
+          "origin": "Live Demo — not an experimental result",
+          "interpretation": {
+            "object": {
+              "id": null,
+              "name": null,
+              "category": "laptop",
+              "price": null,
+              "ram_gb": 1,
+              "storage_gb": 1,
+              "ports": null,
+              "screen_inches": null,
+              "connection": null,
+              "stock": null
+            }
+          },
+          "reference": {
+            "id": null,
+            "name": null,
+            "category": "laptop",
+            "price": null,
+            "ram_gb": 1,
+            "storage_gb": 1,
+            "ports": null,
+            "screen_inches": null,
+            "connection": null,
+            "stock": null
+          }
+        }
+      ]
+    },
+    {
+      "origin": "Live Demo — not an experimental result",
+      "created_utc": "2026-12-06T14:54:50.319422+00:00",
+      "configuration": {
+        "base_url": "http://127.0.0.1:8080/v1",
+        "model": "qwen2.5-1.5b-instruct",
+        "temperature": 0.0,
+        "seed": 42,
+        "max_tokens": 512,
+        "timeout": 120.0
+      },
+      "max_attempts": 3,
+      "server": {
+        "health": {
+          "status": "ok"
+        },
+        "models": [
+          {
+            "id": "qwen2.5-1.5b-instruct",
+            "aliases": [
+              "qwen2.5-1.5b-instruct"
+            ],
+            "tags": [],
+            "object": "model",
+            "architecture": {
+              "input_modalities": [
+                "text"
+              ],
+              "output_modalities": [
+                "text"
+              ]
+            },
+            "created": 1796568889,
+            "owned_by": "llamacpp",
+            "meta": {
+              "vocab_type": 2,
+              "n_vocab": 151936,
+              "n_ctx": 4096,
+              "n_ctx_train": 32768,
+              "n_embd": 1536,
+              "n_params": 1777088000,
+              "size": 1111370240,
+              "ftype": "Q4_K - Medium"
+            }
+          }
+        ],
+        "model_filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "model_alias": "qwen2.5-1.5b-instruct",
+        "build_info": "b12774-171527522",
+        "total_slots": 4,
+        "server_defaults": {
+          "params": {
+            "seed": 4294967295,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 4096
+        }
+      },
+      "results": [
+        {
+          "explicit_field_score": null,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "conditions_equivalent": true,
+          "exact_match": true,
+          "null_total": null,
+          "provided_total": null,
+          "null_analyzed": null,
+          "provided_analyzed": null,
+          "hallucinations": null,
+          "provided_correct": null,
+          "provided_erased": null,
+          "first_strict_success": null,
+          "primary": true,
+          "group": "search",
+          "status": "evaluated",
+          "semantic_score": 1.0,
+          "strict_success": true,
+          "structure_valid": true,
+          "request": "Tous les ordinateurs portables.",
+          "public_requirements": null,
+          "run_id": "live-demo",
+          "task": "dsl",
+          "version": "active",
+          "suite": "demo",
+          "case_id": "DSL-001",
+          "method": "structured",
+          "syntax_valid": true,
+          "operational_valid": true,
+          "prompt_tokens": 541,
+          "completion_tokens": 16,
+          "total_tokens": 557,
+          "wall_ms": 959.5041669999773,
+          "engine_ms": 958.1692499996279,
+          "llm_calls": 1,
+          "retried": false,
+          "operational_recovery": false,
+          "semantic_recovery": false,
+          "retry_failed": false,
+          "generation_error": null,
+          "evaluation_error": false,
+          "archive_record": {
+            "sequence": 1,
+            "case_id": "DSL-001",
+            "request": "Tous les ordinateurs portables.",
+            "method": "structured",
+            "generation": {
+              "output": "FIND laptop",
+              "latency_ms": 958.1692499996279,
+              "prompt_tokens": 541,
+              "completion_tokens": 16,
+              "attempts": 1,
+              "error": null
+            },
+            "total_tokens": 557,
+            "operational_valid": true,
+            "engine_wall_ms": 959.5041669999773,
+            "attempt_count": 1,
+            "attempts": [
+              {
+                "prompt": "Translate the request into ONE complete product-search DSL query.\nThe query MUST start with FIND followed by exactly one of:\nlaptop, monitor, keyboard, mouse. Use the actual product type, never a placeholder.\nWithout explicit filters, stop after the product type: do not add WHERE.\nWith filters, append WHERE followed by comparisons joined with AND or OR.\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Product types and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nFIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nFIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nFIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nThe query text itself must contain only DSL: no label, Markdown, code fence,\nor explanation. Keep the complete query intact in the requested response format.\nIf no other response format is specified, output the query text alone.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nTous les ordinateurs portables.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+                "json_schema": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ],
+                  "additionalProperties": false
+                },
+                "grammar_sha256": null,
+                "generation": {
+                  "output": "{\n  \"query\": \"FIND laptop\"\n}",
+                  "latency_ms": 958.1692499996279,
+                  "prompt_tokens": 541,
+                  "completion_tokens": 16,
+                  "attempts": 1,
+                  "error": null
+                }
+              }
+            ],
+            "measurement_audit": {
+              "checks": {
+                "attempts_match": true,
+                "prompt_tokens_match": true,
+                "completion_tokens_match": true,
+                "total_tokens_match": true,
+                "latency_scope_consistent": true,
+                "wall_encloses_engine_latency": true
+              },
+              "all_passed": true,
+              "client_latency_sum_ms": 958.1692499996279,
+              "engine_minus_client_ms": 0.0
+            },
+            "operational": {
+              "syntax_valid": true,
+              "constraints_valid": true,
+              "semantic_score": null,
+              "errors": []
+            },
+            "evaluation": {
+              "status": "evaluated",
+              "include_in_supported_metrics": true,
+              "product_ids": [
+                "L001",
+                "L002",
+                "L003",
+                "L004",
+                "L005",
+                "L006"
+              ],
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "exact_match": true,
+              "conditions_equivalent": true,
+              "semantic_valid": true,
+              "evaluation_errors": []
+            },
+            "semantic_score": 1.0
+          },
+          "reference_available": true,
+          "origin": "Live Demo — not an experimental result",
+          "interpretation": {
+            "parsed_query": {
+              "category": "laptop",
+              "groups": []
+            },
+            "products": [
+              {
+                "id": "L001",
+                "name": "Laptop Essential",
+                "category": "laptop",
+                "price": 450,
+                "ram_gb": 8,
+                "storage_gb": 256,
+                "ports": [
+                  "USB-A",
+                  "HDMI"
+                ],
+                "stock": 10
+              },
+              {
+                "id": "L002",
+                "name": "Laptop Pro",
+                "category": "laptop",
+                "price": 650,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "stock": 8
+              },
+              {
+                "id": "L003",
+                "name": "Laptop Performance",
+                "category": "laptop",
+                "price": 950,
+                "ram_gb": 32,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-C",
+                  "HDMI"
+                ],
+                "stock": 4
+              },
+              {
+                "id": "L004",
+                "name": "Laptop Ultra",
+                "category": "laptop",
+                "price": 1300,
+                "ram_gb": 32,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-C"
+                ],
+                "stock": 3
+              },
+              {
+                "id": "L005",
+                "name": "Laptop Student",
+                "category": "laptop",
+                "price": 350,
+                "ram_gb": 8,
+                "storage_gb": 256,
+                "ports": [
+                  "USB-A",
+                  "HDMI"
+                ],
+                "stock": 0
+              },
+              {
+                "id": "L006",
+                "name": "Laptop Business",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "stock": 6
+              }
+            ]
+          },
+          "reference": {
+            "query": "FIND laptop",
+            "product_ids": [
+              "L001",
+              "L002",
+              "L003",
+              "L004",
+              "L005",
+              "L006"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "origin": "Live Demo — not an experimental result",
+      "created_utc": "2026-12-06T14:54:51.219899+00:00",
+      "configuration": {
+        "base_url": "http://127.0.0.1:8080/v1",
+        "model": "qwen2.5-1.5b-instruct",
+        "temperature": 0.0,
+        "seed": 42,
+        "max_tokens": 512,
+        "timeout": 120.0
+      },
+      "max_attempts": 3,
+      "server": {
+        "health": {
+          "status": "ok"
+        },
+        "models": [
+          {
+            "id": "qwen2.5-1.5b-instruct",
+            "aliases": [
+              "qwen2.5-1.5b-instruct"
+            ],
+            "tags": [],
+            "object": "model",
+            "architecture": {
+              "input_modalities": [
+                "text"
+              ],
+              "output_modalities": [
+                "text"
+              ]
+            },
+            "created": 1796568890,
+            "owned_by": "llamacpp",
+            "meta": {
+              "vocab_type": 2,
+              "n_vocab": 151936,
+              "n_ctx": 4096,
+              "n_ctx_train": 32768,
+              "n_embd": 1536,
+              "n_params": 1777088000,
+              "size": 1111370240,
+              "ftype": "Q4_K - Medium"
+            }
+          }
+        ],
+        "model_filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "model_alias": "qwen2.5-1.5b-instruct",
+        "build_info": "b12774-171527522",
+        "total_slots": 4,
+        "server_defaults": {
+          "params": {
+            "seed": 4294967295,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 4096
+        }
+      },
+      "results": [
+        {
+          "explicit_field_score": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "conditions_equivalent": null,
+          "exact_match": null,
+          "null_total": null,
+          "provided_total": null,
+          "null_analyzed": null,
+          "provided_analyzed": null,
+          "hallucinations": null,
+          "provided_correct": null,
+          "provided_erased": null,
+          "first_strict_success": true,
+          "primary": true,
+          "group": "feasible",
+          "status": "valid",
+          "semantic_score": 1.0,
+          "structure_valid": true,
+          "violations": [],
+          "expected_feasible": true,
+          "strict_success": true,
+          "request": "Un poste complet, jusqu'à 2000 euros.",
+          "public_requirements": {
+            "max_budget": 2000
+          },
+          "run_id": "live-demo",
+          "task": "config",
+          "version": "active",
+          "suite": "demo",
+          "case_id": "CFG-008",
+          "method": "grammar",
+          "syntax_valid": true,
+          "operational_valid": true,
+          "prompt_tokens": 860,
+          "completion_tokens": 38,
+          "total_tokens": 898,
+          "wall_ms": 704.9589999987802,
+          "engine_ms": 647.7234579979267,
+          "llm_calls": 1,
+          "retried": false,
+          "operational_recovery": false,
+          "semantic_recovery": false,
+          "retry_failed": false,
+          "generation_error": null,
+          "evaluation_error": false,
+          "archive_record": {
+            "sequence": 1,
+            "case_id": "CFG-008",
+            "request": "Un poste complet, jusqu'à 2000 euros.",
+            "method": "grammar",
+            "generation": {
+              "output": "{\"laptop\": \"L006\", \"monitor\": \"M003\", \"keyboard\": \"K002\", \"mouse\": \"S002\"}",
+              "latency_ms": 647.7234579979267,
+              "prompt_tokens": 860,
+              "completion_tokens": 38,
+              "attempts": 1,
+              "error": null
+            },
+            "total_tokens": 898,
+            "operational_valid": true,
+            "engine_wall_ms": 704.9589999987802,
+            "attempt_count": 1,
+            "attempts": [
+              {
+                "prompt": "You configure a computer workstation from a product catalog.\n\nChoose exactly one laptop, one monitor, one keyboard and one mouse.\n\nRules (all mandatory):\n1. Use only identifiers that exist in the catalog, each in its own category.\n2. The sum of the four catalog prices must be <= max_budget (euros).\n3. Every selected product must have stock >= 1.\n4. The laptop must have ram_gb >= min_ram_gb, if given.\n5. The laptop must have storage_gb >= min_storage_gb, if given.\n6. The monitor must have screen_inches >= min_screen_inches, if given.\n7. The \"connection\" of the monitor, of the keyboard and of the mouse must each\n   appear in the \"ports\" list of the selected laptop.\n\nOutput format: return ONE JSON object and nothing else (no Markdown, no text).\nIf a valid configuration exists, use exactly these four keys:\n{\"laptop\": \"<id>\", \"monitor\": \"<id>\", \"keyboard\": \"<id>\", \"mouse\": \"<id>\"}\nOnly if NO combination of the catalog can satisfy all the rules, return:\n{\"no_solution\": true}\n\nCatalog (one product per line):\n{\"id\":\"L001\",\"category\":\"laptop\",\"price\":450,\"ram_gb\":8,\"storage_gb\":256,\"ports\":[\"USB-A\",\"HDMI\"],\"stock\":10}\n{\"id\":\"L002\",\"category\":\"laptop\",\"price\":650,\"ram_gb\":16,\"storage_gb\":512,\"ports\":[\"USB-A\",\"USB-C\",\"HDMI\"],\"stock\":8}\n{\"id\":\"L003\",\"category\":\"laptop\",\"price\":950,\"ram_gb\":32,\"storage_gb\":1024,\"ports\":[\"USB-C\",\"HDMI\"],\"stock\":4}\n{\"id\":\"L004\",\"category\":\"laptop\",\"price\":1300,\"ram_gb\":32,\"storage_gb\":1024,\"ports\":[\"USB-C\"],\"stock\":3}\n{\"id\":\"L005\",\"category\":\"laptop\",\"price\":350,\"ram_gb\":8,\"storage_gb\":256,\"ports\":[\"USB-A\",\"HDMI\"],\"stock\":0}\n{\"id\":\"L006\",\"category\":\"laptop\",\"price\":780,\"ram_gb\":16,\"storage_gb\":1024,\"ports\":[\"USB-A\",\"USB-C\",\"HDMI\"],\"stock\":6}\n{\"id\":\"M001\",\"category\":\"monitor\",\"price\":100,\"screen_inches\":22,\"connection\":\"HDMI\",\"stock\":12}\n{\"id\":\"M002\",\"category\":\"monitor\",\"price\":150,\"screen_inches\":24,\"connection\":\"HDMI\",\"stock\":8}\n{\"id\":\"M003\",\"category\":\"monitor\",\"price\":220,\"screen_inches\":27,\"connection\":\"USB-C\",\"stock\":5}\n{\"id\":\"M004\",\"category\":\"monitor\",\"price\":350,\"screen_inches\":32,\"connection\":\"USB-C\",\"stock\":0}\n{\"id\":\"K001\",\"category\":\"keyboard\",\"price\":20,\"connection\":\"USB-A\",\"stock\":20}\n{\"id\":\"K002\",\"category\":\"keyboard\",\"price\":45,\"connection\":\"USB-C\",\"stock\":10}\n{\"id\":\"K003\",\"category\":\"keyboard\",\"price\":90,\"connection\":\"USB-A\",\"stock\":5}\n{\"id\":\"S001\",\"category\":\"mouse\",\"price\":10,\"connection\":\"USB-A\",\"stock\":25}\n{\"id\":\"S002\",\"category\":\"mouse\",\"price\":25,\"connection\":\"USB-C\",\"stock\":15}\n{\"id\":\"S003\",\"category\":\"mouse\",\"price\":50,\"connection\":\"USB-A\",\"stock\":7}\n\nRequirements: {\"max_budget\": 2000}\n\nUser request:\nUn poste complet, jusqu'à 2000 euros.",
+                "json_schema": null,
+                "grammar_sha256": "90f9d894af1a6b3f7cd30b5c116358972158d706c6af3941eebb9c57225a3d2e",
+                "generation": {
+                  "output": "{\"laptop\": \"L006\", \"monitor\": \"M003\", \"keyboard\": \"K002\", \"mouse\": \"S002\"}",
+                  "latency_ms": 647.7234579979267,
+                  "prompt_tokens": 860,
+                  "completion_tokens": 38,
+                  "attempts": 1,
+                  "error": null
+                }
+              }
+            ],
+            "measurement_audit": {
+              "checks": {
+                "attempts_match": true,
+                "prompt_tokens_match": true,
+                "completion_tokens_match": true,
+                "total_tokens_match": true,
+                "latency_scope_consistent": true,
+                "wall_encloses_engine_latency": true
+              },
+              "all_passed": true,
+              "client_latency_sum_ms": 647.7234579979267,
+              "engine_minus_client_ms": 0.0
+            },
+            "validation": {
+              "syntax_valid": true,
+              "constraints_valid": true,
+              "semantic_score": 1.0,
+              "errors": []
+            },
+            "details": {
+              "status": "valid",
+              "structure_valid": true,
+              "refusal": false,
+              "solver_status": "sat",
+              "feasibility": "sat",
+              "violations": [],
+              "skipped": [],
+              "total_price": 1070.0,
+              "validation_ms": 31.804208003450185
+            },
+            "expected_feasible": true,
+            "evaluable": true,
+            "attempt_statuses": [
+              "valid"
+            ]
+          },
+          "reference_available": true,
+          "origin": "Live Demo — not an experimental result",
+          "interpretation": {
+            "object": {
+              "laptop": "L006",
+              "monitor": "M003",
+              "keyboard": "K002",
+              "mouse": "S002"
+            },
+            "products": [
+              {
+                "id": "L006",
+                "name": "Laptop Business",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "stock": 6
+              },
+              {
+                "id": "M003",
+                "name": "Monitor USB-C",
+                "category": "monitor",
+                "price": 220,
+                "screen_inches": 27,
+                "connection": "USB-C",
+                "stock": 5
+              },
+              {
+                "id": "K002",
+                "name": "Keyboard Compact",
+                "category": "keyboard",
+                "price": 45,
+                "connection": "USB-C",
+                "stock": 10
+              },
+              {
+                "id": "S002",
+                "name": "Mouse Compact",
+                "category": "mouse",
+                "price": 25,
+                "connection": "USB-C",
+                "stock": 15
+              }
+            ]
+          },
+          "reference": {
+            "feasible": true,
+            "requirements": {
+              "max_budget": 2000
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "active_version": "v1",
+  "base_commit": "7e7b8d162d4bd6d9e806ba046f8485aab8dc0d10",
+  "development_comparison": true,
+  "versions": {
+    "v1": {
+      "source": "docs/prompts/t3_v1.py.txt",
+      "source_sha256": "5ccaa07f9eec8bd01f42e84762355b5829a64f7d936d8063a9dfc83f7f4fe65d",
+      "series": {
+        "results/t3_smoke_20261205T235155Z": {
+          "REPORT.md": "4870cbe575924a0c07452cb94a10d43a5236b1978d8da417c1253a80c886c0f3",
+          "generations.jsonl": "2c86d5d902fdfa974df9db053e984829742c629fc0031f1fe631b17e51422074",
+          "manifest.json": "9274a5346df41a992a51f5bd532b8ccaefd741ebb59a01200f03ec7a2cdaadc2",
+          "prompt_template.txt": "55ba6489e3735fbdb8679466ad4ea6e9b82e04a004054c60c220c249ea7a63d2",
+          "runner_source.py": "0acb901eb44dbd67bdd8003673e5aa283d2400671530f1557cc7d872c61c7eb5",
+          "runs.jsonl": "6772526d9ac4df7bbc63641827020d7a944b8fc2607eb10f3b6125450710508a",
+          "summary.json": "30dc2b83600cd7925c2c76e74d94e8e5cbb5ce8f387055dc9cdc1c43e013c392"
+        },
+        "results/t3_full_20261205T235341Z": {
+          "REPORT.md": "34d59ad0673f232f8cc357787583b2e0bdcfb2f1420d2227bf5ab32ca7b2936a",
+          "generations.jsonl": "428928d1f5b2180391ebd162eb05f3ea28cb2a87666b749b304412b43f4cd107",
+          "manifest.json": "c8b2e9d7187d0e16a4e70d54eb917a0af4c5cbdd6d00160b24d286e5bd8a0868",
+          "prompt_template.txt": "55ba6489e3735fbdb8679466ad4ea6e9b82e04a004054c60c220c249ea7a63d2",
+          "runner_source.py": "0acb901eb44dbd67bdd8003673e5aa283d2400671530f1557cc7d872c61c7eb5",
+          "runs.jsonl": "ffe0414b86f1d1fc514e3ded4f6d37ff92783021aa6d48dde09fe44c79783ae4",
+          "summary.json": "db085f6fafb068373e7ec8c5188e43df1a88be9a1b819cc8ee28d5099a4ffc94"
+        }
+      }
+    },
+    "v2": {
+      "source": "docs/prompts/t3_v2.py.txt",
+      "source_sha256": "4c8385a44089b6db4ed6decca1e3603faa10b537d50f38aba5951126b2870bbe",
+      "series": {
+        "results/t3_smoke_20261206T001757Z": {
+          "REPORT.md": "03ce217153e253f70d8b96d29dd73db1f2bcc6203a62cba41ece5be77609f50f",
+          "generations.jsonl": "78036affc1856a8df05e625659dd0fa4cd6170b6390ca7d1ab7e0a13b19c4701",
+          "manifest.json": "2fe88bacc75686ff50765f91037d0093d97f20e07043edfec4ac7ad2d06b078f",
+          "prompt_template.txt": "86bee677d53655c623b8aa5e95aee6f2185e3e0cedc0ca099c9795e392d7044d",
+          "runner_source.py": "0acb901eb44dbd67bdd8003673e5aa283d2400671530f1557cc7d872c61c7eb5",
+          "runs.jsonl": "fb977a112210b5000ce516716069a4ad2611d2dd3ed18c2e16f5d4cc6c20c130",
+          "summary.json": "a6cc3eba7d989f413066dc5e3c587866a4c18cc0a398055061bc696362fd7ebf"
+        }
+      }
+    },
+    "v3": {
+      "source": "docs/prompts/t3_v3.py.txt",
+      "source_sha256": "e163b2313a35df9b7e1ad75c9998e1ce78ba636991f7aca4e344b8d38e8311bd",
+      "series": {
+        "results/t3_smoke_20261206T002346Z": {
+          "REPORT.md": "20b02145bd80ce5234c3962e7c74f581ac191590a99c6f5f10c068a434e0e2a4",
+          "generations.jsonl": "a3d930ecb065db9736d73c3613a63d264b749968dbcfebad20861f1606e375e1",
+          "manifest.json": "f4776f00ba126c58984333609e15ffbc59858325e93a1c35a95e3ee4845ea506",
+          "prompt_template.txt": "bdff0a5054422293303f46207caa4a8716e3085ef9ebf5643edadbfd0239444a",
+          "runner_source.py": "0acb901eb44dbd67bdd8003673e5aa283d2400671530f1557cc7d872c61c7eb5",
+          "runs.jsonl": "4b509e5f6c523e2db43d434c418c8a266011901677c1e25d816670700cbda33a",
+          "summary.json": "77999ad9d3f1d24223dbcb0521c1ea8ee3555cb56200dde617a9fdc6ce71bc3c"
+        },
+        "results/t3_full_20261206T002841Z": {
+          "REPORT.md": "9617e61d827dbfb6a56c966dcb684e7300b9b4eb2019341c1ac17ff8fc64bf7e",
+          "generations.jsonl": "f1d6630cba7d54927321d75a846915a2e39197e19c4ed06c5c175a02964f92c2",
+          "manifest.json": "54a0d11b9074d27938d72b9587c9e197008be2dbc2f05a74f25b49056d7eb9fd",
+          "prompt_template.txt": "bdff0a5054422293303f46207caa4a8716e3085ef9ebf5643edadbfd0239444a",
+          "runner_source.py": "0acb901eb44dbd67bdd8003673e5aa283d2400671530f1557cc7d872c61c7eb5",
+          "runs.jsonl": "2bbdeb77636886a9c24e9cac15e0a8408b6e6500b6318ff726dcc05874df13b6",
+          "summary.json": "792279ad4e532ecddc8d6d9f5f1e19d826b057824b4a33ca1220581f3e61330a"
+        }
+      }
+    }
+  }
+}

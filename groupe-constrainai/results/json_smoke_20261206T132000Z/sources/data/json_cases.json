@@ -1,0 +1,522 @@
+[
+  {
+    "case_id": "json-01",
+    "task": "json",
+    "prompt": "Describe a laptop with 16 GB RAM, 512 GB storage, and a price of 799 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": 799,
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-02",
+    "task": "json",
+    "prompt": "Create a description for a 32 GB RAM laptop costing 950 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": 950,
+      "ram_gb": 32,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-03",
+    "task": "json",
+    "prompt": "A laptop has 8 GB of memory and a 256 GB drive.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": null,
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-04",
+    "task": "json",
+    "prompt": "Describe a laptop with 16 GB RAM, 1 TB storage, USB-A and USB-C ports, priced at 780 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": 780,
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "ports": [
+        "USB-A",
+        "USB-C"
+      ],
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-05",
+    "task": "json",
+    "prompt": "Create a laptop product description with exactly 64 GB RAM and exactly 2048 GB storage (2 TB).",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": null,
+      "ram_gb": 64,
+      "storage_gb": 2048,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-06",
+    "task": "json",
+    "prompt": "Describe a laptop with 16 gigabytes of RAM and a 512 gigabyte SSD.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": null,
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-07",
+    "task": "json",
+    "prompt": "Create a monitor description: 24 inches, HDMI connection, price 150 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "monitor",
+      "price": 150,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": 24,
+      "connection": "HDMI",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-08",
+    "task": "json",
+    "prompt": "Describe a 27-inch monitor that connects through USB-C.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "monitor",
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": 27,
+      "connection": "USB-C",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-09",
+    "task": "json",
+    "prompt": "A basic display is 22 inches and costs 100 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "monitor",
+      "price": 100,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": 22,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-10",
+    "task": "json",
+    "prompt": "Create a monitor description for a 32-inch screen with a USB-C connection.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "monitor",
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": 32,
+      "connection": "USB-C",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-11",
+    "task": "json",
+    "prompt": "Describe a USB-A keyboard costing 20 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "keyboard",
+      "price": 20,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": "USB-A",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-12",
+    "task": "json",
+    "prompt": "Create a description of a compact USB-C keyboard priced at 45 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "keyboard",
+      "price": 45,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": "USB-C",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-13",
+    "task": "json",
+    "prompt": "Describe a mechanical keyboard with a USB-A connection and a price of 90 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "keyboard",
+      "price": 90,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": "USB-A",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-14",
+    "task": "json",
+    "prompt": "A keyboard with a USB-C connector; no price was provided.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "keyboard",
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": "USB-C",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-15",
+    "task": "json",
+    "prompt": "Describe a standard mouse that uses USB-A and costs 10 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "mouse",
+      "price": 10,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": "USB-A",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-16",
+    "task": "json",
+    "prompt": "Create a compact USB-C mouse description for 25 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "mouse",
+      "price": 25,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": "USB-C",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-17",
+    "task": "json",
+    "prompt": "Describe an ergonomic mouse, USB-A, priced at 50 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "mouse",
+      "price": 50,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": "USB-A",
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-18",
+    "task": "json",
+    "prompt": "Make a mouse product description. The price is not specified.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "mouse",
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-19",
+    "task": "json",
+    "prompt": "Describe a laptop with exactly 1 GB of RAM and exactly 1 GB of storage.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": null,
+      "ram_gb": 1,
+      "storage_gb": 1,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-20",
+    "task": "json",
+    "prompt": "Describe a laptop with 1024 GB of RAM and 100000 GB storage.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": null,
+      "ram_gb": 1024,
+      "storage_gb": 100000,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-21",
+    "task": "json",
+    "prompt": "Create a monitor description with a 1-inch screen.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "monitor",
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": 1,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-22",
+    "task": "json",
+    "prompt": "Create a monitor description with a 100-inch screen.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "monitor",
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": 100,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-23",
+    "task": "json",
+    "prompt": "Describe a product called Laptop Pro, category laptop, with ID L002, price 650 euros, 16 GB RAM, 512 GB storage, USB-A and USB-C ports, and 8 in stock.",
+    "expected": {
+      "id": "L002",
+      "name": "Laptop Pro",
+      "category": "laptop",
+      "price": 650,
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "ports": [
+        "USB-A",
+        "USB-C"
+      ],
+      "screen_inches": null,
+      "connection": null,
+      "stock": 8
+    }
+  },
+  {
+    "case_id": "json-24",
+    "task": "json",
+    "prompt": "Describe Monitor Full HD, id M002, a 24-inch HDMI monitor at 150 euros with 8 in stock.",
+    "expected": {
+      "id": "M002",
+      "name": "Monitor Full HD",
+      "category": "monitor",
+      "price": 150,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": 24,
+      "connection": "HDMI",
+      "stock": 8
+    }
+  },
+  {
+    "case_id": "json-25",
+    "task": "json",
+    "prompt": "Make a laptop product description. Its model name, price, RAM, and storage were not supplied.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-26",
+    "task": "json",
+    "prompt": "Describe an item, but the request does not say whether it is a laptop, monitor, keyboard, or mouse. Leave its name and category unknown.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": null,
+      "price": null,
+      "ram_gb": null,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-27",
+    "task": "json",
+    "prompt": "Describe a laptop with exactly 16 GB of RAM priced at exactly 900 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": 900,
+      "ram_gb": 16,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-28",
+    "task": "json",
+    "prompt": "Describe a laptop with exactly 8 GB of RAM priced at exactly 500 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": 500,
+      "ram_gb": 8,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-29",
+    "task": "json",
+    "prompt": "Create a laptop description with 16 GB RAM, 512 GB storage, USB-A, USB-C and HDMI ports, and a price of 0 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": 0,
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "ports": [
+        "USB-A",
+        "USB-C",
+        "HDMI"
+      ],
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  },
+  {
+    "case_id": "json-30",
+    "task": "json",
+    "prompt": "Describe a laptop with 16 GB RAM and a price of 100000 euros.",
+    "expected": {
+      "id": null,
+      "name": null,
+      "category": "laptop",
+      "price": 100000,
+      "ram_gb": 16,
+      "storage_gb": null,
+      "ports": null,
+      "screen_inches": null,
+      "connection": null,
+      "stock": null
+    }
+  }
+]

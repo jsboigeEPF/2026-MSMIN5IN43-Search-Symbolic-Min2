@@ -1,0 +1,2124 @@
+{
+  "completed_utc": "2026-12-04T16:46:29.674523+00:00",
+  "planned_runs": 24,
+  "completed_runs": 24,
+  "total_client_calls": 36,
+  "summary": {
+    "baseline": {
+      "runs": 6,
+      "syntax_valid": 0,
+      "operational_valid": 0,
+      "semantic_valid": 0,
+      "exact_match": 0,
+      "mean_semantic_score": 0.0,
+      "scored_runs": 6,
+      "mean_f1": null,
+      "f1_available_runs": 0,
+      "mean_precision": null,
+      "precision_available_runs": 0,
+      "mean_recall": null,
+      "recall_available_runs": 0,
+      "conditions_equivalent": 0,
+      "mean_engine_latency_ms": 537.0457291719504,
+      "mean_wall_ms": 543.853368028067,
+      "prompt_tokens": 3094,
+      "completion_tokens": 108,
+      "total_tokens": 3202,
+      "attempts": 6,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    },
+    "structured": {
+      "runs": 6,
+      "syntax_valid": 2,
+      "operational_valid": 2,
+      "semantic_valid": 2,
+      "exact_match": 2,
+      "mean_semantic_score": 0.3333333333333333,
+      "scored_runs": 6,
+      "mean_f1": 1.0,
+      "f1_available_runs": 2,
+      "mean_precision": 1.0,
+      "precision_available_runs": 2,
+      "mean_recall": 1.0,
+      "recall_available_runs": 2,
+      "conditions_equivalent": 2,
+      "mean_engine_latency_ms": 475.43545833711204,
+      "mean_wall_ms": 476.6025485199255,
+      "prompt_tokens": 3190,
+      "completion_tokens": 162,
+      "total_tokens": 3352,
+      "attempts": 6,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    },
+    "grammar": {
+      "runs": 6,
+      "syntax_valid": 6,
+      "operational_valid": 6,
+      "semantic_valid": 4,
+      "exact_match": 4,
+      "mean_semantic_score": 0.6666666666666666,
+      "scored_runs": 6,
+      "mean_f1": 0.6666666666666666,
+      "f1_available_runs": 6,
+      "mean_precision": 0.6666666666666666,
+      "precision_available_runs": 6,
+      "mean_recall": 0.6666666666666666,
+      "recall_available_runs": 6,
+      "conditions_equivalent": 4,
+      "mean_engine_latency_ms": 284.44053465500474,
+      "mean_wall_ms": 288.72091649100184,
+      "prompt_tokens": 3094,
+      "completion_tokens": 90,
+      "total_tokens": 3184,
+      "attempts": 6,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    },
+    "post_validation": {
+      "runs": 6,
+      "syntax_valid": 0,
+      "operational_valid": 0,
+      "semantic_valid": 0,
+      "exact_match": 0,
+      "mean_semantic_score": 0.0,
+      "scored_runs": 6,
+      "mean_f1": null,
+      "f1_available_runs": 0,
+      "mean_precision": null,
+      "precision_available_runs": 0,
+      "mean_recall": null,
+      "recall_available_runs": 0,
+      "conditions_equivalent": 0,
+      "mean_engine_latency_ms": 960.8503609779291,
+      "mean_wall_ms": 960.8916808501817,
+      "prompt_tokens": 9798,
+      "completion_tokens": 324,
+      "total_tokens": 10122,
+      "attempts": 18,
+      "generation_errors": 0,
+      "evaluation_errors": 0,
+      "measurement_audit_passed": true
+    }
+  },
+  "group_summaries": {
+    "supported": {
+      "baseline": {
+        "runs": 6,
+        "syntax_valid": 0,
+        "operational_valid": 0,
+        "semantic_valid": 0,
+        "exact_match": 0,
+        "mean_semantic_score": 0.0,
+        "scored_runs": 6,
+        "mean_f1": null,
+        "f1_available_runs": 0,
+        "mean_precision": null,
+        "precision_available_runs": 0,
+        "mean_recall": null,
+        "recall_available_runs": 0,
+        "conditions_equivalent": 0,
+        "mean_engine_latency_ms": 537.0457291719504,
+        "mean_wall_ms": 543.853368028067,
+        "prompt_tokens": 3094,
+        "completion_tokens": 108,
+        "total_tokens": 3202,
+        "attempts": 6,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      },
+      "structured": {
+        "runs": 6,
+        "syntax_valid": 2,
+        "operational_valid": 2,
+        "semantic_valid": 2,
+        "exact_match": 2,
+        "mean_semantic_score": 0.3333333333333333,
+        "scored_runs": 6,
+        "mean_f1": 1.0,
+        "f1_available_runs": 2,
+        "mean_precision": 1.0,
+        "precision_available_runs": 2,
+        "mean_recall": 1.0,
+        "recall_available_runs": 2,
+        "conditions_equivalent": 2,
+        "mean_engine_latency_ms": 475.43545833711204,
+        "mean_wall_ms": 476.6025485199255,
+        "prompt_tokens": 3190,
+        "completion_tokens": 162,
+        "total_tokens": 3352,
+        "attempts": 6,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      },
+      "grammar": {
+        "runs": 6,
+        "syntax_valid": 6,
+        "operational_valid": 6,
+        "semantic_valid": 4,
+        "exact_match": 4,
+        "mean_semantic_score": 0.6666666666666666,
+        "scored_runs": 6,
+        "mean_f1": 0.6666666666666666,
+        "f1_available_runs": 6,
+        "mean_precision": 0.6666666666666666,
+        "precision_available_runs": 6,
+        "mean_recall": 0.6666666666666666,
+        "recall_available_runs": 6,
+        "conditions_equivalent": 4,
+        "mean_engine_latency_ms": 284.44053465500474,
+        "mean_wall_ms": 288.72091649100184,
+        "prompt_tokens": 3094,
+        "completion_tokens": 90,
+        "total_tokens": 3184,
+        "attempts": 6,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      },
+      "post_validation": {
+        "runs": 6,
+        "syntax_valid": 0,
+        "operational_valid": 0,
+        "semantic_valid": 0,
+        "exact_match": 0,
+        "mean_semantic_score": 0.0,
+        "scored_runs": 6,
+        "mean_f1": null,
+        "f1_available_runs": 0,
+        "mean_precision": null,
+        "precision_available_runs": 0,
+        "mean_recall": null,
+        "recall_available_runs": 0,
+        "conditions_equivalent": 0,
+        "mean_engine_latency_ms": 960.8503609779291,
+        "mean_wall_ms": 960.8916808501817,
+        "prompt_tokens": 9798,
+        "completion_tokens": 324,
+        "total_tokens": 10122,
+        "attempts": 18,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      }
+    },
+    "development_6": {
+      "baseline": {
+        "runs": 6,
+        "syntax_valid": 0,
+        "operational_valid": 0,
+        "semantic_valid": 0,
+        "exact_match": 0,
+        "mean_semantic_score": 0.0,
+        "scored_runs": 6,
+        "mean_f1": null,
+        "f1_available_runs": 0,
+        "mean_precision": null,
+        "precision_available_runs": 0,
+        "mean_recall": null,
+        "recall_available_runs": 0,
+        "conditions_equivalent": 0,
+        "mean_engine_latency_ms": 537.0457291719504,
+        "mean_wall_ms": 543.853368028067,
+        "prompt_tokens": 3094,
+        "completion_tokens": 108,
+        "total_tokens": 3202,
+        "attempts": 6,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      },
+      "structured": {
+        "runs": 6,
+        "syntax_valid": 2,
+        "operational_valid": 2,
+        "semantic_valid": 2,
+        "exact_match": 2,
+        "mean_semantic_score": 0.3333333333333333,
+        "scored_runs": 6,
+        "mean_f1": 1.0,
+        "f1_available_runs": 2,
+        "mean_precision": 1.0,
+        "precision_available_runs": 2,
+        "mean_recall": 1.0,
+        "recall_available_runs": 2,
+        "conditions_equivalent": 2,
+        "mean_engine_latency_ms": 475.43545833711204,
+        "mean_wall_ms": 476.6025485199255,
+        "prompt_tokens": 3190,
+        "completion_tokens": 162,
+        "total_tokens": 3352,
+        "attempts": 6,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      },
+      "grammar": {
+        "runs": 6,
+        "syntax_valid": 6,
+        "operational_valid": 6,
+        "semantic_valid": 4,
+        "exact_match": 4,
+        "mean_semantic_score": 0.6666666666666666,
+        "scored_runs": 6,
+        "mean_f1": 0.6666666666666666,
+        "f1_available_runs": 6,
+        "mean_precision": 0.6666666666666666,
+        "precision_available_runs": 6,
+        "mean_recall": 0.6666666666666666,
+        "recall_available_runs": 6,
+        "conditions_equivalent": 4,
+        "mean_engine_latency_ms": 284.44053465500474,
+        "mean_wall_ms": 288.72091649100184,
+        "prompt_tokens": 3094,
+        "completion_tokens": 90,
+        "total_tokens": 3184,
+        "attempts": 6,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      },
+      "post_validation": {
+        "runs": 6,
+        "syntax_valid": 0,
+        "operational_valid": 0,
+        "semantic_valid": 0,
+        "exact_match": 0,
+        "mean_semantic_score": 0.0,
+        "scored_runs": 6,
+        "mean_f1": null,
+        "f1_available_runs": 0,
+        "mean_precision": null,
+        "precision_available_runs": 0,
+        "mean_recall": null,
+        "recall_available_runs": 0,
+        "conditions_equivalent": 0,
+        "mean_engine_latency_ms": 960.8503609779291,
+        "mean_wall_ms": 960.8916808501817,
+        "prompt_tokens": 9798,
+        "completion_tokens": 324,
+        "total_tokens": 10122,
+        "attempts": 18,
+        "generation_errors": 0,
+        "evaluation_errors": 0,
+        "measurement_audit_passed": true
+      }
+    }
+  },
+  "runs": [
+    {
+      "sequence": 1,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "baseline",
+      "generation": {
+        "output": "```json\nFIND monitor\n```",
+        "latency_ms": 1529.731124988757,
+        "prompt_tokens": 507,
+        "completion_tokens": 9,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 516,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 1567.0222920598462,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nTous les moniteurs.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND monitor\n```",
+            "latency_ms": 1529.731124988757,
+            "prompt_tokens": 507,
+            "completion_tokens": 9,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1529.731124988757,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 2,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "structured",
+      "generation": {
+        "output": "FIND monitor",
+        "latency_ms": 342.17766602523625,
+        "prompt_tokens": 523,
+        "completion_tokens": 16,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 539,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 342.9275000235066,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nTous les moniteurs.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"FIND monitor\"\n}",
+            "latency_ms": 342.17766602523625,
+            "prompt_tokens": 523,
+            "completion_tokens": 16,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 342.17766602523625,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "M001",
+          "M002",
+          "M003",
+          "M004"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 3,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND monitor",
+        "latency_ms": 91.31979197263718,
+        "prompt_tokens": 507,
+        "completion_tokens": 4,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 511,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 92.5893330713734,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nTous les moniteurs.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND monitor",
+            "latency_ms": 91.31979197263718,
+            "prompt_tokens": 507,
+            "completion_tokens": 4,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 91.31979197263718,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "M001",
+          "M002",
+          "M003",
+          "M004"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 4,
+      "case_id": "DSL-002",
+      "request": "Tous les moniteurs.",
+      "method": "post_validation",
+      "generation": {
+        "output": "```json\nFIND monitor\n```",
+        "latency_ms": 509.7630829550326,
+        "prompt_tokens": 1589,
+        "completion_tokens": 27,
+        "attempts": 3,
+        "error": null
+      },
+      "total_tokens": 1616,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 509.7788750426844,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nTous les moniteurs.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND monitor\n```",
+            "latency_ms": 142.46133307460696,
+            "prompt_tokens": 507,
+            "completion_tokens": 9,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nTous les moniteurs.\n\nYour previous output was invalid.\nPrevious output:\n```json\nFIND monitor\n```\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND monitor\n```",
+            "latency_ms": 208.71749997604638,
+            "prompt_tokens": 541,
+            "completion_tokens": 9,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nTous les moniteurs.\n\nYour previous output was invalid.\nPrevious output:\n```json\nFIND monitor\n```\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND monitor\n```",
+            "latency_ms": 156.8955829134211,
+            "prompt_tokens": 541,
+            "completion_tokens": 9,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 508.07441596407443,
+        "engine_minus_client_ms": 1.6886669909581542
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 5,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "structured",
+      "generation": {
+        "output": "FIND category WHERE price <= 800",
+        "latency_ms": 419.1465419717133,
+        "prompt_tokens": 526,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 549,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 420.7987500121817,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à 800 euros maximum.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"FIND category WHERE price <= 800\"\n}",
+            "latency_ms": 419.1465419717133,
+            "prompt_tokens": 526,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 419.1465419717133,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 6,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 800",
+        "latency_ms": 242.44979198556393,
+        "prompt_tokens": 510,
+        "completion_tokens": 11,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 521,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 246.34445796255022,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à 800 euros maximum.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE price <= 800",
+            "latency_ms": 242.44979198556393,
+            "prompt_tokens": 510,
+            "completion_tokens": 11,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 242.44979198556393,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "L001",
+          "L002",
+          "L005",
+          "L006"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 7,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "post_validation",
+      "generation": {
+        "output": "Query: FIND category WHERE price <= 800",
+        "latency_ms": 675.7417080225423,
+        "prompt_tokens": 1604,
+        "completion_tokens": 36,
+        "attempts": 3,
+        "error": null
+      },
+      "total_tokens": 1640,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 675.7805000524968,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à 800 euros maximum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 800",
+            "latency_ms": 198.02599994000047,
+            "prompt_tokens": 510,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à 800 euros maximum.\n\nYour previous output was invalid.\nPrevious output:\nQuery: FIND category WHERE price <= 800\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 800",
+            "latency_ms": 270.347666926682,
+            "prompt_tokens": 547,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à 800 euros maximum.\n\nYour previous output was invalid.\nPrevious output:\nQuery: FIND category WHERE price <= 800\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 800",
+            "latency_ms": 205.42562508489937,
+            "prompt_tokens": 547,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 673.7992919515818,
+        "engine_minus_client_ms": 1.942416070960462
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 8,
+      "case_id": "DSL-005",
+      "request": "Portables à 800 euros maximum.",
+      "method": "baseline",
+      "generation": {
+        "output": "Query: FIND category WHERE price <= 800",
+        "latency_ms": 223.74145791400224,
+        "prompt_tokens": 510,
+        "completion_tokens": 12,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 522,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 224.33699993416667,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à 800 euros maximum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 800",
+            "latency_ms": 223.74145791400224,
+            "prompt_tokens": 510,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 223.74145791400224,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 9,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE stock > 0 AND ram_gb >= 16 AND price <= 800",
+        "latency_ms": 436.13470799755305,
+        "prompt_tokens": 521,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 544,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 442.512416979298,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE stock > 0 AND ram_gb >= 16 AND price <= 800",
+            "latency_ms": 436.13470799755305,
+            "prompt_tokens": 521,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 436.13470799755305,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [
+          "L002",
+          "L006"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 10,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "post_validation",
+      "generation": {
+        "output": "```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```",
+        "latency_ms": 1464.1404579160735,
+        "prompt_tokens": 1669,
+        "completion_tokens": 84,
+        "attempts": 3,
+        "error": null
+      },
+      "total_tokens": 1753,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 1464.173167012632,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```",
+            "latency_ms": 453.51795793976635,
+            "prompt_tokens": 521,
+            "completion_tokens": 28,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.\n\nYour previous output was invalid.\nPrevious output:\n```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```",
+            "latency_ms": 534.4817079603672,
+            "prompt_tokens": 574,
+            "completion_tokens": 28,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.\n\nYour previous output was invalid.\nPrevious output:\n```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```",
+            "latency_ms": 473.7197910435498,
+            "prompt_tokens": 574,
+            "completion_tokens": 28,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1461.7194569436833,
+        "engine_minus_client_ms": 2.421000972390175
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 11,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "baseline",
+      "generation": {
+        "output": "```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```",
+        "latency_ms": 450.1470000250265,
+        "prompt_tokens": 521,
+        "completion_tokens": 28,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 549,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 450.86100010666996,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE stock > 0 AND price <= 800 AND ram_gb >= 16\n```",
+            "latency_ms": 450.1470000250265,
+            "prompt_tokens": 521,
+            "completion_tokens": 28,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 450.1470000250265,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 12,
+      "case_id": "DSL-006",
+      "request": "Portables disponibles avec au moins 16 Go de RAM et au plus 800 euros.",
+      "method": "structured",
+      "generation": {
+        "output": "FIND category keyboard WHERE stock > 0 AND price >= 16 AND price <= 800",
+        "latency_ms": 618.4844999806955,
+        "prompt_tokens": 537,
+        "completion_tokens": 35,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 572,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 619.1789159784093,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables disponibles avec au moins 16 Go de RAM et au plus 800 euros.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"FIND category keyboard WHERE stock > 0 AND price >= 16 AND price <= 800\"\n}",
+            "latency_ms": 618.4844999806955,
+            "prompt_tokens": 537,
+            "completion_tokens": 35,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 618.4844999806955,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 13,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "post_validation",
+      "generation": {
+        "output": "```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```",
+        "latency_ms": 1268.7104170909151,
+        "prompt_tokens": 1659,
+        "completion_tokens": 69,
+        "attempts": 3,
+        "error": null
+      },
+      "total_tokens": 1728,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 1268.761417013593,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```",
+            "latency_ms": 432.2765419492498,
+            "prompt_tokens": 521,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.\n\nYour previous output was invalid.\nPrevious output:\n```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```",
+            "latency_ms": 463.0298330448568,
+            "prompt_tokens": 569,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.\n\nYour previous output was invalid.\nPrevious output:\n```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```",
+            "latency_ms": 371.09779205638915,
+            "prompt_tokens": 569,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1266.4041670504957,
+        "engine_minus_client_ms": 2.3062500404193997
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 14,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "baseline",
+      "generation": {
+        "output": "```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```",
+        "latency_ms": 385.8580420492217,
+        "prompt_tokens": 521,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 544,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 386.52908301446587,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "```json\nFIND category WHERE price <= 500 AND ram_gb >= 32\n```",
+            "latency_ms": 385.8580420492217,
+            "prompt_tokens": 521,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 385.8580420492217,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 15,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "structured",
+      "generation": {
+        "output": "FIND category WHERE price <= 500 AND ram_gb >= 32",
+        "latency_ms": 554.8160830512643,
+        "prompt_tokens": 537,
+        "completion_tokens": 30,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 567,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 555.5394999682903,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"FIND category WHERE price <= 500 AND ram_gb >= 32\"\n}",
+            "latency_ms": 554.8160830512643,
+            "prompt_tokens": 537,
+            "completion_tokens": 30,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 554.8160830512643,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 16,
+      "case_id": "DSL-015",
+      "request": "Portables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 500 AND ram_gb >= 32",
+        "latency_ms": 335.76208306476474,
+        "prompt_tokens": 521,
+        "completion_tokens": 18,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 539,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 340.21645796019584,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 500 euros ou avec au moins 32 Go de RAM.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE price <= 500 AND ram_gb >= 32",
+            "latency_ms": 335.76208306476474,
+            "prompt_tokens": 521,
+            "completion_tokens": 18,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 335.76208306476474,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 17,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "baseline",
+      "generation": {
+        "output": "Query: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+        "latency_ms": 395.50625008996576,
+        "prompt_tokens": 524,
+        "completion_tokens": 24,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 548,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 396.2909580441192,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 395.50625008996576,
+            "prompt_tokens": 524,
+            "completion_tokens": 24,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 395.50625008996576,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 18,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "structured",
+      "generation": {
+        "output": "FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+        "latency_ms": 540.1532499818131,
+        "prompt_tokens": 540,
+        "completion_tokens": 35,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 575,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 541.0165000939742,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0\"\n}",
+            "latency_ms": 540.1532499818131,
+            "prompt_tokens": 540,
+            "completion_tokens": 35,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 540.1532499818131,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 19,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+        "latency_ms": 375.3224579850212,
+        "prompt_tokens": 524,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 547,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 383.1547909649089,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND laptop WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 375.3224579850212,
+            "prompt_tokens": 524,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 375.3224579850212,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false,
+        "conditions_equivalent": false,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 20,
+      "case_id": "DSL-016",
+      "request": "Portables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+      "method": "post_validation",
+      "generation": {
+        "output": "Query: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+        "latency_ms": 1139.3028749153018,
+        "prompt_tokens": 1670,
+        "completion_tokens": 72,
+        "attempts": 3,
+        "error": null
+      },
+      "total_tokens": 1742,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 1139.3402919638902,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 374.7892079409212,
+            "prompt_tokens": 524,
+            "completion_tokens": 24,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.\n\nYour previous output was invalid.\nPrevious output:\nQuery: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 415.81195790786296,
+            "prompt_tokens": 573,
+            "completion_tokens": 24,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nPortables à au plus 350 euros, ou avec au moins 32 Go de RAM et disponibles.\n\nYour previous output was invalid.\nPrevious output:\nQuery: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND category WHERE price <= 350 AND ram_gb >= 32 AND stock > 0",
+            "latency_ms": 346.5394160011783,
+            "prompt_tokens": 573,
+            "completion_tokens": 24,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1137.1405818499625,
+        "engine_minus_client_ms": 2.162293065339327
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 21,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "structured",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 40",
+        "latency_ms": 377.8347090119496,
+        "prompt_tokens": 527,
+        "completion_tokens": 23,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 550,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 380.154125043191,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nMoniteurs de 40 pouces minimum.\nReturn the DSL query inside a JSON object with a string field named \"query\".",
+          "json_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"query\": \"FIND monitor WHERE screen_inches >= 40\"\n}",
+            "latency_ms": 377.8347090119496,
+            "prompt_tokens": 527,
+            "completion_tokens": 23,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 377.8347090119496,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 22,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "grammar",
+      "generation": {
+        "output": "FIND monitor WHERE screen_inches >= 40",
+        "latency_ms": 225.65437492448837,
+        "prompt_tokens": 511,
+        "completion_tokens": 11,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 522,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 227.5080420076847,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nMoniteurs de 40 pouces minimum.",
+          "json_schema": null,
+          "grammar_sha256": "7e2fbd9c266fcfe96aac31425116d97e257f0de2394e4f40814250b720c096c3",
+          "generation": {
+            "output": "FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 225.65437492448837,
+            "prompt_tokens": 511,
+            "completion_tokens": 11,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 225.65437492448837,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "include_in_supported_metrics": true,
+        "product_ids": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": true,
+        "conditions_equivalent": true,
+        "semantic_valid": true,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0
+    },
+    {
+      "sequence": 23,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "post_validation",
+      "generation": {
+        "output": "Query: FIND monitor WHERE screen_inches >= 40",
+        "latency_ms": 707.4436249677092,
+        "prompt_tokens": 1607,
+        "completion_tokens": 36,
+        "attempts": 3,
+        "error": null
+      },
+      "total_tokens": 1643,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 707.5158340157941,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nMoniteurs de 40 pouces minimum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 212.66520803328604,
+            "prompt_tokens": 511,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nMoniteurs de 40 pouces minimum.\n\nYour previous output was invalid.\nPrevious output:\nQuery: FIND monitor WHERE screen_inches >= 40\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 283.43216702342033,
+            "prompt_tokens": 548,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        },
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nMoniteurs de 40 pouces minimum.\n\nYour previous output was invalid.\nPrevious output:\nQuery: FIND monitor WHERE screen_inches >= 40\nCorrect the output format and respect all stated constraints.\nReturn only the corrected output.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 209.53679201193154,
+            "prompt_tokens": 548,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 705.6341670686379,
+        "engine_minus_client_ms": 1.8094578990712762
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    },
+    {
+      "sequence": 24,
+      "case_id": "DSL-022",
+      "request": "Moniteurs de 40 pouces minimum.",
+      "method": "baseline",
+      "generation": {
+        "output": "Query: FIND monitor WHERE screen_inches >= 40",
+        "latency_ms": 237.29049996472895,
+        "prompt_tokens": 511,
+        "completion_tokens": 12,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 523,
+      "operational": {
+        "syntax_valid": false,
+        "constraints_valid": null,
+        "semantic_score": null,
+        "errors": [
+          "Invalid DSL syntax or output size."
+        ]
+      },
+      "operational_valid": false,
+      "engine_wall_ms": 238.0798750091344,
+      "attempts": [
+        {
+          "prompt": "Translate the request into ONE complete product-search DSL query.\nEvery query MUST start with FIND and a category: laptop, monitor, keyboard, mouse.\nWithout explicit filters: FIND category (no WHERE).\nWith filters: FIND category WHERE condition [AND condition | OR condition ...].\nFields: price and stock for all categories; ram_gb and storage_gb only for\nlaptop; screen_inches only for monitor. Category names and fields are lowercase.\n\nTranslate precisely:\nmaximum / au plus -> <= ; minimum / au moins -> >= ;\nmoins de -> < ; plus de -> > ; exactement -> = ; different de -> !=.\ndisponible / en stock -> stock > 0 ; sans stock / rupture -> stock = 0.\nAdd stock conditions ONLY when requested. Preserve EVERY requested condition.\nNever invent price, size, stock or other filters. A missing filter means no filter.\nAND means both conditions; OR means either. AND has priority over OR:\nA OR B AND C means A OR (B AND C). Parentheses are forbidden in the output.\nUse only = != < <= > >=, AND, OR. Numeric values contain digits and optionally\na decimal point: NO euro sign, EUR, euros, GB, Go, inches or other units;\nno negative numbers, exponents, colons, sorting or unsupported fields.\n\nGeneric examples (illustrations only; do not reuse their filters):\nRequest: Claviers sans stock a moins de 73 euros.\nQuery: FIND keyboard WHERE stock = 0 AND price < 73\nRequest: Souris a exactement 17 euros ou a plus de 61 euros.\nQuery: FIND mouse WHERE price = 17 OR price > 61\nRequest: Moniteurs a au plus 177 euros, ou de 29 pouces minimum et disponibles.\nQuery: FIND monitor WHERE price <= 177 OR screen_inches >= 29 AND stock > 0\n\nOutput format: return only the complete query unless JSON is explicitly required.\nWhen JSON is required, put the SAME complete query in the string property query;\nits value MUST still start with FIND. No Markdown or explanation.\nFor ambiguous or unsupported requests, clarification is needed; do not silently\ndrop requirements or invent a threshold. The DSL has no clarification statement.\n\nRequest:\nMoniteurs de 40 pouces minimum.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "Query: FIND monitor WHERE screen_inches >= 40",
+            "latency_ms": 237.29049996472895,
+            "prompt_tokens": 511,
+            "completion_tokens": 12,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 237.29049996472895,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "invalid_output",
+        "include_in_supported_metrics": true,
+        "product_ids": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_match": null,
+        "conditions_equivalent": null,
+        "semantic_valid": false,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.0
+    }
+  ]
+}

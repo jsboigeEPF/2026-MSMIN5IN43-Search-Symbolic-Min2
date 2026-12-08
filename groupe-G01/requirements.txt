@@ -1,0 +1,9 @@
+# Versions testées : Python 3.13 (Linux) et 3.10, Java 21.
+python-sat>=0.1.8.dev0   # PySAT : Glucose 4 pour les appels SAT
+JPype1>=1.5,<2           # pont Python ↔ Java pour TweetyProject
+pandas>=2.0
+matplotlib>=3.7
+networkx>=3.0
+pytest>=7.0
+jupyter>=1.0
+streamlit>=1.40          # interface : streamlit run app/streamlit_app.py

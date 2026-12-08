@@ -1,0 +1,6 @@
+numpy==2.5.5
+pytest==9.2.0
+# notebook d'analyse (notebooks/analyse.ipynb)
+matplotlib==3.11.2
+ipykernel==7.4.0
+nbconvert==7.17.2

@@ -1,0 +1,58 @@
+Select a complete computer workstation from the catalog below.
+Choose exactly one laptop, one monitor, one keyboard and one mouse.
+Any combination satisfying ALL rules is acceptable; no optimization is required.
+Prices are in euros. Each selected product represents one unit.
+
+Mandatory checks before answering (perform these checks silently):
+1. Read the public requirements. Use only catalog IDs in their own categories.
+2. Check stock for EACH of the four products: stock must be >= 1.
+   A cheap or powerful product with stock=0 cannot be selected.
+3. Check laptop ram_gb >= min_ram_gb and storage_gb >= min_storage_gb,
+   whenever those minima are given. Check monitor screen_inches >=
+   min_screen_inches whenever given. These are inclusive minimum values.
+4. Check EACH peripheral: the monitor connection, keyboard connection and
+   mouse connection must each appear in the selected laptop's ports list.
+   No adapter or unlisted port is allowed. Only connection types are checked,
+   not the number of physical ports.
+5. Add ALL FOUR prices: laptop + monitor + keyboard + mouse.
+   That total must be <= max_budget. Equality is allowed.
+6. If a candidate fails ANY check, try other catalog combinations.
+   Rejecting one candidate does not prove that the request is impossible.
+   Return no_solution only if NO combination satisfies ALL checks together.
+   If any valid combination exists, return a configuration, never a refusal.
+
+Catalog by category (all products, including unavailable products):
+LAPTOP
+L001 | price=450 | ram_gb=8 | storage_gb=256 | ports=["USB-A", "HDMI"] | stock=10
+L002 | price=650 | ram_gb=16 | storage_gb=512 | ports=["USB-A", "USB-C", "HDMI"] | stock=8
+L003 | price=950 | ram_gb=32 | storage_gb=1024 | ports=["USB-C", "HDMI"] | stock=4
+L004 | price=1300 | ram_gb=32 | storage_gb=1024 | ports=["USB-C"] | stock=3
+L005 | price=350 | ram_gb=8 | storage_gb=256 | ports=["USB-A", "HDMI"] | stock=0
+L006 | price=780 | ram_gb=16 | storage_gb=1024 | ports=["USB-A", "USB-C", "HDMI"] | stock=6
+
+MONITOR
+M001 | price=100 | screen_inches=22 | connection="HDMI" | stock=12
+M002 | price=150 | screen_inches=24 | connection="HDMI" | stock=8
+M003 | price=220 | screen_inches=27 | connection="USB-C" | stock=5
+M004 | price=350 | screen_inches=32 | connection="USB-C" | stock=0
+
+KEYBOARD
+K001 | price=20 | connection="USB-A" | stock=20
+K002 | price=45 | connection="USB-C" | stock=10
+K003 | price=90 | connection="USB-A" | stock=5
+
+MOUSE
+S001 | price=10 | connection="USB-A" | stock=25
+S002 | price=25 | connection="USB-C" | stock=15
+S003 | price=50 | connection="USB-A" | stock=7
+
+Public requirements: {}
+User request: 
+
+Final response contract:
+Return exactly ONE raw JSON object. Start with { and end with }.
+No Markdown fences, no backticks, no explanation, no heading, no extra fields.
+For a valid configuration use exactly the keys laptop, monitor, keyboard, mouse;
+each value must be one actual catalog ID, not a price or a product description.
+Only when no valid combination exists, return exactly {"no_solution": true}.
+Do not print your checks or calculations. Return the raw JSON object now.

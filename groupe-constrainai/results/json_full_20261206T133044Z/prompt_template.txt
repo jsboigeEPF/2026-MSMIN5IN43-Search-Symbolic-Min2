@@ -1,0 +1,16 @@
+Extract the stated facts, not a new product description. Preserve every supplied value.
+category is the stated product type, normalized to the schema vocabulary; do not omit a stated type.
+id and name require an explicit identifier or product/model name, not a descriptive title.
+For absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.
+Never guess identifiers, names, stock or specifications; use no defaults.
+ports lists stated ports; connection is a stated peripheral connector. Neither implies the other.
+Keep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.
+
+JSON Schema:
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"https://constrainai.example/schemas/product.schema.json","title":"ConstrainAI product description","description":"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.","type":"object","additionalProperties":false,"properties":{"id":{"type":["string","null"],"minLength":1},"name":{"type":["string","null"],"minLength":1},"category":{"type":["string","null"],"enum":["laptop","monitor","keyboard","mouse",null]},"price":{"type":["number","null"],"minimum":0,"maximum":100000},"ram_gb":{"type":["integer","null"],"minimum":1,"maximum":1024},"storage_gb":{"type":["integer","null"],"minimum":1,"maximum":100000},"ports":{"type":["array","null"],"items":{"type":"string","enum":["USB-A","USB-C","HDMI"]},"uniqueItems":true},"screen_inches":{"type":["number","null"],"minimum":1,"maximum":100},"connection":{"type":["string","null"],"enum":["USB-A","USB-C","HDMI",null]},"stock":{"type":["integer","null"],"minimum":0}},"required":["id","name","category","price","ram_gb","storage_gb","ports","screen_inches","connection","stock"]}
+
+User request:
+
+
+Return exactly one raw JSON object with all ten keys. First character: { . Last character: } .
+No Markdown, code fences, backticks, prefix or explanation.

@@ -1,0 +1,34 @@
+﻿
+=== PROBLEME 1 : selection de projets sous budget (maximiser la valeur) ===
+
+Instance n=15 projets, budget=97, 7 conflits
+  Glouton    violations=0  score=317   optimal=-    temps=0.000s
+  ASP        violations=0  score=317   optimal=oui  temps=0.024s
+  CP-SAT     violations=0  score=317   optimal=oui  temps=0.102s
+
+Instance n=30 projets, budget=183, 15 conflits
+  Glouton    violations=0  score=527   optimal=-    temps=0.000s
+  ASP        violations=0  score=538   optimal=oui  temps=0.178s
+  CP-SAT     violations=0  score=538   optimal=oui  temps=0.038s
+
+Instance n=45 projets, budget=285, 22 conflits
+  Glouton    violations=0  score=893   optimal=-    temps=0.000s
+  ASP        violations=0  score=889   optimal=non  temps=10.005s
+  CP-SAT     violations=0  score=893   optimal=oui  temps=0.032s
+
+=== PROBLEME 2 : emploi du temps d'examens (minimiser le nb de creneaux) ===
+
+Instance n=15 cours, 18 conflits
+  Glouton    violations=0  score=3     optimal=-    temps=0.000s
+  ASP        violations=0  score=3     optimal=oui  temps=0.007s
+  CP-SAT     violations=0  score=3     optimal=oui  temps=0.024s
+
+Instance n=25 cours, 60 conflits
+  Glouton    violations=0  score=4     optimal=-    temps=0.000s
+  ASP        violations=0  score=4     optimal=oui  temps=0.005s
+  CP-SAT     violations=0  score=4     optimal=oui  temps=0.041s
+
+Instance n=40 cours, 149 conflits
+  Glouton    violations=0  score=5     optimal=-    temps=0.000s
+  ASP        violations=0  score=4     optimal=oui  temps=0.012s
+  CP-SAT     violations=0  score=4     optimal=oui  temps=0.067s

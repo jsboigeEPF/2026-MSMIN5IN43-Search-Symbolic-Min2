@@ -1,0 +1,378 @@
+{
+  "kind": "post_run_analysis_no_generation",
+  "scope": "schema-valid final outputs; invalid outputs counted separately",
+  "methods": {
+    "baseline": {
+      "fields": {
+        "id": {
+          "null_total": 28,
+          "null_analyzed": 27,
+          "hallucinations": 22,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "name": {
+          "null_total": 28,
+          "null_analyzed": 27,
+          "hallucinations": 27,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "category": {
+          "null_total": 1,
+          "null_analyzed": 0,
+          "hallucinations": 0,
+          "provided_total": 29,
+          "provided_analyzed": 29,
+          "provided_wrong": 0
+        },
+        "price": {
+          "null_total": 13,
+          "null_analyzed": 12,
+          "hallucinations": 10,
+          "provided_total": 17,
+          "provided_analyzed": 17,
+          "provided_wrong": 0
+        },
+        "ram_gb": {
+          "null_total": 17,
+          "null_analyzed": 16,
+          "hallucinations": 5,
+          "provided_total": 13,
+          "provided_analyzed": 13,
+          "provided_wrong": 0
+        },
+        "storage_gb": {
+          "null_total": 21,
+          "null_analyzed": 20,
+          "hallucinations": 8,
+          "provided_total": 9,
+          "provided_analyzed": 9,
+          "provided_wrong": 1
+        },
+        "ports": {
+          "null_total": 27,
+          "null_analyzed": 26,
+          "hallucinations": 26,
+          "provided_total": 3,
+          "provided_analyzed": 3,
+          "provided_wrong": 0
+        },
+        "screen_inches": {
+          "null_total": 23,
+          "null_analyzed": 22,
+          "hallucinations": 11,
+          "provided_total": 7,
+          "provided_analyzed": 7,
+          "provided_wrong": 0
+        },
+        "connection": {
+          "null_total": 19,
+          "null_analyzed": 18,
+          "hallucinations": 17,
+          "provided_total": 11,
+          "provided_analyzed": 11,
+          "provided_wrong": 0
+        },
+        "stock": {
+          "null_total": 28,
+          "null_analyzed": 27,
+          "hallucinations": 26,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        }
+      },
+      "cases_with_hallucinations": 29,
+      "provided_errors": [
+        [
+          "json-04",
+          "storage_gb",
+          1024,
+          1000
+        ]
+      ]
+    },
+    "structured": {
+      "fields": {
+        "id": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 22,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "name": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 27,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "category": {
+          "null_total": 1,
+          "null_analyzed": 1,
+          "hallucinations": 0,
+          "provided_total": 29,
+          "provided_analyzed": 29,
+          "provided_wrong": 0
+        },
+        "price": {
+          "null_total": 13,
+          "null_analyzed": 13,
+          "hallucinations": 11,
+          "provided_total": 17,
+          "provided_analyzed": 17,
+          "provided_wrong": 0
+        },
+        "ram_gb": {
+          "null_total": 17,
+          "null_analyzed": 17,
+          "hallucinations": 6,
+          "provided_total": 13,
+          "provided_analyzed": 13,
+          "provided_wrong": 0
+        },
+        "storage_gb": {
+          "null_total": 21,
+          "null_analyzed": 21,
+          "hallucinations": 9,
+          "provided_total": 9,
+          "provided_analyzed": 9,
+          "provided_wrong": 1
+        },
+        "ports": {
+          "null_total": 27,
+          "null_analyzed": 27,
+          "hallucinations": 27,
+          "provided_total": 3,
+          "provided_analyzed": 3,
+          "provided_wrong": 0
+        },
+        "screen_inches": {
+          "null_total": 23,
+          "null_analyzed": 23,
+          "hallucinations": 12,
+          "provided_total": 7,
+          "provided_analyzed": 7,
+          "provided_wrong": 0
+        },
+        "connection": {
+          "null_total": 19,
+          "null_analyzed": 19,
+          "hallucinations": 17,
+          "provided_total": 11,
+          "provided_analyzed": 11,
+          "provided_wrong": 0
+        },
+        "stock": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 27,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        }
+      },
+      "cases_with_hallucinations": 30,
+      "provided_errors": [
+        [
+          "json-04",
+          "storage_gb",
+          1024,
+          1000
+        ]
+      ]
+    },
+    "grammar": {
+      "fields": {
+        "id": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 22,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "name": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 27,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "category": {
+          "null_total": 1,
+          "null_analyzed": 1,
+          "hallucinations": 0,
+          "provided_total": 29,
+          "provided_analyzed": 29,
+          "provided_wrong": 0
+        },
+        "price": {
+          "null_total": 13,
+          "null_analyzed": 13,
+          "hallucinations": 11,
+          "provided_total": 17,
+          "provided_analyzed": 17,
+          "provided_wrong": 0
+        },
+        "ram_gb": {
+          "null_total": 17,
+          "null_analyzed": 17,
+          "hallucinations": 6,
+          "provided_total": 13,
+          "provided_analyzed": 13,
+          "provided_wrong": 0
+        },
+        "storage_gb": {
+          "null_total": 21,
+          "null_analyzed": 21,
+          "hallucinations": 9,
+          "provided_total": 9,
+          "provided_analyzed": 9,
+          "provided_wrong": 1
+        },
+        "ports": {
+          "null_total": 27,
+          "null_analyzed": 27,
+          "hallucinations": 27,
+          "provided_total": 3,
+          "provided_analyzed": 3,
+          "provided_wrong": 0
+        },
+        "screen_inches": {
+          "null_total": 23,
+          "null_analyzed": 23,
+          "hallucinations": 12,
+          "provided_total": 7,
+          "provided_analyzed": 7,
+          "provided_wrong": 0
+        },
+        "connection": {
+          "null_total": 19,
+          "null_analyzed": 19,
+          "hallucinations": 18,
+          "provided_total": 11,
+          "provided_analyzed": 11,
+          "provided_wrong": 0
+        },
+        "stock": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 27,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        }
+      },
+      "cases_with_hallucinations": 30,
+      "provided_errors": [
+        [
+          "json-04",
+          "storage_gb",
+          1024,
+          1000
+        ]
+      ]
+    },
+    "post_validation": {
+      "fields": {
+        "id": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 22,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "name": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 27,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        },
+        "category": {
+          "null_total": 1,
+          "null_analyzed": 1,
+          "hallucinations": 0,
+          "provided_total": 29,
+          "provided_analyzed": 29,
+          "provided_wrong": 0
+        },
+        "price": {
+          "null_total": 13,
+          "null_analyzed": 13,
+          "hallucinations": 11,
+          "provided_total": 17,
+          "provided_analyzed": 17,
+          "provided_wrong": 0
+        },
+        "ram_gb": {
+          "null_total": 17,
+          "null_analyzed": 17,
+          "hallucinations": 6,
+          "provided_total": 13,
+          "provided_analyzed": 13,
+          "provided_wrong": 0
+        },
+        "storage_gb": {
+          "null_total": 21,
+          "null_analyzed": 21,
+          "hallucinations": 9,
+          "provided_total": 9,
+          "provided_analyzed": 9,
+          "provided_wrong": 1
+        },
+        "ports": {
+          "null_total": 27,
+          "null_analyzed": 27,
+          "hallucinations": 27,
+          "provided_total": 3,
+          "provided_analyzed": 3,
+          "provided_wrong": 0
+        },
+        "screen_inches": {
+          "null_total": 23,
+          "null_analyzed": 23,
+          "hallucinations": 12,
+          "provided_total": 7,
+          "provided_analyzed": 7,
+          "provided_wrong": 0
+        },
+        "connection": {
+          "null_total": 19,
+          "null_analyzed": 19,
+          "hallucinations": 17,
+          "provided_total": 11,
+          "provided_analyzed": 11,
+          "provided_wrong": 0
+        },
+        "stock": {
+          "null_total": 28,
+          "null_analyzed": 28,
+          "hallucinations": 27,
+          "provided_total": 2,
+          "provided_analyzed": 2,
+          "provided_wrong": 0
+        }
+      },
+      "cases_with_hallucinations": 30,
+      "provided_errors": [
+        [
+          "json-04",
+          "storage_gb",
+          1024,
+          1000
+        ]
+      ]
+    }
+  }
+}

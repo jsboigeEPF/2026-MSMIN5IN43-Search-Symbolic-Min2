@@ -1,0 +1,8 @@
+root ::= ws (configuration | refusal) ws
+configuration ::= "{" ws "\"laptop\"" ws ":" ws laptop ws "," ws "\"monitor\"" ws ":" ws monitor ws "," ws "\"keyboard\"" ws ":" ws keyboard ws "," ws "\"mouse\"" ws ":" ws mouse ws "}"
+refusal ::= "{" ws "\"no_solution\"" ws ":" ws "true" ws "}"
+laptop ::= "\"L001\"" | "\"L002\"" | "\"L003\"" | "\"L004\"" | "\"L005\"" | "\"L006\""
+monitor ::= "\"M001\"" | "\"M002\"" | "\"M003\"" | "\"M004\""
+keyboard ::= "\"K001\"" | "\"K002\"" | "\"K003\""
+mouse ::= "\"S001\"" | "\"S002\"" | "\"S003\""
+ws ::= "\n"? " "? " "? " "? " "?

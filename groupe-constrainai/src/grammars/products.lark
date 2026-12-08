@@ -1,0 +1,10 @@
+start: ws "FIND" gap CATEGORY (gap "WHERE" gap expression)? ws
+expression: conjunction (gap "OR" gap conjunction)*
+conjunction: condition (gap "AND" gap condition)*
+condition: FIELD ws OP ws NUMBER
+CATEGORY: "laptop" | "monitor" | "keyboard" | "mouse"
+FIELD: "price" | "ram_gb" | "storage_gb" | "screen_inches" | "stock"
+OP: "<=" | ">=" | "!=" | "=" | "<" | ">"
+NUMBER: /[0-9]+(\.[0-9]+)?/
+ws: /[ \t\r\n]+/?
+gap: /[ \t\r\n]+/

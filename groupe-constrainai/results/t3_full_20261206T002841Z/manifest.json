@@ -1,0 +1,230 @@
+{
+  "started_utc": "2026-12-06T00:28:41.551904+00:00",
+  "kind": "real_local_T3_check",
+  "suite": "full",
+  "case_ids": [
+    "CFG-001",
+    "CFG-002",
+    "CFG-003",
+    "CFG-004",
+    "CFG-005",
+    "CFG-006",
+    "CFG-007",
+    "CFG-008",
+    "CFG-009",
+    "CFG-010",
+    "CFG-011",
+    "CFG-012",
+    "CFG-013",
+    "CFG-014",
+    "CFG-015",
+    "CFG-016",
+    "CFG-017",
+    "CFG-018",
+    "CFG-019",
+    "CFG-020",
+    "CFG-021",
+    "CFG-022",
+    "CFG-023",
+    "CFG-024",
+    "CFG-025",
+    "CFG-026",
+    "CFG-027",
+    "CFG-028",
+    "CFG-029",
+    "CFG-030"
+  ],
+  "planned_runs": 120,
+  "warmup_generations": 0,
+  "max_attempts": 3,
+  "order": "case-major; method order rotated left by case_index modulo four",
+  "configuration": {
+    "model": "qwen2.5-1.5b-instruct",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 512,
+    "timeout": 120.0
+  },
+  "z3_timeout_ms": 5000,
+  "server": {
+    "health": {
+      "status": "ok"
+    },
+    "models": [
+      {
+        "id": "qwen2.5-1.5b-instruct",
+        "aliases": [
+          "qwen2.5-1.5b-instruct"
+        ],
+        "tags": [],
+        "object": "model",
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "created": 1796516921,
+        "owned_by": "llamacpp",
+        "meta": {
+          "vocab_type": 2,
+          "n_vocab": 151936,
+          "n_ctx": 4096,
+          "n_ctx_train": 32768,
+          "n_embd": 1536,
+          "n_params": 1777088000,
+          "size": 1111370240,
+          "ftype": "Q4_K - Medium"
+        }
+      }
+    ],
+    "model_filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "model_alias": "qwen2.5-1.5b-instruct",
+    "build_info": "b12774-171527522",
+    "total_slots": 4,
+    "server_defaults": {
+      "params": {
+        "seed": 4294967295,
+        "temperature": 0.800000011920929,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 40,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "max_tokens": -1,
+        "n_predict": -1,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "n_probs": 0,
+        "min_keep": 0,
+        "chat_format": "Content-only",
+        "reasoning_format": "none",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "n_ctx": 4096
+    }
+  },
+  "python": "3.10.13",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "json_schema": {
+    "anyOf": [
+      {
+        "type": "object",
+        "properties": {
+          "laptop": {
+            "type": "string",
+            "enum": [
+              "L001",
+              "L002",
+              "L003",
+              "L004",
+              "L005",
+              "L006"
+            ]
+          },
+          "monitor": {
+            "type": "string",
+            "enum": [
+              "M001",
+              "M002",
+              "M003",
+              "M004"
+            ]
+          },
+          "keyboard": {
+            "type": "string",
+            "enum": [
+              "K001",
+              "K002",
+              "K003"
+            ]
+          },
+          "mouse": {
+            "type": "string",
+            "enum": [
+              "S001",
+              "S002",
+              "S003"
+            ]
+          }
+        },
+        "required": [
+          "laptop",
+          "monitor",
+          "keyboard",
+          "mouse"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "no_solution": {
+            "type": "boolean",
+            "enum": [
+              true
+            ]
+          }
+        },
+        "required": [
+          "no_solution"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "source_sha256": {
+    "src/contracts.py": "a6e7b48c814c6300f6ec50c820d635175fff6135456c06878e641f2455529274",
+    "src/llm.py": "826ebc0cc6ddf0e910d6fedd54d9f8a78e627dbf9948ecc69ae343e2ceb5c841",
+    "src/methods.py": "611621205c9fb8cd88f4e9edf2ddef77401bd3bc544f8a3cef931aa7664a2915",
+    "src/check_dsl_live.py": "6b9d66f8f576f729dc7b7e282dee8b083eceb393f738f2dfb7a932812df5335d",
+    "src/tasks/config_task.py": "e163b2313a35df9b7e1ad75c9998e1ce78ba636991f7aca4e344b8d38e8311bd",
+    "src/validators/z3_validator.py": "7b0f4447c22c272bb94e1947b025ce07cc2c07adc2e7d8129ee8bfbd39f46cdd",
+    "src/grammars/config.gbnf": "90f9d894af1a6b3f7cd30b5c116358972158d706c6af3941eebb9c57225a3d2e",
+    "data/config_cases.json": "b190789213d8f55b710de7d5569176dddffb1a3a0ca31aae839bd857986ff808",
+    "data/catalog.json": "678e1bc4459cf3708665926a05f0edac736c957d6b08b55ae28c9ebecad41bee",
+    "src/check_config_live.py": "0acb901eb44dbd67bdd8003673e5aa283d2400671530f1557cc7d872c61c7eb5"
+  },
+  "latency": {
+    "engine_latency_ms": "M1-M3: client HTTP call; M4: generation loop with validations",
+    "engine_wall_ms": "GenerationEngine.run wall time for all methods; excludes the later analysis and file writes"
+  }
+}

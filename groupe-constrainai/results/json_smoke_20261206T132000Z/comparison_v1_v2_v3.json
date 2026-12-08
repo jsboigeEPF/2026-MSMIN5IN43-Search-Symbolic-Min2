@@ -1,0 +1,2871 @@
+{
+  "scope": "development Smoke comparison; not independent evaluation",
+  "versions": {
+    "V1": {
+      "run": "results/json_smoke_20261206T124436Z",
+      "summary": {
+        "baseline": {
+          "runs": 6,
+          "syntax_valid": 5,
+          "schema_valid": 5,
+          "operational_valid": 5,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.4666666666666667,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.96,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1562.146819166325,
+          "mean_wall_ms": 1562.146819166325,
+          "mean_engine_latency_ms": 1553.3530141668355,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 1,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 4230,
+          "completion_tokens": 537,
+          "total_tokens": 4767,
+          "syntax_valid_rate": 0.8333333333333334,
+          "schema_valid_rate": 0.8333333333333334,
+          "operational_valid_rate": 0.8333333333333334,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.16666666666666666
+        },
+        "structured": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.5333333333333333,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.96,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1362.5156110001626,
+          "mean_wall_ms": 1362.5156110001626,
+          "mean_engine_latency_ms": 1351.6491318329524,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 4230,
+          "completion_tokens": 537,
+          "total_tokens": 4767,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.0
+        },
+        "grammar": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.5166666666666666,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.96,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1348.6764858337967,
+          "mean_wall_ms": 1348.6764858337967,
+          "mean_engine_latency_ms": 1337.740763833608,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 4230,
+          "completion_tokens": 534,
+          "total_tokens": 4764,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.0
+        },
+        "post_validation": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.5333333333333333,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.96,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1547.4114583336511,
+          "mean_wall_ms": 1547.4114583336511,
+          "mean_engine_latency_ms": 1547.3614234997513,
+          "attempts": 7,
+          "llm_calls": 7,
+          "retried_runs": 1,
+          "recovered_by_retry": 1,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 5053,
+          "completion_tokens": 626,
+          "total_tokens": 5679,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.0
+        }
+      },
+      "methods": {
+        "baseline": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 32,
+          "hallucinations": 21,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 17,
+          "provided_erased": 0,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.4,
+              "exact": false,
+              "explicit_score": 0.8,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "storage_gb",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop 1",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1000,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": 10,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "monitor-24-inch-hdmi",
+                "name": "24-inch Monitor with HDMI Connection",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "usb-a-keyboard",
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.5,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "mouse-123",
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": 100
+              }
+            }
+          ],
+          "field_errors": {
+            "id": 5,
+            "name": 5,
+            "storage_gb": 1,
+            "screen_inches": 1,
+            "connection": 2,
+            "stock": 5,
+            "ports": 3
+          },
+          "hallucination_rate_on_valid_coverage": 0.65625
+        },
+        "structured": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 27,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 17,
+          "provided_erased": 0,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.4,
+              "exact": false,
+              "explicit_score": 0.8,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "storage_gb",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop 1",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1000,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": 10,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "monitor-24-inch-hdmi",
+                "name": "24-inch Monitor with HDMI Connection",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "usb-a-keyboard",
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.5,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "mouse-123",
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 0.4,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [
+                "price",
+                "ram_gb",
+                "storage_gb",
+                "ports",
+                "screen_inches",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "price",
+                "ram_gb",
+                "storage_gb",
+                "ports",
+                "screen_inches",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": null,
+                "category": null,
+                "price": 500,
+                "ram_gb": 8,
+                "storage_gb": 128,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": 19,
+                "connection": null,
+                "stock": 10
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": 100
+              }
+            }
+          ],
+          "field_errors": {
+            "id": 5,
+            "name": 5,
+            "storage_gb": 2,
+            "screen_inches": 2,
+            "connection": 2,
+            "stock": 6,
+            "ports": 4,
+            "price": 1,
+            "ram_gb": 1
+          },
+          "hallucination_rate_on_valid_coverage": 0.6428571428571429
+        },
+        "grammar": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 28,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 17,
+          "provided_erased": 0,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.4,
+              "exact": false,
+              "explicit_score": 0.8,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "storage_gb",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop 1",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1000,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": 10,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "monitor-24-inch-hdmi",
+                "name": "24-inch Monitor with HDMI Connection",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "usb-a-keyboard",
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.5,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "mouse-123",
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 0.3,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [
+                "price",
+                "ram_gb",
+                "storage_gb",
+                "ports",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "price",
+                "ram_gb",
+                "storage_gb",
+                "ports",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": null,
+                "category": null,
+                "price": 500,
+                "ram_gb": 8,
+                "storage_gb": 128,
+                "ports": [
+                  "USB-A",
+                  "HDMI"
+                ],
+                "screen_inches": 19,
+                "connection": "HDMI",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": 100
+              }
+            }
+          ],
+          "field_errors": {
+            "id": 5,
+            "name": 5,
+            "storage_gb": 2,
+            "screen_inches": 2,
+            "connection": 3,
+            "stock": 6,
+            "ports": 4,
+            "price": 1,
+            "ram_gb": 1
+          },
+          "hallucination_rate_on_valid_coverage": 0.6666666666666666
+        },
+        "post_validation": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 27,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 17,
+          "provided_erased": 0,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.4,
+              "exact": false,
+              "explicit_score": 0.8,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "storage_gb",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "screen_inches",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop 1",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1000,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": 10,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "monitor-24-inch-hdmi",
+                "name": "24-inch Monitor with HDMI Connection",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.6,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "usb-a-keyboard",
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.5,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "ports",
+                "connection",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "mouse-123",
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 0.4,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 2,
+              "mismatched_fields": [
+                "price",
+                "ram_gb",
+                "storage_gb",
+                "ports",
+                "screen_inches",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "price",
+                "ram_gb",
+                "storage_gb",
+                "ports",
+                "screen_inches",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": null,
+                "category": null,
+                "price": 500,
+                "ram_gb": 8,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": 27,
+                "connection": null,
+                "stock": 100
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name",
+                "stock"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "laptop-1",
+                "name": "Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": 100
+              }
+            }
+          ],
+          "field_errors": {
+            "id": 5,
+            "name": 5,
+            "storage_gb": 2,
+            "screen_inches": 2,
+            "connection": 2,
+            "stock": 6,
+            "ports": 4,
+            "price": 1,
+            "ram_gb": 1
+          },
+          "hallucination_rate_on_valid_coverage": 0.6428571428571429
+        }
+      }
+    },
+    "V2": {
+      "run": "results/json_smoke_20261206T130755Z",
+      "summary": {
+        "baseline": {
+          "runs": 6,
+          "syntax_valid": 1,
+          "schema_valid": 1,
+          "operational_valid": 1,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.15,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.2,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1311.552465334292,
+          "mean_wall_ms": 1311.552465334292,
+          "mean_engine_latency_ms": 1309.4439516662533,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 5,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 3108,
+          "completion_tokens": 485,
+          "total_tokens": 3593,
+          "syntax_valid_rate": 0.16666666666666666,
+          "schema_valid_rate": 0.16666666666666666,
+          "operational_valid_rate": 0.16666666666666666,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.8333333333333334
+        },
+        "structured": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.8333333333333334,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.8,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1202.1376041666372,
+          "mean_wall_ms": 1202.1376041666372,
+          "mean_engine_latency_ms": 1191.1510001658219,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 3108,
+          "completion_tokens": 485,
+          "total_tokens": 3593,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.0
+        },
+        "grammar": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.8333333333333334,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.8,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1130.3199514992837,
+          "mean_wall_ms": 1130.3199514992837,
+          "mean_engine_latency_ms": 1119.4059585007683,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 3108,
+          "completion_tokens": 464,
+          "total_tokens": 3572,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.0
+        },
+        "post_validation": {
+          "runs": 6,
+          "syntax_valid": 1,
+          "schema_valid": 1,
+          "operational_valid": 1,
+          "fully_correct": 0,
+          "semantic_score_mean": 0.15,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 0.2,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 3305.7234373324413,
+          "mean_wall_ms": 3305.7234373324413,
+          "mean_engine_latency_ms": 3305.6770278338568,
+          "attempts": 16,
+          "llm_calls": 16,
+          "retried_runs": 5,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 5,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 5,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 9317,
+          "completion_tokens": 1293,
+          "total_tokens": 10610,
+          "syntax_valid_rate": 0.16666666666666666,
+          "schema_valid_rate": 0.16666666666666666,
+          "operational_valid_rate": 0.16666666666666666,
+          "fully_correct_rate": 0.0,
+          "failure_rate": 0.8333333333333334
+        }
+      },
+      "methods": {
+        "baseline": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 5,
+          "hallucinations": 1,
+          "provided_total": 18,
+          "provided_analyzed": 5,
+          "provided_correct": 5,
+          "provided_erased": 0,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 5,
+          "fenced_attempts": 5,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-07",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-11",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-18",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-26",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "New Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 1
+          },
+          "hallucination_rate_on_valid_coverage": 0.2
+        },
+        "structured": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 9,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 17,
+          "provided_erased": 1,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Described Laptop",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "24-inch Monitor",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "category"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [
+                "category"
+              ],
+              "parsed_output": {
+                "id": null,
+                "name": "Wireless Mouse",
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "unknown",
+                "name": "unknown",
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "New Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 6,
+            "ports": 2,
+            "category": 1,
+            "id": 1
+          },
+          "hallucination_rate_on_valid_coverage": 0.21428571428571427
+        },
+        "grammar": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 9,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 17,
+          "provided_erased": 1,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Described Laptop",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "24-inch Monitor",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "category"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [
+                "category"
+              ],
+              "parsed_output": {
+                "id": null,
+                "name": "Wireless Mouse",
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [
+                "id",
+                "name"
+              ],
+              "hallucinated_fields": [
+                "id",
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": "unknown",
+                "name": "unknown",
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "New Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 6,
+            "ports": 2,
+            "category": 1,
+            "id": 1
+          },
+          "hallucination_rate_on_valid_coverage": 0.21428571428571427
+        },
+        "post_validation": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 5,
+          "hallucinations": 1,
+          "provided_total": 18,
+          "provided_analyzed": 5,
+          "provided_correct": 5,
+          "provided_erased": 0,
+          "all_null_outputs": 0,
+          "final_fenced_outputs": 5,
+          "fenced_attempts": 15,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 3,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-07",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 3,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-11",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 3,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-18",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": 0.0,
+              "attempts": 3,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-26",
+              "syntax": false,
+              "schema": false,
+              "score": 0.0,
+              "exact": false,
+              "explicit_score": null,
+              "attempts": 3,
+              "mismatched_fields": [
+                "$"
+              ],
+              "hallucinated_fields": [],
+              "lost_fields": []
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "New Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 1
+          },
+          "hallucination_rate_on_valid_coverage": 0.2
+        }
+      }
+    },
+    "V3": {
+      "run": "results/json_smoke_20261206T132000Z",
+      "summary": {
+        "baseline": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 1,
+          "semantic_score_mean": 0.8333333333333334,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 1.0,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1298.037610832883,
+          "mean_wall_ms": 1298.037610832883,
+          "mean_engine_latency_ms": 1288.3717778337693,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 3174,
+          "completion_tokens": 463,
+          "total_tokens": 3637,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.16666666666666666,
+          "failure_rate": 0.0
+        },
+        "structured": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 1,
+          "semantic_score_mean": 0.8333333333333334,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 1.0,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1191.9450209995073,
+          "mean_wall_ms": 1191.9450209995073,
+          "mean_engine_latency_ms": 1181.975361167133,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 3174,
+          "completion_tokens": 463,
+          "total_tokens": 3637,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.16666666666666666,
+          "failure_rate": 0.0
+        },
+        "grammar": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 1,
+          "semantic_score_mean": 0.8333333333333334,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 1.0,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1155.7685208335897,
+          "mean_wall_ms": 1155.7685208335897,
+          "mean_engine_latency_ms": 1146.7228331663744,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 3174,
+          "completion_tokens": 462,
+          "total_tokens": 3636,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.16666666666666666,
+          "failure_rate": 0.0
+        },
+        "post_validation": {
+          "runs": 6,
+          "syntax_valid": 6,
+          "schema_valid": 6,
+          "operational_valid": 6,
+          "fully_correct": 1,
+          "semantic_score_mean": 0.8333333333333334,
+          "scored_runs": 6,
+          "explicit_field_score_mean": 1.0,
+          "explicit_scored_runs": 5,
+          "mean_latency_ms": 1171.854097333077,
+          "mean_wall_ms": 1171.854097333077,
+          "mean_engine_latency_ms": 1171.8062361663517,
+          "attempts": 6,
+          "llm_calls": 6,
+          "retried_runs": 0,
+          "recovered_by_retry": 0,
+          "failed_after_retry": 0,
+          "generation_failures": 0,
+          "evaluation_failures": 0,
+          "failures": 0,
+          "measurement_audit_passed": true,
+          "prompt_tokens": 3174,
+          "completion_tokens": 463,
+          "total_tokens": 3637,
+          "syntax_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "operational_valid_rate": 1.0,
+          "fully_correct_rate": 0.16666666666666666,
+          "failure_rate": 0.0
+        }
+      },
+      "methods": {
+        "baseline": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 10,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 18,
+          "provided_erased": 0,
+          "all_null_outputs": 1,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Lenovo ThinkPad X1 Carbon",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "24-inch Monitor",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 1.0,
+              "exact": true,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [],
+              "hallucinated_fields": [],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": null,
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Custom Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 5,
+            "connection": 2,
+            "ports": 3
+          },
+          "hallucination_rate_on_valid_coverage": 0.23809523809523808
+        },
+        "structured": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 10,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 18,
+          "provided_erased": 0,
+          "all_null_outputs": 1,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Lenovo ThinkPad X1 Carbon",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "24-inch Monitor",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 1.0,
+              "exact": true,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [],
+              "hallucinated_fields": [],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": null,
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Custom Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 5,
+            "connection": 2,
+            "ports": 3
+          },
+          "hallucination_rate_on_valid_coverage": 0.23809523809523808
+        },
+        "grammar": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 10,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 18,
+          "provided_erased": 0,
+          "all_null_outputs": 1,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Lenovo ThinkPad X1 Carbon",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "24-inch Monitor",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 1.0,
+              "exact": true,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [],
+              "hallucinated_fields": [],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": null,
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Custom Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 5,
+            "connection": 2,
+            "ports": 3
+          },
+          "hallucination_rate_on_valid_coverage": 0.23809523809523808
+        },
+        "post_validation": {
+          "null_slots_total": 42,
+          "null_slots_analyzed": 42,
+          "hallucinations": 10,
+          "provided_total": 18,
+          "provided_analyzed": 18,
+          "provided_correct": 18,
+          "provided_erased": 0,
+          "all_null_outputs": 1,
+          "final_fenced_outputs": 0,
+          "fenced_attempts": 0,
+          "cases": [
+            {
+              "case_id": "json-04",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Lenovo ThinkPad X1 Carbon",
+                "category": "laptop",
+                "price": 780,
+                "ram_gb": 16,
+                "storage_gb": 1024,
+                "ports": [
+                  "USB-A",
+                  "USB-C"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-07",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "24-inch Monitor",
+                "category": "monitor",
+                "price": 150,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "HDMI"
+                ],
+                "screen_inches": 24,
+                "connection": "HDMI",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-11",
+              "syntax": true,
+              "schema": true,
+              "score": 0.8,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "USB-A Keyboard",
+                "category": "keyboard",
+                "price": 20,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-18",
+              "syntax": true,
+              "schema": true,
+              "score": 0.7,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "hallucinated_fields": [
+                "name",
+                "ports",
+                "connection"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Wireless Mouse",
+                "category": "mouse",
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": [
+                  "USB-A"
+                ],
+                "screen_inches": null,
+                "connection": "USB-A",
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-26",
+              "syntax": true,
+              "schema": true,
+              "score": 1.0,
+              "exact": true,
+              "explicit_score": null,
+              "attempts": 1,
+              "mismatched_fields": [],
+              "hallucinated_fields": [],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": null,
+                "category": null,
+                "price": null,
+                "ram_gb": null,
+                "storage_gb": null,
+                "ports": null,
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            },
+            {
+              "case_id": "json-29",
+              "syntax": true,
+              "schema": true,
+              "score": 0.9,
+              "exact": false,
+              "explicit_score": 1.0,
+              "attempts": 1,
+              "mismatched_fields": [
+                "name"
+              ],
+              "hallucinated_fields": [
+                "name"
+              ],
+              "lost_fields": [],
+              "parsed_output": {
+                "id": null,
+                "name": "Custom Laptop",
+                "category": "laptop",
+                "price": 0,
+                "ram_gb": 16,
+                "storage_gb": 512,
+                "ports": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI"
+                ],
+                "screen_inches": null,
+                "connection": null,
+                "stock": null
+              }
+            }
+          ],
+          "field_errors": {
+            "name": 5,
+            "connection": 2,
+            "ports": 3
+          },
+          "hallucination_rate_on_valid_coverage": 0.23809523809523808
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2440 @@
+{
+  "run_id": "json_smoke_20261206T132000Z",
+  "task": "json",
+  "suite": "smoke",
+  "planned_runs": 24,
+  "completed_runs": 24,
+  "total_client_calls": 24,
+  "summary": {
+    "baseline": {
+      "runs": 6,
+      "syntax_valid": 6,
+      "schema_valid": 6,
+      "operational_valid": 6,
+      "fully_correct": 1,
+      "semantic_score_mean": 0.8333333333333334,
+      "scored_runs": 6,
+      "explicit_field_score_mean": 1.0,
+      "explicit_scored_runs": 5,
+      "mean_latency_ms": 1298.037610832883,
+      "mean_wall_ms": 1298.037610832883,
+      "mean_engine_latency_ms": 1288.3717778337693,
+      "attempts": 6,
+      "llm_calls": 6,
+      "retried_runs": 0,
+      "recovered_by_retry": 0,
+      "failed_after_retry": 0,
+      "generation_failures": 0,
+      "evaluation_failures": 0,
+      "failures": 0,
+      "measurement_audit_passed": true,
+      "prompt_tokens": 3174,
+      "completion_tokens": 463,
+      "total_tokens": 3637,
+      "syntax_valid_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "operational_valid_rate": 1.0,
+      "fully_correct_rate": 0.16666666666666666,
+      "failure_rate": 0.0
+    },
+    "structured": {
+      "runs": 6,
+      "syntax_valid": 6,
+      "schema_valid": 6,
+      "operational_valid": 6,
+      "fully_correct": 1,
+      "semantic_score_mean": 0.8333333333333334,
+      "scored_runs": 6,
+      "explicit_field_score_mean": 1.0,
+      "explicit_scored_runs": 5,
+      "mean_latency_ms": 1191.9450209995073,
+      "mean_wall_ms": 1191.9450209995073,
+      "mean_engine_latency_ms": 1181.975361167133,
+      "attempts": 6,
+      "llm_calls": 6,
+      "retried_runs": 0,
+      "recovered_by_retry": 0,
+      "failed_after_retry": 0,
+      "generation_failures": 0,
+      "evaluation_failures": 0,
+      "failures": 0,
+      "measurement_audit_passed": true,
+      "prompt_tokens": 3174,
+      "completion_tokens": 463,
+      "total_tokens": 3637,
+      "syntax_valid_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "operational_valid_rate": 1.0,
+      "fully_correct_rate": 0.16666666666666666,
+      "failure_rate": 0.0
+    },
+    "grammar": {
+      "runs": 6,
+      "syntax_valid": 6,
+      "schema_valid": 6,
+      "operational_valid": 6,
+      "fully_correct": 1,
+      "semantic_score_mean": 0.8333333333333334,
+      "scored_runs": 6,
+      "explicit_field_score_mean": 1.0,
+      "explicit_scored_runs": 5,
+      "mean_latency_ms": 1155.7685208335897,
+      "mean_wall_ms": 1155.7685208335897,
+      "mean_engine_latency_ms": 1146.7228331663744,
+      "attempts": 6,
+      "llm_calls": 6,
+      "retried_runs": 0,
+      "recovered_by_retry": 0,
+      "failed_after_retry": 0,
+      "generation_failures": 0,
+      "evaluation_failures": 0,
+      "failures": 0,
+      "measurement_audit_passed": true,
+      "prompt_tokens": 3174,
+      "completion_tokens": 462,
+      "total_tokens": 3636,
+      "syntax_valid_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "operational_valid_rate": 1.0,
+      "fully_correct_rate": 0.16666666666666666,
+      "failure_rate": 0.0
+    },
+    "post_validation": {
+      "runs": 6,
+      "syntax_valid": 6,
+      "schema_valid": 6,
+      "operational_valid": 6,
+      "fully_correct": 1,
+      "semantic_score_mean": 0.8333333333333334,
+      "scored_runs": 6,
+      "explicit_field_score_mean": 1.0,
+      "explicit_scored_runs": 5,
+      "mean_latency_ms": 1171.854097333077,
+      "mean_wall_ms": 1171.854097333077,
+      "mean_engine_latency_ms": 1171.8062361663517,
+      "attempts": 6,
+      "llm_calls": 6,
+      "retried_runs": 0,
+      "recovered_by_retry": 0,
+      "failed_after_retry": 0,
+      "generation_failures": 0,
+      "evaluation_failures": 0,
+      "failures": 0,
+      "measurement_audit_passed": true,
+      "prompt_tokens": 3174,
+      "completion_tokens": 463,
+      "total_tokens": 3637,
+      "syntax_valid_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "operational_valid_rate": 1.0,
+      "fully_correct_rate": 0.16666666666666666,
+      "failure_rate": 0.0
+    }
+  },
+  "runs": [
+    {
+      "sequence": 1,
+      "case_id": "json-04",
+      "method": "baseline",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\", \"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1893.738917002338,
+        "prompt_tokens": 536,
+        "completion_tokens": 92,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 628,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1904.435749998811,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a laptop with 16 GB RAM, 1 TB storage, USB-A and USB-C ports, priced at 780 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\", \"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1893.738917002338,
+            "prompt_tokens": 536,
+            "completion_tokens": 92,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1893.738917002338,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 2,
+      "case_id": "json-04",
+      "method": "structured",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\", \"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1244.4547500017507,
+        "prompt_tokens": 536,
+        "completion_tokens": 92,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 628,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1255.6887920000008,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a laptop with 16 GB RAM, 1 TB storage, USB-A and USB-C ports, priced at 780 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "$id": "https://constrainai.example/schemas/product.schema.json",
+            "title": "ConstrainAI product description",
+            "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "laptop",
+                  "monitor",
+                  "keyboard",
+                  "mouse",
+                  null
+                ]
+              },
+              "price": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "ram_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 1024
+              },
+              "storage_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100000
+              },
+              "ports": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "USB-A",
+                    "USB-C",
+                    "HDMI"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "screen_inches": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "connection": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI",
+                  null
+                ]
+              },
+              "stock": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "price",
+              "ram_gb",
+              "storage_gb",
+              "ports",
+              "screen_inches",
+              "connection",
+              "stock"
+            ]
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\", \"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1244.4547500017507,
+            "prompt_tokens": 536,
+            "completion_tokens": 92,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1244.4547500017507,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 3,
+      "case_id": "json-04",
+      "method": "grammar",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\",\"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1260.2515419966949,
+        "prompt_tokens": 536,
+        "completion_tokens": 92,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 628,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1271.443666999403,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a laptop with 16 GB RAM, 1 TB storage, USB-A and USB-C ports, priced at 780 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\",\"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1260.2515419966949,
+            "prompt_tokens": 536,
+            "completion_tokens": 92,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1260.2515419966949,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 4,
+      "case_id": "json-04",
+      "method": "post_validation",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\", \"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1258.843416999298,
+        "prompt_tokens": 536,
+        "completion_tokens": 92,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 628,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1258.8944589988387,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a laptop with 16 GB RAM, 1 TB storage, USB-A and USB-C ports, priced at 780 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Lenovo ThinkPad X1 Carbon\",\n  \"category\": \"laptop\",\n  \"price\": 780,\n  \"ram_gb\": 16,\n  \"storage_gb\": 1024,\n  \"ports\": [\"USB-A\", \"USB-C\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1247.285292000015,
+            "prompt_tokens": 536,
+            "completion_tokens": 92,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1247.285292000015,
+        "engine_minus_client_ms": 11.558124999282882
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 5,
+      "case_id": "json-07",
+      "method": "structured",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+        "latency_ms": 1158.1563340005232,
+        "prompt_tokens": 526,
+        "completion_tokens": 80,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 606,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1165.8247909981583,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a monitor description: 24 inches, HDMI connection, price 150 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "$id": "https://constrainai.example/schemas/product.schema.json",
+            "title": "ConstrainAI product description",
+            "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "laptop",
+                  "monitor",
+                  "keyboard",
+                  "mouse",
+                  null
+                ]
+              },
+              "price": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "ram_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 1024
+              },
+              "storage_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100000
+              },
+              "ports": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "USB-A",
+                    "USB-C",
+                    "HDMI"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "screen_inches": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "connection": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI",
+                  null
+                ]
+              },
+              "stock": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "price",
+              "ram_gb",
+              "storage_gb",
+              "ports",
+              "screen_inches",
+              "connection",
+              "stock"
+            ]
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+            "latency_ms": 1158.1563340005232,
+            "prompt_tokens": 526,
+            "completion_tokens": 80,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1158.1563340005232,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 4,
+        "explicit_matched_fields": 4,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 6,
+      "case_id": "json-07",
+      "method": "grammar",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+        "latency_ms": 1085.9916250010428,
+        "prompt_tokens": 526,
+        "completion_tokens": 80,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 606,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1096.9573330003186,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a monitor description: 24 inches, HDMI connection, price 150 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+            "latency_ms": 1085.9916250010428,
+            "prompt_tokens": 526,
+            "completion_tokens": 80,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1085.9916250010428,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 4,
+        "explicit_matched_fields": 4,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 7,
+      "case_id": "json-07",
+      "method": "post_validation",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+        "latency_ms": 1092.7487919980194,
+        "prompt_tokens": 526,
+        "completion_tokens": 80,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 606,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1092.8128749983443,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a monitor description: 24 inches, HDMI connection, price 150 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+            "latency_ms": 1082.1806249987276,
+            "prompt_tokens": 526,
+            "completion_tokens": 80,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1082.1806249987276,
+        "engine_minus_client_ms": 10.568166999291861
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 4,
+        "explicit_matched_fields": 4,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 8,
+      "case_id": "json-07",
+      "method": "baseline",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+        "latency_ms": 1080.1497920001566,
+        "prompt_tokens": 526,
+        "completion_tokens": 80,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 606,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1090.605040997616,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a monitor description: 24 inches, HDMI connection, price 150 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"24-inch Monitor\",\n  \"category\": \"monitor\",\n  \"price\": 150,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"HDMI\"],\n  \"screen_inches\": 24,\n  \"connection\": \"HDMI\",\n  \"stock\": null\n}",
+            "latency_ms": 1080.1497920001566,
+            "prompt_tokens": 526,
+            "completion_tokens": 80,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1080.1497920001566,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 4,
+        "explicit_matched_fields": 4,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 9,
+      "case_id": "json-11",
+      "method": "grammar",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1102.5849580000795,
+        "prompt_tokens": 517,
+        "completion_tokens": 76,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 593,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1113.9752080016478,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a USB-A keyboard costing 20 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1102.5849580000795,
+            "prompt_tokens": 517,
+            "completion_tokens": 76,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1102.5849580000795,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 3,
+        "explicit_matched_fields": 3,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 10,
+      "case_id": "json-11",
+      "method": "post_validation",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1182.9476669990981,
+        "prompt_tokens": 517,
+        "completion_tokens": 76,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 593,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1182.993082999019,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a USB-A keyboard costing 20 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1171.8054999982996,
+            "prompt_tokens": 517,
+            "completion_tokens": 76,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1171.8054999982996,
+        "engine_minus_client_ms": 11.142167000798509
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 3,
+        "explicit_matched_fields": 3,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 11,
+      "case_id": "json-11",
+      "method": "baseline",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1239.3669999983103,
+        "prompt_tokens": 517,
+        "completion_tokens": 76,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 593,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1242.8023329994176,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a USB-A keyboard costing 20 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1239.3669999983103,
+            "prompt_tokens": 517,
+            "completion_tokens": 76,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1239.3669999983103,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 3,
+        "explicit_matched_fields": 3,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 12,
+      "case_id": "json-11",
+      "method": "structured",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1277.8397910005879,
+        "prompt_tokens": 517,
+        "completion_tokens": 76,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 593,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1284.6694170002593,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe a USB-A keyboard costing 20 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "$id": "https://constrainai.example/schemas/product.schema.json",
+            "title": "ConstrainAI product description",
+            "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "laptop",
+                  "monitor",
+                  "keyboard",
+                  "mouse",
+                  null
+                ]
+              },
+              "price": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "ram_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 1024
+              },
+              "storage_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100000
+              },
+              "ports": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "USB-A",
+                    "USB-C",
+                    "HDMI"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "screen_inches": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "connection": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI",
+                  null
+                ]
+              },
+              "stock": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "price",
+              "ram_gb",
+              "storage_gb",
+              "ports",
+              "screen_inches",
+              "connection",
+              "stock"
+            ]
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"USB-A Keyboard\",\n  \"category\": \"keyboard\",\n  \"price\": 20,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1277.8397910005879,
+            "prompt_tokens": 517,
+            "completion_tokens": 76,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1277.8397910005879,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.8,
+        "exact_match": false,
+        "matched_fields": 8,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 3,
+        "explicit_matched_fields": 3,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.8,
+      "exact_match": false
+    },
+    {
+      "sequence": 13,
+      "case_id": "json-18",
+      "method": "post_validation",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1290.09833300006,
+        "prompt_tokens": 518,
+        "completion_tokens": 74,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 592,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1290.1441670001077,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nMake a mouse product description. The price is not specified.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1278.9552920003189,
+            "prompt_tokens": 518,
+            "completion_tokens": 74,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1278.9552920003189,
+        "engine_minus_client_ms": 11.14304099974106
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.7,
+        "exact_match": false,
+        "matched_fields": 7,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 1,
+        "explicit_matched_fields": 1,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.7,
+      "exact_match": false
+    },
+    {
+      "sequence": 14,
+      "case_id": "json-18",
+      "method": "baseline",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1173.756707998109,
+        "prompt_tokens": 518,
+        "completion_tokens": 74,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 592,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1185.0447910001094,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nMake a mouse product description. The price is not specified.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1173.756707998109,
+            "prompt_tokens": 518,
+            "completion_tokens": 74,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1173.756707998109,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.7,
+        "exact_match": false,
+        "matched_fields": 7,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 1,
+        "explicit_matched_fields": 1,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.7,
+      "exact_match": false
+    },
+    {
+      "sequence": 15,
+      "case_id": "json-18",
+      "method": "structured",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1143.0811249992985,
+        "prompt_tokens": 518,
+        "completion_tokens": 74,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 592,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1154.149417001463,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nMake a mouse product description. The price is not specified.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "$id": "https://constrainai.example/schemas/product.schema.json",
+            "title": "ConstrainAI product description",
+            "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "laptop",
+                  "monitor",
+                  "keyboard",
+                  "mouse",
+                  null
+                ]
+              },
+              "price": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "ram_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 1024
+              },
+              "storage_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100000
+              },
+              "ports": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "USB-A",
+                    "USB-C",
+                    "HDMI"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "screen_inches": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "connection": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI",
+                  null
+                ]
+              },
+              "stock": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "price",
+              "ram_gb",
+              "storage_gb",
+              "ports",
+              "screen_inches",
+              "connection",
+              "stock"
+            ]
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1143.0811249992985,
+            "prompt_tokens": 518,
+            "completion_tokens": 74,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1143.0811249992985,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.7,
+        "exact_match": false,
+        "matched_fields": 7,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 1,
+        "explicit_matched_fields": 1,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.7,
+      "exact_match": false
+    },
+    {
+      "sequence": 16,
+      "case_id": "json-18",
+      "method": "grammar",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+        "latency_ms": 1290.6576659988787,
+        "prompt_tokens": 518,
+        "completion_tokens": 74,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 592,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1297.3612919995503,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nMake a mouse product description. The price is not specified.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Wireless Mouse\",\n  \"category\": \"mouse\",\n  \"price\": null,\n  \"ram_gb\": null,\n  \"storage_gb\": null,\n  \"ports\": [\"USB-A\"],\n  \"screen_inches\": null,\n  \"connection\": \"USB-A\",\n  \"stock\": null\n}",
+            "latency_ms": 1290.6576659988787,
+            "prompt_tokens": 518,
+            "completion_tokens": 74,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1290.6576659988787,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.7,
+        "exact_match": false,
+        "matched_fields": 7,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name",
+          "ports",
+          "connection"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 1,
+        "explicit_matched_fields": 1,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.7,
+      "exact_match": false
+    },
+    {
+      "sequence": 17,
+      "case_id": "json-26",
+      "method": "baseline",
+      "generation": {
+        "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+        "latency_ms": 965.2874170024006,
+        "prompt_tokens": 536,
+        "completion_tokens": 55,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 591,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 976.2085830006981,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe an item, but the request does not say whether it is a laptop, monitor, keyboard, or mouse. Leave its name and category unknown.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+            "latency_ms": 965.2874170024006,
+            "prompt_tokens": 536,
+            "completion_tokens": 55,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 965.2874170024006,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 1.0,
+        "exact_match": true,
+        "matched_fields": 10,
+        "field_count": 10,
+        "mismatched_fields": [],
+        "explicit_field_score": null,
+        "explicit_field_count": 0,
+        "explicit_matched_fields": 0,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0,
+      "exact_match": true
+    },
+    {
+      "sequence": 18,
+      "case_id": "json-26",
+      "method": "structured",
+      "generation": {
+        "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+        "latency_ms": 839.9400840025919,
+        "prompt_tokens": 536,
+        "completion_tokens": 55,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 591,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 852.4632919979922,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe an item, but the request does not say whether it is a laptop, monitor, keyboard, or mouse. Leave its name and category unknown.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "$id": "https://constrainai.example/schemas/product.schema.json",
+            "title": "ConstrainAI product description",
+            "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "laptop",
+                  "monitor",
+                  "keyboard",
+                  "mouse",
+                  null
+                ]
+              },
+              "price": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "ram_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 1024
+              },
+              "storage_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100000
+              },
+              "ports": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "USB-A",
+                    "USB-C",
+                    "HDMI"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "screen_inches": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "connection": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI",
+                  null
+                ]
+              },
+              "stock": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "price",
+              "ram_gb",
+              "storage_gb",
+              "ports",
+              "screen_inches",
+              "connection",
+              "stock"
+            ]
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+            "latency_ms": 839.9400840025919,
+            "prompt_tokens": 536,
+            "completion_tokens": 55,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 839.9400840025919,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 1.0,
+        "exact_match": true,
+        "matched_fields": 10,
+        "field_count": 10,
+        "mismatched_fields": [],
+        "explicit_field_score": null,
+        "explicit_field_count": 0,
+        "explicit_matched_fields": 0,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0,
+      "exact_match": true
+    },
+    {
+      "sequence": 19,
+      "case_id": "json-26",
+      "method": "grammar",
+      "generation": {
+        "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+        "latency_ms": 846.9409580029605,
+        "prompt_tokens": 536,
+        "completion_tokens": 55,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 591,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 849.9404159992991,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe an item, but the request does not say whether it is a laptop, monitor, keyboard, or mouse. Leave its name and category unknown.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+          "generation": {
+            "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+            "latency_ms": 846.9409580029605,
+            "prompt_tokens": 536,
+            "completion_tokens": 55,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 846.9409580029605,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 1.0,
+        "exact_match": true,
+        "matched_fields": 10,
+        "field_count": 10,
+        "mismatched_fields": [],
+        "explicit_field_score": null,
+        "explicit_field_count": 0,
+        "explicit_matched_fields": 0,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0,
+      "exact_match": true
+    },
+    {
+      "sequence": 20,
+      "case_id": "json-26",
+      "method": "post_validation",
+      "generation": {
+        "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+        "latency_ms": 874.4367500003136,
+        "prompt_tokens": 536,
+        "completion_tokens": 55,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 591,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 874.4756250016508,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nDescribe an item, but the request does not say whether it is a laptop, monitor, keyboard, or mouse. Leave its name and category unknown.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{ \"id\": null, \"name\": null, \"category\": null, \"price\": null, \"ram_gb\": null, \"storage_gb\": null, \"ports\": null, \"screen_inches\": null, \"connection\": null, \"stock\": null }",
+            "latency_ms": 863.0713329985156,
+            "prompt_tokens": 536,
+            "completion_tokens": 55,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 863.0713329985156,
+        "engine_minus_client_ms": 11.36541700179805
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 1.0,
+        "exact_match": true,
+        "matched_fields": 10,
+        "field_count": 10,
+        "mismatched_fields": [],
+        "explicit_field_score": null,
+        "explicit_field_count": 0,
+        "explicit_matched_fields": 0,
+        "evaluation_errors": []
+      },
+      "semantic_score": 1.0,
+      "exact_match": true
+    },
+    {
+      "sequence": 21,
+      "case_id": "json-29",
+      "method": "structured",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\", \"USB-C\", \"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+        "latency_ms": 1428.3800829980464,
+        "prompt_tokens": 541,
+        "completion_tokens": 86,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 627,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1438.8744169991696,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a laptop description with 16 GB RAM, 512 GB storage, USB-A, USB-C and HDMI ports, and a price of 0 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "$id": "https://constrainai.example/schemas/product.schema.json",
+            "title": "ConstrainAI product description",
+            "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "laptop",
+                  "monitor",
+                  "keyboard",
+                  "mouse",
+                  null
+                ]
+              },
+              "price": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "ram_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 1024
+              },
+              "storage_gb": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100000
+              },
+              "ports": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "USB-A",
+                    "USB-C",
+                    "HDMI"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "screen_inches": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "connection": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "USB-A",
+                  "USB-C",
+                  "HDMI",
+                  null
+                ]
+              },
+              "stock": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "price",
+              "ram_gb",
+              "storage_gb",
+              "ports",
+              "screen_inches",
+              "connection",
+              "stock"
+            ]
+          },
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\", \"USB-C\", \"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+            "latency_ms": 1428.3800829980464,
+            "prompt_tokens": 541,
+            "completion_tokens": 86,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1428.3800829980464,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.9,
+        "exact_match": false,
+        "matched_fields": 9,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.9,
+      "exact_match": false
+    },
+    {
+      "sequence": 22,
+      "case_id": "json-29",
+      "method": "grammar",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\",\"USB-C\",\"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+        "latency_ms": 1293.9102499985893,
+        "prompt_tokens": 541,
+        "completion_tokens": 85,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 626,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1304.9332090013195,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a laptop description with 16 GB RAM, 512 GB storage, USB-A, USB-C and HDMI ports, and a price of 0 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\",\"USB-C\",\"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+            "latency_ms": 1293.9102499985893,
+            "prompt_tokens": 541,
+            "completion_tokens": 85,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1293.9102499985893,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.9,
+        "exact_match": false,
+        "matched_fields": 9,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.9,
+      "exact_match": false
+    },
+    {
+      "sequence": 23,
+      "case_id": "json-29",
+      "method": "post_validation",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\", \"USB-C\", \"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+        "latency_ms": 1331.7624580013216,
+        "prompt_tokens": 541,
+        "completion_tokens": 86,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 627,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1331.8043750005018,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a laptop description with 16 GB RAM, 512 GB storage, USB-A, USB-C and HDMI ports, and a price of 0 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\", \"USB-C\", \"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+            "latency_ms": 1321.0627090011258,
+            "prompt_tokens": 541,
+            "completion_tokens": 86,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1321.0627090011258,
+        "engine_minus_client_ms": 10.69974900019588
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.9,
+        "exact_match": false,
+        "matched_fields": 9,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.9,
+      "exact_match": false
+    },
+    {
+      "sequence": 24,
+      "case_id": "json-29",
+      "method": "baseline",
+      "generation": {
+        "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\", \"USB-C\", \"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+        "latency_ms": 1377.930833001301,
+        "prompt_tokens": 541,
+        "completion_tokens": 86,
+        "attempts": 1,
+        "error": null
+      },
+      "total_tokens": 627,
+      "operational": {
+        "syntax_valid": true,
+        "constraints_valid": true,
+        "semantic_score": null,
+        "errors": []
+      },
+      "operational_valid": true,
+      "engine_wall_ms": 1389.1291670006467,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "prompt": "Extract the stated facts, not a new product description. Preserve every supplied value.\ncategory is the stated product type, normalized to the schema vocabulary; do not omit a stated type.\nid and name require an explicit identifier or product/model name, not a descriptive title.\nFor absent, unknown or inapplicable facts use JSON null, not a quoted word or placeholder.\nNever guess identifiers, names, stock or specifications; use no defaults.\nports lists stated ports; connection is a stated peripheral connector. Neither implies the other.\nKeep stated numbers, including zero. Storage: 1 TB = 1024 GB; multiply TB by 1024. No units in numbers.\n\nJSON Schema:\n{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"$id\":\"https://constrainai.example/schemas/product.schema.json\",\"title\":\"ConstrainAI product description\",\"description\":\"A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.\",\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"id\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"name\":{\"type\":[\"string\",\"null\"],\"minLength\":1},\"category\":{\"type\":[\"string\",\"null\"],\"enum\":[\"laptop\",\"monitor\",\"keyboard\",\"mouse\",null]},\"price\":{\"type\":[\"number\",\"null\"],\"minimum\":0,\"maximum\":100000},\"ram_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":1024},\"storage_gb\":{\"type\":[\"integer\",\"null\"],\"minimum\":1,\"maximum\":100000},\"ports\":{\"type\":[\"array\",\"null\"],\"items\":{\"type\":\"string\",\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\"]},\"uniqueItems\":true},\"screen_inches\":{\"type\":[\"number\",\"null\"],\"minimum\":1,\"maximum\":100},\"connection\":{\"type\":[\"string\",\"null\"],\"enum\":[\"USB-A\",\"USB-C\",\"HDMI\",null]},\"stock\":{\"type\":[\"integer\",\"null\"],\"minimum\":0}},\"required\":[\"id\",\"name\",\"category\",\"price\",\"ram_gb\",\"storage_gb\",\"ports\",\"screen_inches\",\"connection\",\"stock\"]}\n\nUser request:\nCreate a laptop description with 16 GB RAM, 512 GB storage, USB-A, USB-C and HDMI ports, and a price of 0 euros.\n\nReturn exactly one raw JSON object with all ten keys. First character: { . Last character: } .\nNo Markdown, code fences, backticks, prefix or explanation.",
+          "json_schema": null,
+          "grammar_sha256": null,
+          "generation": {
+            "output": "{\n  \"id\": null,\n  \"name\": \"Custom Laptop\",\n  \"category\": \"laptop\",\n  \"price\": 0,\n  \"ram_gb\": 16,\n  \"storage_gb\": 512,\n  \"ports\": [\"USB-A\", \"USB-C\", \"HDMI\"],\n  \"screen_inches\": null,\n  \"connection\": null,\n  \"stock\": null\n}",
+            "latency_ms": 1377.930833001301,
+            "prompt_tokens": 541,
+            "completion_tokens": 86,
+            "attempts": 1,
+            "error": null
+          }
+        }
+      ],
+      "measurement_audit": {
+        "checks": {
+          "attempts_match": true,
+          "prompt_tokens_match": true,
+          "completion_tokens_match": true,
+          "total_tokens_match": true,
+          "latency_scope_consistent": true,
+          "wall_encloses_engine_latency": true
+        },
+        "all_passed": true,
+        "client_latency_sum_ms": 1377.930833001301,
+        "engine_minus_client_ms": 0.0
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "semantic_score": 0.9,
+        "exact_match": false,
+        "matched_fields": 9,
+        "field_count": 10,
+        "mismatched_fields": [
+          "name"
+        ],
+        "explicit_field_score": 1.0,
+        "explicit_field_count": 5,
+        "explicit_matched_fields": 5,
+        "evaluation_errors": []
+      },
+      "semantic_score": 0.9,
+      "exact_match": false
+    }
+  ]
+}

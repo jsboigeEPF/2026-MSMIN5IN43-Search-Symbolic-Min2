@@ -1,0 +1,6 @@
+# Conserver les octets des preuves, données et versions de prompts archivées.
+results/** -text
+data/** -text
+docs/prompts/** -text
+# Les empreintes des sources actives référencées sont calculées sur les octets LF.
+src/** text eol=lf

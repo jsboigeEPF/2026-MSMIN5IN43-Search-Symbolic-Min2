@@ -1,0 +1,464 @@
+{
+  "kind": "offline_native_compatibility_no_generation",
+  "model_loaded": false,
+  "schema_sha256": "a9e892630aa54d67b07d2582058a305e2ed3bd6378c1e7a5877e78a4047d39b9",
+  "grammar_sha256": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+  "converted_grammar_sha256": "c07848d1d3483c7ae0c76e9843e8e2bbfb1759ea4f41ef637c1ca76379b26ee8",
+  "converter_stderr": "",
+  "results": [
+    {
+      "method": "M2_schema_conversion",
+      "references_accepted": 30,
+      "observations": [
+        {
+          "case": "json-01",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-02",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-03",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-04",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-05",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-06",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-07",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-08",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-09",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-10",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-11",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-12",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-13",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-14",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-15",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-16",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-17",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-18",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-19",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-20",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-21",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-22",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-23",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-24",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-25",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-26",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-27",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-28",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-29",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-30",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "price=-1",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "price=100001",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "ram_gb=0",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "ram_gb=1025",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "storage_gb=0",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "screen_inches=101",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "ports=['USB-A', 'USB-A']",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "ports=['VGA']",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "name=''",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "category='desktop'",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "price=True",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "missing field",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "extra field",
+          "schema_valid": false,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "method": "M3_explicit",
+      "references_accepted": 30,
+      "observations": [
+        {
+          "case": "json-01",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-02",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-03",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-04",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-05",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-06",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-07",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-08",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-09",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-10",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-11",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-12",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-13",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-14",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-15",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-16",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-17",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-18",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-19",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-20",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-21",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-22",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-23",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-24",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-25",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-26",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-27",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-28",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-29",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "json-30",
+          "schema_valid": true,
+          "accepted": true
+        },
+        {
+          "case": "price=-1",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "price=100001",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "ram_gb=0",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "ram_gb=1025",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "storage_gb=0",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "screen_inches=101",
+          "schema_valid": false,
+          "accepted": true
+        },
+        {
+          "case": "ports=['USB-A', 'USB-A']",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "ports=['VGA']",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "name=''",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "category='desktop'",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "price=True",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "missing field",
+          "schema_valid": false,
+          "accepted": false
+        },
+        {
+          "case": "extra field",
+          "schema_valid": false,
+          "accepted": false
+        }
+      ]
+    }
+  ],
+  "llama_build_info": "b12774-171527522",
+  "header_url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/171527522/common/json.h",
+  "header_sha256": "a352f31307f1be2bdb34c027b876f42a1c5d1ea775cc8e4f11d703b16c40d22f",
+  "native_sources_sha256": {
+    "tests/json_gbnf_check.cpp": "38f60d89e97e0f23dcb39e99ed2c0f2a160a2d1eae7f2972084ee3977647441d",
+    "tests/json_schema_to_gbnf.cpp": "16d88a35515c92002e9bb025a5fc59a152647cf9a0d71c950a6c2ffca8e85793",
+    "tests/check_json_grammars.py": "a883c404a3e6518de4c2849136e1b603774061a827af5bd1ada3b0597997a763"
+  },
+  "libraries_sha256": {
+    "libllama.dylib": "c414ae2ddb058bfbadb01a6698728e98e2bece60f0fef9e2f1909b0bd303d49d",
+    "libllama-common.dylib": "19841084f214f404ea3df83f2cd3a8c65d7ae52770f852b28d700d98ec5d03b6"
+  }
+}

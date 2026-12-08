@@ -1,0 +1,4 @@
+ortools>=9.10
+networkx>=3.0
+matplotlib>=3.7
+pytest>=7

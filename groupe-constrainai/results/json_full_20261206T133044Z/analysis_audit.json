@@ -1,0 +1,33 @@
+{
+  "evaluations": 120,
+  "client_calls": 129,
+  "measurement_audits_passed": 120,
+  "measurement_checks_passed": 720,
+  "all_evaluations_recomputed": true,
+  "exact_prompt_and_flat_generation_consistency": true,
+  "source_hashes_verified": 11,
+  "protected_files_unchanged": 164,
+  "env_unchanged": true,
+  "measured_file_hashes": {
+    "evaluations.json": "4226c0ccd24f692a4fa8a904b3c2f3b4fdff72a83c473d658630a82e801fe7f2",
+    "generations.jsonl": "86a2dbb9e341b46d7277f4b182174d320eb0765fe18710208c8dbd1c2fbbb038",
+    "manifest.json": "a0bd9652f334e8f13c72fe63cf34bde244f6e4efcab0664c49fff0ab40bb4a5f",
+    "operational_runs.jsonl": "1dfa956945fdc3bba3a213cc224fe1252418b58a042a124693dde14f0c831958",
+    "prompt_template.txt": "ed96329b9b2239e15f3e3e68002f19e7f3044abe1f1a6af247632fb1fdee9e65",
+    "prompts.jsonl": "13d2e08d5f84ebd0fb4e39029fd3225653ecafd794355e55cc0f28519e2677a4",
+    "runs.jsonl": "aefbde02cfb91c0b5baf5a12cbab995dfe51b73fee62f6e7d3c5fa0ba38366f1",
+    "sources/data/json_cases.json": "13549f3e959e4c32a40ef7b87c93343b464120e9e80ab025a3452d2b8860e4aa",
+    "sources/data/product_schema.json": "a9e892630aa54d67b07d2582058a305e2ed3bd6378c1e7a5877e78a4047d39b9",
+    "sources/requirements.txt": "aee6d9d4b6ab963d55c2cfa31ea60ea23668dd0cdf5f037a331a94a4b6653c2a",
+    "sources/src/check_dsl_live.py": "6b9d66f8f576f729dc7b7e282dee8b083eceb393f738f2dfb7a932812df5335d",
+    "sources/src/contracts.py": "a6e7b48c814c6300f6ec50c820d635175fff6135456c06878e641f2455529274",
+    "sources/src/grammars/json_product.gbnf": "42f62eec2413010432835dc50be6e720003580f76544c07f841876d41b4c1cca",
+    "sources/src/llm.py": "826ebc0cc6ddf0e910d6fedd54d9f8a78e627dbf9948ecc69ae343e2ceb5c841",
+    "sources/src/methods.py": "611621205c9fb8cd88f4e9edf2ddef77401bd3bc544f8a3cef931aa7664a2915",
+    "sources/src/run_json_live.py": "34a33ce8ba40d81f73e55c517e87e319d30fbb1b7b50c1b9da4dadf6b7157ebc",
+    "sources/src/tasks/json_task.py": "bd985e86f65af43de277f888142f11c82f3b4885d65029f28e8332ba039e7284",
+    "sources/src/validators/json_validator.py": "24986b456b3a0ec491e52664f6c194deaded755ba1e770b6827ef023fba4563f",
+    "summary.json": "9f3bc53e98769b65bd542ce184b2ece6f0bac8e570d3046f268ca480502d6e63"
+  },
+  "comparison_sha256": "b636410ab9345ca78e1870aa4c536551c1217eff23716e104547eec9c3506f5a"
+}

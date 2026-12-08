@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://constrainai.example/schemas/product.schema.json",
+  "title": "ConstrainAI product description",
+  "description": "A product description using the shared catalog vocabulary. Unknown or inapplicable values are represented by null.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": ["string", "null"], "minLength": 1 },
+    "name": { "type": ["string", "null"], "minLength": 1 },
+    "category": { "type": ["string", "null"], "enum": ["laptop", "monitor", "keyboard", "mouse", null] },
+    "price": { "type": ["number", "null"], "minimum": 0, "maximum": 100000 },
+    "ram_gb": { "type": ["integer", "null"], "minimum": 1, "maximum": 1024 },
+    "storage_gb": { "type": ["integer", "null"], "minimum": 1, "maximum": 100000 },
+    "ports": {
+      "type": ["array", "null"],
+      "items": { "type": "string", "enum": ["USB-A", "USB-C", "HDMI"] },
+      "uniqueItems": true
+    },
+    "screen_inches": { "type": ["number", "null"], "minimum": 1, "maximum": 100 },
+    "connection": { "type": ["string", "null"], "enum": ["USB-A", "USB-C", "HDMI", null] },
+    "stock": { "type": ["integer", "null"], "minimum": 0 }
+  },
+  "required": ["id", "name", "category", "price", "ram_gb", "storage_gb", "ports", "screen_inches", "connection", "stock"]
+}

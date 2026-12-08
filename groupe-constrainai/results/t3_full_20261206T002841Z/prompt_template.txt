@@ -1,0 +1,44 @@
+Choose one laptop, monitor, keyboard and mouse from this catalog.
+All rules must hold:
+- Use existing IDs in the correct categories; each product must have stock >= 1.
+- Total price of all four products <= max_budget (euros).
+- Laptop ram_gb >= min_ram_gb and storage_gb >= min_storage_gb, when specified.
+- Monitor screen_inches >= min_screen_inches, when specified.
+- Each peripheral's connection must be in the laptop's ports (types, not counts).
+
+Catalog by category (columns separated by |):
+LAPTOP
+id|price|ram_gb|storage_gb|ports|stock
+"L001"|450|8|256|["USB-A","HDMI"]|10
+"L002"|650|16|512|["USB-A","USB-C","HDMI"]|8
+"L003"|950|32|1024|["USB-C","HDMI"]|4
+"L004"|1300|32|1024|["USB-C"]|3
+"L005"|350|8|256|["USB-A","HDMI"]|0
+"L006"|780|16|1024|["USB-A","USB-C","HDMI"]|6
+
+MONITOR
+id|price|screen_inches|connection|stock
+"M001"|100|22|"HDMI"|12
+"M002"|150|24|"HDMI"|8
+"M003"|220|27|"USB-C"|5
+"M004"|350|32|"USB-C"|0
+
+KEYBOARD
+id|price|connection|stock
+"K001"|20|"USB-A"|20
+"K002"|45|"USB-C"|10
+"K003"|90|"USB-A"|5
+
+MOUSE
+id|price|connection|stock
+"S001"|10|"USB-A"|25
+"S002"|25|"USB-C"|15
+"S003"|50|"USB-A"|7
+
+Public requirements: {}
+User request: 
+
+Return one raw JSON object, without Markdown or explanation:
+{"laptop":"<id>","monitor":"<id>","keyboard":"<id>","mouse":"<id>"}
+Replace each <id> with a catalog ID. If no combination satisfies all rules,
+return {"no_solution":true} instead. A failed candidate alone is not a reason to refuse.

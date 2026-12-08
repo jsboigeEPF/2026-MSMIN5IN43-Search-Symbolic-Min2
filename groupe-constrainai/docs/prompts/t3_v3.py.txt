@@ -1,0 +1,108 @@
+"""Task 3 - Computer equipment configuration generation.
+
+This module only prepares the inputs of the shared generation engine
+(prompt, JSON Schema for M2, GBNF grammar for M3). It contains no LLM
+engine and never reads ``case.expected``.
+"""
+
+import json
+from pathlib import Path
+
+from src.contracts import TestCase
+
+
+ROOT = Path(__file__).resolve().parents[2]
+CATALOG_PATH = ROOT / "data" / "catalog.json"
+GRAMMAR_PATH = ROOT / "src" / "grammars" / "config.gbnf"
+
+# Mandatory equipment (constraint C9), in the order used by the grammar.
+CATEGORIES = ("laptop", "monitor", "keyboard", "mouse")
+
+
+def load_catalog() -> list[dict]:
+    """Load the shared synthetic catalog."""
+    return json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+
+
+def build_schema(catalog: list[dict]) -> dict:
+    """Build the M2 JSON Schema: a configuration OR an explicit refusal.
+
+    The schema restricts identifiers to those of the right category
+    (structure). It deliberately says nothing about budget, stock,
+    hardware requirements or connection compatibility.
+    """
+    properties = {
+        category: {
+            "type": "string",
+            "enum": [p["id"] for p in catalog if p["category"] == category],
+        }
+        for category in CATEGORIES
+    }
+    return {
+        "anyOf": [
+            {
+                "type": "object",
+                "properties": properties,
+                "required": list(CATEGORIES),
+                "additionalProperties": False,
+            },
+            {
+                "type": "object",
+                "properties": {"no_solution": {"type": "boolean", "enum": [True]}},
+                "required": ["no_solution"],
+                "additionalProperties": False,
+            },
+        ]
+    }
+
+
+CONFIG_SCHEMA = build_schema(load_catalog())
+
+
+def load_grammar() -> str:
+    """Return the explicit GBNF grammar used by M3."""
+    return GRAMMAR_PATH.read_text(encoding="utf-8")
+
+
+def _describe(product: dict) -> str:
+    """Compact row: keep public values in the category header's field order."""
+    return "|".join(
+        json.dumps(value, separators=(",", ":"))
+        for key, value in product.items() if key not in ("name", "category")
+    )
+
+
+def build_prompt(case: TestCase) -> str:
+    """V3: simplify V1 after observing V1/V2; public inputs only.
+
+    This is a development iteration, not an independent evaluation.
+    No reference answer or feasibility oracle is used.
+    """
+    sections = []
+    products = load_catalog()
+    for category in CATEGORIES:
+        group = [p for p in products if p["category"] == category]
+        fields = [k for k in group[0] if k not in ("name", "category")]
+        sections.append(category.upper() + "\n" + "|".join(fields)
+                        + "\n" + "\n".join(_describe(p) for p in group))
+    catalog = "\n\n".join(sections)
+    requirements = case.context.get("requirements", {})
+
+    return f"""Choose one laptop, monitor, keyboard and mouse from this catalog.
+All rules must hold:
+- Use existing IDs in the correct categories; each product must have stock >= 1.
+- Total price of all four products <= max_budget (euros).
+- Laptop ram_gb >= min_ram_gb and storage_gb >= min_storage_gb, when specified.
+- Monitor screen_inches >= min_screen_inches, when specified.
+- Each peripheral's connection must be in the laptop's ports (types, not counts).
+
+Catalog by category (columns separated by |):
+{catalog}
+
+Public requirements: {json.dumps(requirements, sort_keys=True)}
+User request: {case.prompt}
+
+Return one raw JSON object, without Markdown or explanation:
+{{"laptop":"<id>","monitor":"<id>","keyboard":"<id>","mouse":"<id>"}}
+Replace each <id> with a catalog ID. If no combination satisfies all rules,
+return {{"no_solution":true}} instead. A failed candidate alone is not a reason to refuse."""

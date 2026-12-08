@@ -1,0 +1,589 @@
+{
+  "name": "gen-s3-d5-b3",
+  "mode": "max_output",
+  "targets": {
+    "item-1": 1.0
+  },
+  "machine_limit_total": 72,
+  "max_per_group": 500,
+  "supply": {
+    "minerai-0": 80.0,
+    "minerai-1": 10.0,
+    "minerai-2": 20.0
+  },
+  "machines": {
+    "asm-lent": {
+      "name": "asm-lent",
+      "category": "crafting",
+      "speed": 0.5,
+      "cost": 2,
+      "limit": null
+    },
+    "asm-moyen": {
+      "name": "asm-moyen",
+      "category": "crafting",
+      "speed": 0.75,
+      "cost": 4,
+      "limit": null
+    },
+    "asm-rapide": {
+      "name": "asm-rapide",
+      "category": "crafting",
+      "speed": 1.25,
+      "cost": 10,
+      "limit": 9
+    },
+    "four-pierre": {
+      "name": "four-pierre",
+      "category": "smelting",
+      "speed": 1.0,
+      "cost": 1,
+      "limit": null
+    },
+    "four-acier": {
+      "name": "four-acier",
+      "category": "smelting",
+      "speed": 2.0,
+      "cost": 3,
+      "limit": null
+    }
+  },
+  "items": {
+    "minerai-0": {
+      "name": "minerai-0",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "minerai-1": {
+      "name": "minerai-1",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "minerai-2": {
+      "name": "minerai-2",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-1": {
+      "name": "item-1",
+      "fluid": false,
+      "loss": 0.007
+    },
+    "item-2": {
+      "name": "item-2",
+      "fluid": false,
+      "loss": 0.004
+    },
+    "item-3": {
+      "name": "item-3",
+      "fluid": false,
+      "loss": 0.017
+    },
+    "item-4": {
+      "name": "item-4",
+      "fluid": false,
+      "loss": 0.019
+    },
+    "item-5": {
+      "name": "item-5",
+      "fluid": false,
+      "loss": 0.0
+    },
+    "item-6": {
+      "name": "item-6",
+      "fluid": false,
+      "loss": 0.018
+    },
+    "item-7": {
+      "name": "item-7",
+      "fluid": false,
+      "loss": 0.025
+    },
+    "item-8": {
+      "name": "item-8",
+      "fluid": false,
+      "loss": 0.018
+    },
+    "item-9": {
+      "name": "item-9",
+      "fluid": false,
+      "loss": 0.016
+    },
+    "item-10": {
+      "name": "item-10",
+      "fluid": false,
+      "loss": 0.015
+    },
+    "item-11": {
+      "name": "item-11",
+      "fluid": false,
+      "loss": 0.005
+    },
+    "item-12": {
+      "name": "item-12",
+      "fluid": false,
+      "loss": 0.018
+    },
+    "item-13": {
+      "name": "item-13",
+      "fluid": false,
+      "loss": 0.015
+    },
+    "item-14": {
+      "name": "item-14",
+      "fluid": false,
+      "loss": 0.005
+    },
+    "item-15": {
+      "name": "item-15",
+      "fluid": false,
+      "loss": 0.011
+    },
+    "item-16": {
+      "name": "item-16",
+      "fluid": false,
+      "loss": 0.007
+    },
+    "item-17": {
+      "name": "item-17",
+      "fluid": false,
+      "loss": 0.009
+    },
+    "item-18": {
+      "name": "item-18",
+      "fluid": false,
+      "loss": 0.002
+    },
+    "item-19": {
+      "name": "item-19",
+      "fluid": false,
+      "loss": 0.028
+    },
+    "item-20": {
+      "name": "item-20",
+      "fluid": false,
+      "loss": 0.018
+    },
+    "item-21": {
+      "name": "item-21",
+      "fluid": false,
+      "loss": 0.011
+    },
+    "item-22": {
+      "name": "item-22",
+      "fluid": false,
+      "loss": 0.004
+    },
+    "item-23": {
+      "name": "item-23",
+      "fluid": false,
+      "loss": 0.019
+    },
+    "item-24": {
+      "name": "item-24",
+      "fluid": false,
+      "loss": 0.005
+    }
+  },
+  "recipes": [
+    {
+      "name": "r-item-1",
+      "inputs": {
+        "item-2": 2.0,
+        "item-3": 3.0
+      },
+      "outputs": {
+        "item-1": 1.0
+      },
+      "time": 10.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-2",
+      "inputs": {
+        "item-4": 5.0,
+        "item-5": 4.0
+      },
+      "outputs": {
+        "item-2": 1.0
+      },
+      "time": 5.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-2-alt",
+      "inputs": {
+        "item-6": 2.0
+      },
+      "outputs": {
+        "item-2": 2.0
+      },
+      "time": 5.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-3",
+      "inputs": {
+        "minerai-1": 1.0,
+        "item-5": 1.0
+      },
+      "outputs": {
+        "item-3": 1.0
+      },
+      "time": 3.2,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-4",
+      "inputs": {
+        "item-7": 2.0,
+        "item-8": 1.0
+      },
+      "outputs": {
+        "item-4": 1.0
+      },
+      "time": 5.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-5",
+      "inputs": {
+        "item-9": 2.0
+      },
+      "outputs": {
+        "item-5": 1.0
+      },
+      "time": 1.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-6",
+      "inputs": {
+        "item-7": 1.0,
+        "item-10": 1.0,
+        "item-11": 1.0
+      },
+      "outputs": {
+        "item-6": 2.0
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-6-alt",
+      "inputs": {
+        "item-12": 2.0,
+        "item-13": 1.0,
+        "minerai-2": 2.0
+      },
+      "outputs": {
+        "item-6": 1.0
+      },
+      "time": 3.2,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-7",
+      "inputs": {
+        "item-14": 1.0,
+        "item-15": 1.0
+      },
+      "outputs": {
+        "item-7": 2.0
+      },
+      "time": 5.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-8",
+      "inputs": {
+        "minerai-2": 1.0,
+        "item-16": 1.0,
+        "item-17": 1.0
+      },
+      "outputs": {
+        "item-8": 1.0
+      },
+      "time": 5.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-9",
+      "inputs": {
+        "item-18": 3.0,
+        "item-19": 2.0
+      },
+      "outputs": {
+        "item-9": 1.0
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-10",
+      "inputs": {
+        "item-16": 1.0,
+        "item-20": 1.0,
+        "item-21": 2.0
+      },
+      "outputs": {
+        "item-10": 1.0
+      },
+      "time": 3.2,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-10-alt",
+      "inputs": {
+        "item-22": 2.0
+      },
+      "outputs": {
+        "item-10": 1.0
+      },
+      "time": 2.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-11",
+      "inputs": {
+        "item-23": 1.0
+      },
+      "outputs": {
+        "item-11": 1.0
+      },
+      "time": 2.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-12",
+      "inputs": {
+        "item-24": 1.0
+      },
+      "outputs": {
+        "item-12": 1.0
+      },
+      "time": 3.2,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-13",
+      "inputs": {
+        "item-17": 1.0
+      },
+      "outputs": {
+        "item-13": 1.0
+      },
+      "time": 2.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-14",
+      "inputs": {
+        "minerai-0": 4.0,
+        "minerai-2": 2.0
+      },
+      "outputs": {
+        "item-14": 2.0
+      },
+      "time": 2.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-15",
+      "inputs": {
+        "minerai-1": 4.0
+      },
+      "outputs": {
+        "item-15": 2.0
+      },
+      "time": 0.5,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-16",
+      "inputs": {
+        "minerai-2": 5.0,
+        "minerai-0": 1.0
+      },
+      "outputs": {
+        "item-16": 2.0
+      },
+      "time": 10.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-17",
+      "inputs": {
+        "minerai-2": 1.0,
+        "minerai-0": 4.0
+      },
+      "outputs": {
+        "item-17": 1.0
+      },
+      "time": 2.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-17-alt",
+      "inputs": {
+        "minerai-0": 1.0
+      },
+      "outputs": {
+        "item-17": 1.0
+      },
+      "time": 3.2,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-18",
+      "inputs": {
+        "minerai-0": 2.0,
+        "minerai-1": 3.0
+      },
+      "outputs": {
+        "item-18": 1.0
+      },
+      "time": 0.5,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-19",
+      "inputs": {
+        "minerai-0": 3.0
+      },
+      "outputs": {
+        "item-19": 1.0
+      },
+      "time": 5.0,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-20",
+      "inputs": {
+        "minerai-1": 1.0
+      },
+      "outputs": {
+        "item-20": 1.0
+      },
+      "time": 0.5,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-21",
+      "inputs": {
+        "minerai-0": 6.0
+      },
+      "outputs": {
+        "item-21": 2.0
+      },
+      "time": 1.0,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-22",
+      "inputs": {
+        "minerai-2": 2.0,
+        "minerai-0": 2.0,
+        "minerai-1": 4.0
+      },
+      "outputs": {
+        "item-22": 1.0
+      },
+      "time": 1.0,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-22-alt",
+      "inputs": {
+        "minerai-0": 2.0
+      },
+      "outputs": {
+        "item-22": 1.0
+      },
+      "time": 0.5,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-23",
+      "inputs": {
+        "minerai-2": 2.0,
+        "minerai-1": 2.0
+      },
+      "outputs": {
+        "item-23": 1.0
+      },
+      "time": 3.2,
+      "category": "crafting",
+      "productivity": 0.0,
+      "machines": null
+    },
+    {
+      "name": "r-item-24",
+      "inputs": {
+        "minerai-1": 3.0
+      },
+      "outputs": {
+        "item-24": 1.0
+      },
+      "time": 0.5,
+      "category": "smelting",
+      "productivity": 0.0,
+      "machines": null
+    }
+  ],
+  "belts": null
+}

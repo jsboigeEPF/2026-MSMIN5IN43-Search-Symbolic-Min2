@@ -1,0 +1,5 @@
+s(x). s(y). s(z). s(r).
+ac(x,c(v)).
+ac(y,neg(z)).
+ac(z,neg(y)).
+ac(r,or(and(x,y),or(and(x,z),and(y,z)))).

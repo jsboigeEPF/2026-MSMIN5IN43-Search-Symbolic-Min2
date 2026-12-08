@@ -1,0 +1,147 @@
+
+[
+  {
+    "id": "L001",
+    "name": "Laptop Essential",
+    "category": "laptop",
+    "price": 450,
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "ports": ["USB-A", "HDMI"],
+    "stock": 10
+  },
+  {
+    "id": "L002",
+    "name": "Laptop Pro",
+    "category": "laptop",
+    "price": 650,
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "ports": ["USB-A", "USB-C", "HDMI"],
+    "stock": 8
+  },
+  {
+    "id": "L003",
+    "name": "Laptop Performance",
+    "category": "laptop",
+    "price": 950,
+    "ram_gb": 32,
+    "storage_gb": 1024,
+    "ports": ["USB-C", "HDMI"],
+    "stock": 4
+  },
+  {
+    "id": "L004",
+    "name": "Laptop Ultra",
+    "category": "laptop",
+    "price": 1300,
+    "ram_gb": 32,
+    "storage_gb": 1024,
+    "ports": ["USB-C"],
+    "stock": 3
+  },
+  {
+    "id": "L005",
+    "name": "Laptop Student",
+    "category": "laptop",
+    "price": 350,
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "ports": ["USB-A", "HDMI"],
+    "stock": 0
+  },
+  {
+    "id": "L006",
+    "name": "Laptop Business",
+    "category": "laptop",
+    "price": 780,
+    "ram_gb": 16,
+    "storage_gb": 1024,
+    "ports": ["USB-A", "USB-C", "HDMI"],
+    "stock": 6
+  },
+  {
+    "id": "M001",
+    "name": "Monitor Basic",
+    "category": "monitor",
+    "price": 100,
+    "screen_inches": 22,
+    "connection": "HDMI",
+    "stock": 12
+  },
+  {
+    "id": "M002",
+    "name": "Monitor Full HD",
+    "category": "monitor",
+    "price": 150,
+    "screen_inches": 24,
+    "connection": "HDMI",
+    "stock": 8
+  },
+  {
+    "id": "M003",
+    "name": "Monitor USB-C",
+    "category": "monitor",
+    "price": 220,
+    "screen_inches": 27,
+    "connection": "USB-C",
+    "stock": 5
+  },
+  {
+    "id": "M004",
+    "name": "Monitor Premium",
+    "category": "monitor",
+    "price": 350,
+    "screen_inches": 32,
+    "connection": "USB-C",
+    "stock": 0
+  },
+  {
+    "id": "K001",
+    "name": "Keyboard Standard",
+    "category": "keyboard",
+    "price": 20,
+    "connection": "USB-A",
+    "stock": 20
+  },
+  {
+    "id": "K002",
+    "name": "Keyboard Compact",
+    "category": "keyboard",
+    "price": 45,
+    "connection": "USB-C",
+    "stock": 10
+  },
+  {
+    "id": "K003",
+    "name": "Keyboard Mechanical",
+    "category": "keyboard",
+    "price": 90,
+    "connection": "USB-A",
+    "stock": 5
+  },
+  {
+    "id": "S001",
+    "name": "Mouse Standard",
+    "category": "mouse",
+    "price": 10,
+    "connection": "USB-A",
+    "stock": 25
+  },
+  {
+    "id": "S002",
+    "name": "Mouse Compact",
+    "category": "mouse",
+    "price": 25,
+    "connection": "USB-C",
+    "stock": 15
+  },
+  {
+    "id": "S003",
+    "name": "Mouse Ergonomic",
+    "category": "mouse",
+    "price": 50,
+    "connection": "USB-A",
+    "stock": 7
+  }
+]

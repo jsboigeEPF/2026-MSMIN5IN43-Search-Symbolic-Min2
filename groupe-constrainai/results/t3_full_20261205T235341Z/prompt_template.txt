@@ -1,0 +1,41 @@
+You configure a computer workstation from a product catalog.
+
+Choose exactly one laptop, one monitor, one keyboard and one mouse.
+
+Rules (all mandatory):
+1. Use only identifiers that exist in the catalog, each in its own category.
+2. The sum of the four catalog prices must be <= max_budget (euros).
+3. Every selected product must have stock >= 1.
+4. The laptop must have ram_gb >= min_ram_gb, if given.
+5. The laptop must have storage_gb >= min_storage_gb, if given.
+6. The monitor must have screen_inches >= min_screen_inches, if given.
+7. The "connection" of the monitor, of the keyboard and of the mouse must each
+   appear in the "ports" list of the selected laptop.
+
+Output format: return ONE JSON object and nothing else (no Markdown, no text).
+If a valid configuration exists, use exactly these four keys:
+{"laptop": "<id>", "monitor": "<id>", "keyboard": "<id>", "mouse": "<id>"}
+Only if NO combination of the catalog can satisfy all the rules, return:
+{"no_solution": true}
+
+Catalog (one product per line):
+{"id":"L001","category":"laptop","price":450,"ram_gb":8,"storage_gb":256,"ports":["USB-A","HDMI"],"stock":10}
+{"id":"L002","category":"laptop","price":650,"ram_gb":16,"storage_gb":512,"ports":["USB-A","USB-C","HDMI"],"stock":8}
+{"id":"L003","category":"laptop","price":950,"ram_gb":32,"storage_gb":1024,"ports":["USB-C","HDMI"],"stock":4}
+{"id":"L004","category":"laptop","price":1300,"ram_gb":32,"storage_gb":1024,"ports":["USB-C"],"stock":3}
+{"id":"L005","category":"laptop","price":350,"ram_gb":8,"storage_gb":256,"ports":["USB-A","HDMI"],"stock":0}
+{"id":"L006","category":"laptop","price":780,"ram_gb":16,"storage_gb":1024,"ports":["USB-A","USB-C","HDMI"],"stock":6}
+{"id":"M001","category":"monitor","price":100,"screen_inches":22,"connection":"HDMI","stock":12}
+{"id":"M002","category":"monitor","price":150,"screen_inches":24,"connection":"HDMI","stock":8}
+{"id":"M003","category":"monitor","price":220,"screen_inches":27,"connection":"USB-C","stock":5}
+{"id":"M004","category":"monitor","price":350,"screen_inches":32,"connection":"USB-C","stock":0}
+{"id":"K001","category":"keyboard","price":20,"connection":"USB-A","stock":20}
+{"id":"K002","category":"keyboard","price":45,"connection":"USB-C","stock":10}
+{"id":"K003","category":"keyboard","price":90,"connection":"USB-A","stock":5}
+{"id":"S001","category":"mouse","price":10,"connection":"USB-A","stock":25}
+{"id":"S002","category":"mouse","price":25,"connection":"USB-C","stock":15}
+{"id":"S003","category":"mouse","price":50,"connection":"USB-A","stock":7}
+
+Requirements: {}
+
+User request:

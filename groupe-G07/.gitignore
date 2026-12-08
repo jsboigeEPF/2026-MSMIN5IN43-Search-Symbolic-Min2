@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Sorties générées (parties, modèles, résultats lourds)
+data/*
+!data/README.md
+*.npz
+*.pkl
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

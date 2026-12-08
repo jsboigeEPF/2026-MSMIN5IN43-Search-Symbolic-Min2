@@ -1,0 +1,64 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+.venv/
+.venv*/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+dist/
+build/
+coverage/
+outputs/
+models/
+*.log
+*.tmp
+*.zip
+*.safetensors
+*.gguf
+*.onnx
+data/raw/
+*.csv.gz
+*.parquet
+*.edf
+*.dat
+*.hea
+
+
+# Additional Python environments
+env/
+
+# Additional Python caches
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+
+# Additional model weights
+*.pt
+*.pth
+
+# Python packaging
+*.egg-info/
+
+# Downloaded datasets
+data/downloads/
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Additional local files
+*.sqlite
+*.sqlite3
+*.db
