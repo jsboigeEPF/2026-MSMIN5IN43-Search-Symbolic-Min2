@@ -24,6 +24,17 @@ Décrivez les composants, les flux de données, les modèles et services externe
 
 Figez les versions dans un fichier de dépendances ou un lockfile adapté à votre écosystème. Copiez `.env.example` vers `.env`, puis renseignez localement les valeurs. Ne commitez jamais `.env`.
 
+### Carnets CoursIA (séries Search et SymbolicAI)
+
+Si votre sujet s'appuie sur les carnets du dépôt de cours [CoursIA](https://github.com/jsboige/CoursIA), clonez-le **à côté** de ce dépôt (deux dossiers voisins), puis vérifiez votre poste **avant** la soutenance, depuis le clone CoursIA :
+
+```bash
+python scripts/environment/check_series_environment.py --serie Search
+python scripts/environment/check_series_environment.py --serie SymbolicAI --part Lean   # une partie seulement
+```
+
+Le contrôle est en lecture seule : il n'installe rien, et chaque ligne `MANQUE` donne sa commande ou sa page d'installation. Procédure complète : [Environnement des séries Search et SymbolicAI](https://github.com/jsboige/CoursIA/blob/main/docs/reference/series-environment.md).
+
 ## Utilisation
 
 ```bash
