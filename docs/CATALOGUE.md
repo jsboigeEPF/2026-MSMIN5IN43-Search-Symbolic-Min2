@@ -61,6 +61,7 @@ Sur une carte de jeu vidéo, un A* global est trop coûteux quand des centaines 
 - **Objectifs** : cartes procédurales ou extraites d'un jeu ouvert (binaire ou tuiles) ; implémentation d'HPA* à deux niveaux et d'un champ de flux ; mesure de la dégradation de qualité de chemin (ratio vs optimal) et du coût par requête ; étude de la mise à jour incrémentale quand un obstacle apparaît.
 - **Technologies clés** : Python ou C# ; `networkx` ou implémentation propre ; visualisation animée des chemins.
 - **CoursIA** : [Search-03-Informed-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03-Informed-Python.ipynb) · [Search-03d-WeightedAstar-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/InformedSearch/Search-03d-WeightedAstar-Python.ipynb) · [Search-02b-NetworkX-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-02b-NetworkX-Python.ipynb)
+- **Pour aller plus loin** : [Search-03g — Amortir la planification](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/InformedSearch/Search-03g-Amortir-La-Planification-Python.ipynb), un carnet du cours issu de projets menés sur ce sujet. Un groupe peut proposer son propre cas au corpus, par une PR sur CoursIA.
 - **Références** : Botea, Müller & Schaeffer, *Near Optimal Hierarchical Path-Finding (HPA*)*, JGD, 2004 · Millington & Funge, *Artificial Intelligence for Games*, 3e éd. (bibliothèque du cours).
 
 ### A3 — Self-play et MCTS : apprendre un jeu de plateau par auto-affrontement
@@ -249,6 +250,7 @@ Un LLM qui doit produire du JSON valide, une requête SPARQL correcte ou une lig
 - **Objectifs** : trois tâches à format contraignant (JSON d'un schéma donné, expression d'une requête mini-DSL, configuration respectant des contraintes) ; pipeline de génération avec quatre niveaux de contrainte ; mesure du taux de validité, du coût (tokens, latence) et de la qualité sémantique ; analyse fine : le décodage contraint dégrade-t-il le contenu ? recommandations d'ingénierie.
 - **Technologies clés** : Python, `outlines` ou llama.cpp, jsonschema, Z3 pour la tâche contrainte.
 - **CoursIA** : [GenAI/Texte/03c_Constrained_Decoding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03c-Constrained_Decoding-Python.ipynb) · [GenAI/Texte/03_Structured_Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
+- **Pour aller plus loin** : le stress-test de [Texte-03 — Structured Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) reprend des cas issus de projets menés sur ce sujet. Un groupe peut proposer son propre cas au corpus, par une PR sur CoursIA.
 - **Références** : Willard & Louf, *Efficient Guided Generation for LLMs* (outlines), arXiv:2307.09702 · documentation XGrammar / GBNF.
 
 ### G2 — Apprentissage de règles par programmation logique inductive (ILP)
